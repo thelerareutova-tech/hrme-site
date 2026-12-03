@@ -7,11 +7,13 @@
   "cluster": "sales"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "UAE or Saudi Arabia: where to open the office and hire first",
   "cluster": "all",
   "owner_question": "Should I open in Dubai or Riyadh first, and where is it easier to hire?",
-  "notes": "Honest comparison for a foreign or UAE-based company: licensing basics in one paragraph each, Saudization vs Emiratisation, salary levels, talent pool, time to hire, RHQ rules for government contracts. Link to hrme.ae and to build-sales-team-saudi-arabia."
+  "notes": "Honest comparison for a foreign or UAE-based company: licensing basics in one paragraph each, Saudization vs Emiratisation, salary levels, talent pool, time to hire, RHQ rules for government contracts. Link to hrme.ae and to build-sales-team-saudi-arabia.",
+  "date": "2026-12-04",
+  "slug": "uae-or-saudi-arabia-first-office"
  },
  {
   "status": "todo",

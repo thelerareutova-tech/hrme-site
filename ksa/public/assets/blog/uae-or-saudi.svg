@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 470 h720"/>
+ <!-- left: Dubai spire -->
+ <path d="M150 470 v-300 l20 -90 20 90 v300"/>
+ <path d="M110 470 v-120 h40 M190 470 v-90 h40 v90"/>
+ <!-- right: Riyadh tower with opening -->
+ <path d="M570 470 v-250 q0 -130 55 -150 q55 20 55 150 v250"/>
+ <path d="M595 160 q30 -40 60 0"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- fork sign -->
+ <rect x="385" y="300" width="30" height="170" fill="#fff"/>
+ <path d="M400 300 l-110 -80 v-40 h60 l50 50 50 -50 h60 v40 z" fill="#d6fa54"/>
+ <circle cx="400" cy="400" r="22" fill="#2a2ee0"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="250" y="90">DUBAI OR RIYADH?</text>
+</g>
+</svg>

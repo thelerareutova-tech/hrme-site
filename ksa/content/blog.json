@@ -1,5 +1,21 @@
 [
  {
+  "slug": "uae-or-saudi-arabia-first-office",
+  "date": "2026-12-04",
+  "min": 6,
+  "image": "/assets/blog/uae-or-saudi.svg",
+  "en": {
+   "tag": "New office",
+   "title": "UAE or Saudi Arabia: where to open the office and hire first",
+   "desc": "Dubai or Riyadh first? Hiring speed, Saudization against Emiratisation, the regional HQ rule for government contracts and 2026 salary ranges, from our searches in both."
+  },
+  "ar": {
+   "tag": "مكتب جديد",
+   "title": "الإمارات أم السعودية: أين تفتح المكتب وتوظف أولاً",
+   "desc": "دبي أم الرياض أولاً؟ سرعة التوظيف، والسعودة مقابل التوطين الإماراتي، وقاعدة المقر الإقليمي للعقود الحكومية، ورواتب 2026، من تجربة البحث لدينا في البلدين."
+  }
+ },
+ {
   "slug": "build-sales-team-saudi-arabia",
   "date": "2026-12-03",
   "min": 6,

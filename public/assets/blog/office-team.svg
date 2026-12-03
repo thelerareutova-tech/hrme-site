@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M70 480 v-180 h90 v180 M640 480 v-220 h90 v220"/>
+ <g stroke-width="4"><path d="M90 340 h50 M90 380 h50 M660 310 h50 M660 350 h50 M660 390 h50"/></g>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- desk -->
+ <rect x="230" y="360" width="340" height="30" fill="#fff"/>
+ <path d="M250 390 v90 M550 390 v90" stroke="#d6fa54"/>
+ <!-- three roles -->
+ <circle cx="290" cy="250" r="34" fill="#d6fa54"/>
+ <path d="M240 360 v-40 a50 50 0 0 1 100 0 v40 z" fill="#d6fa54"/>
+ <circle cx="400" cy="230" r="34" fill="#2a2ee0"/>
+ <path d="M350 360 v-60 a50 50 0 0 1 100 0 v60 z" fill="#2a2ee0"/>
+ <circle cx="510" cy="250" r="34" fill="#fff"/>
+ <path d="M460 360 v-40 a50 50 0 0 1 100 0 v40 z" fill="#fff"/>
+ <!-- stamp -->
+ <rect x="360" y="325" width="80" height="35" fill="#d6fa54"/>
+ <path d="M385 325 v-25 h30 v25" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="250" y="90">1 OR 3 PEOPLE?</text>
+</g>
+</svg>
