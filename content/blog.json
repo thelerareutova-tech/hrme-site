@@ -46,5 +46,21 @@
    "desc": "Офис-менеджер, бухгалтер, первый продавец. Вилки зарплат, вопросы на собеседовании и реальные сроки найма."
   },
   "image": "/assets/blog/first-hires.svg"
+ },
+ {
+  "slug": "build-sales-team-uae",
+  "date": "2026-12-03",
+  "min": 6,
+  "image": "/assets/blog/sales-team.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "How to build a sales team in the UAE from zero: who to hire first, what it costs, and the first 90 days",
+   "desc": "Experienced salesperson or junior, real 2026 salary and commission ranges in Dubai and Abu Dhabi, how to spot a passenger in two weeks, when to hire the second and third."
+  },
+  "ru": {
+   "tag": "Продажи",
+   "title": "Как выстроить отдел продаж в ОАЭ с нуля: кого нанимать первым, сколько это стоит и первые 90 дней",
+   "desc": "Опытный сейлз или джуниор, реальные вилки окладов и процентов в Дубае и Абу-Даби в 2026 году, как за две недели понять, что человек не тянет, когда брать второго и третьего."
+  }
  }
 ]

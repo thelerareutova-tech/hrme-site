@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<!-- rising chart line -->
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M60 470 h680"/>
+ <path d="M60 470 v-400"/>
+ <path d="M100 420 l90 -30 l80 20 l110 -90 l100 10 l140 -160"/>
+ <path d="M590 140 h30 l-10 30"/>
+ <g stroke-width="4" stroke-dasharray="8 12"><path d="M60 340 h680 M60 210 h680"/></g>
+</g>
+<!-- three people: first hire big, two smaller -->
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <circle cx="380" cy="235" r="46" fill="#d6fa54"/>
+ <path d="M300 470 v-110 a80 80 0 0 1 160 0 v110 z" fill="#d6fa54"/>
+ <circle cx="520" cy="300" r="32" fill="#2a2ee0"/>
+ <path d="M465 470 v-70 a55 55 0 0 1 110 0 v70 z" fill="#2a2ee0"/>
+ <circle cx="240" cy="300" r="32" fill="#2a2ee0"/>
+ <path d="M185 470 v-70 a55 55 0 0 1 110 0 v70 z" fill="#2a2ee0"/>
+ <!-- phone in the hand of the first hire -->
+ <rect x="430" y="330" width="40" height="70" rx="6" fill="#fff"/>
+ <path d="M440 345 h20 M440 360 h20 M440 375 h12" stroke-width="4"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="22">
+ <text x="80" y="110">FIRST HIRE</text>
+</g>
+</svg>
