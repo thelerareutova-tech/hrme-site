@@ -39,7 +39,7 @@ Author voice: Valeria Reutova, founder of hrme, a recruitment agency working in 
 8. Commit and push to main. Cloudflare deploys in about a minute. Verify with curl that https://hrme.ae/blog/<slug>/ and https://hrme.ae/ru/blog/<slug>/ return 200 and the h1 is there.
 
 ## ksa.hrme.ae (Saudi Arabia) articles
-The Saudi site lives in `ksa/` in the same repo (`ksa/public` is the site, deployed by its own Cloudflare worker with root directory `ksa`). Languages: English and Arabic (no Russian).
+The Saudi site lives in `ksa/` in the same repo (`ksa/public` is the site, deployed by its own Cloudflare worker gentle-truth-3c0c with deploy command `npx wrangler deploy -c ksa/wrangler.jsonc`). Languages: English and Arabic (no Russian).
 - Plan: `ksa/content/plan.json`. Article files: `ksa/content/articles/<slug>.json` with en and ar blocks (tag, title, h1, desc, body), same fields as the UAE ones.
 - Same voice rules as above. Currency SAR. Mention Riyadh, Jeddah and Dammam/Khobar naturally. Saudization is part of almost every hiring topic: check current MHRSD rules with search before stating any quota.
 - Arabic is Modern Standard Arabic, clear and direct, a full translation in the same voice, not a summary. Tags: Sales/المبيعات, Hiring/التوظيف, Assistants/المساعدون, Marketing/التسويق, New office/مكتب جديد, Saudization/السعودة, Talent/المواهب.
