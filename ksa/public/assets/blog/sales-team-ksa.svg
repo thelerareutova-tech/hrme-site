@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<!-- Riyadh-style skyline: tower with opening, low blocks -->
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 470 h720"/>
+ <path d="M600 470 v-250 q0 -150 55 -170 q55 20 55 170 v250"/>
+ <path d="M625 150 q30 -40 60 0"/>
+ <path d="M70 470 v-120 h80 v120 M520 470 v-160 h60 v160"/>
+ <g stroke-width="4"><path d="M85 380 h50 M85 410 h50 M535 340 h30 M535 370 h30 M535 400 h30"/></g>
+</g>
+<!-- team of five: one lead (lime) and four (blue), 60% marked -->
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <circle cx="320" cy="240" r="44" fill="#d6fa54"/>
+ <path d="M245 470 v-100 a75 75 0 0 1 150 0 v100 z" fill="#d6fa54"/>
+ <circle cx="200" cy="320" r="28" fill="#2a2ee0"/>
+ <path d="M152 470 v-60 a48 48 0 0 1 96 0 v60 z" fill="#2a2ee0"/>
+ <circle cx="440" cy="320" r="28" fill="#2a2ee0"/>
+ <path d="M392 470 v-60 a48 48 0 0 1 96 0 v60 z" fill="#2a2ee0"/>
+ <circle cx="495" cy="380" r="20" fill="#fff"/>
+ <path d="M462 470 v-35 a33 33 0 0 1 66 0 v35 z" fill="#fff"/>
+ <circle cx="145" cy="380" r="20" fill="#fff"/>
+ <path d="M112 470 v-35 a33 33 0 0 1 66 0 v35 z" fill="#fff"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="26">
+ <text x="70" y="110">60% SAUDI</text>
+</g>
+</svg>

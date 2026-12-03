@@ -37,3 +37,13 @@ Author voice: Valeria Reutova, founder of hrme, a recruitment agency working in 
 6. Mark the plan entry: status "published", add date and slug.
 7. Check: no em dashes in the new pages (`grep -c '—'` must only hit the one old CSS comment line, if any), titles and h1 correct in EN and RU, blog index lists the article first.
 8. Commit and push to main. Cloudflare deploys in about a minute. Verify with curl that https://hrme.ae/blog/<slug>/ and https://hrme.ae/ru/blog/<slug>/ return 200 and the h1 is there.
+
+## ksa.hrme.ae (Saudi Arabia) articles
+The Saudi site lives in `ksa/` in the same repo (`ksa/public` is the site, deployed by its own Cloudflare worker with root directory `ksa`). Languages: English and Arabic (no Russian).
+- Plan: `ksa/content/plan.json`. Article files: `ksa/content/articles/<slug>.json` with en and ar blocks (tag, title, h1, desc, body), same fields as the UAE ones.
+- Same voice rules as above. Currency SAR. Mention Riyadh, Jeddah and Dammam/Khobar naturally. Saudization is part of almost every hiring topic: check current MHRSD rules with search before stating any quota.
+- Arabic is Modern Standard Arabic, clear and direct, a full translation in the same voice, not a summary. Tags: Sales/المبيعات, Hiring/التوظيف, Assistants/المساعدون, Marketing/التسويق, New office/مكتب جديد, Saudization/السعودة, Talent/المواهب.
+- End with an italic paragraph linking the matching UAE article on https://hrme.ae/blog/ when one exists.
+- Cover: `ksa/public/assets/blog/<name>.svg`, same style as the UAE covers.
+- Build: `python3 ksa/tools/blog.py` (rebuilds all KSA article pages, both blog indexes, sitemap block and footer link). Then mark the plan entry published.
+- Check: no em dashes, EN and AR title/h1 correct, then curl https://ksa.hrme.ae/blog/<slug>/ and https://ksa.hrme.ae/ar/blog/<slug>/ after push.
