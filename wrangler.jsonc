@@ -1,0 +1,8 @@
+{
+  // hrme.ae: static site served by the existing Cloudflare Worker
+  "name": "polished-base-5e1a",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
