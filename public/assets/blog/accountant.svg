@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#d6fa54"/>
+<g fill="none" stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- ledger -->
+ <path d="M170 150 h250 v300 h-250 z" fill="#fff"/>
+ <path d="M200 195 h190 M200 235 h190 M200 275 h190 M200 315 h130 M200 355 h170 M200 395 h110"/>
+ <path d="M330 185 v230" stroke-dasharray="4 10"/>
+ <!-- calculator -->
+ <rect x="440" y="230" width="150" height="210" rx="14" fill="#2a2ee0"/>
+ <rect x="462" y="252" width="106" height="44" rx="6" fill="#d6fa54"/>
+ <g fill="#fff"><rect x="462" y="314" width="28" height="24" rx="5"/><rect x="501" y="314" width="28" height="24" rx="5"/><rect x="540" y="314" width="28" height="24" rx="5"/>
+ <rect x="462" y="352" width="28" height="24" rx="5"/><rect x="501" y="352" width="28" height="24" rx="5"/><rect x="540" y="352" width="28" height="24" rx="5"/>
+ <rect x="462" y="390" width="28" height="24" rx="5"/><rect x="501" y="390" width="28" height="24" rx="5"/><rect x="540" y="390" width="28" height="24" rx="5" fill="#d6fa54"/></g>
+ <!-- magnifier -->
+ <circle cx="560" cy="150" r="62" fill="#fff"/>
+ <path d="M604 194 l58 58" stroke-width="18"/>
+ <path d="M542 132 q18 -14 38 0"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-weight="800" fill="#0b0b0c">
+ <text x="524" y="172" font-size="72">?</text>
+ <text x="88" y="140" font-size="96" transform="rotate(-12 110 110)">?</text>
+ <text x="660" y="470" font-size="80" transform="rotate(14 690 440)">?</text>
+ <text x="474" y="283" font-size="24" font-family="JetBrains Mono,monospace">VAT 5%</text>
+</g>
+</svg>

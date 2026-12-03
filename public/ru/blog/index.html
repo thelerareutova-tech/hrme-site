@@ -299,20 +299,66 @@ document.querySelectorAll('.hm-top').forEach(function(t){
 </style>
 <div class="cy">
 
-<section class="hero" style="padding-bottom:110px">
-  <div class="glow g-blue" style="left:-6%;top:-36%;width:1450px;height:1350px"></div>
-  <div class="wrap">
-    <h1>Найм в ОАЭ: <span class="hl">заметки из практики</span></h1>
-    <p class="hero-sub">Короткие практические статьи для основателей и руководителей, которые нанимают в ОАЭ. Зарплаты, сроки, вопросы на собеседовании и ошибки, по нашим собственным поискам.</p>
-    <div class="blog-grid">
-<a class="bcard" href="/ru/blog/hire-accountant-dubai-questions/"><img loading="lazy" src="/assets/blog-accountant-ru.webp" width="1920" height="1080" alt="hrme: Найм в ОАЭ: заметки из практики"><div><span>29 ноября 2026 &middot; 4 мин чтения</span><h3>Бухгалтер в Дубае: 5 вопросов, которые показывают реальный опыт в ОАЭ</h3><p>Как проверить бухгалтера в Дубае до найма: пять вопросов про корпоративный налог ОАЭ, НДС, аудит и отчётность, на что смотреть в ответах и вилки зарплат.</p></div></a>
-<a class="bcard" href="/ru/blog/recruitment-agency-fees-dubai/"><img loading="lazy" src="/assets/blog-fees-ru.webp" width="1920" height="1080" alt="hrme: Найм в ОАЭ: заметки из практики"><div><span>29 ноября 2026 &middot; 4 мин чтения</span><h3>Сколько стоит кадровое агентство в Дубае: фикс против процента</h3><p>Сколько берут кадровые агентства в Дубае и ОАЭ: 15-25% годовой зарплаты или фиксированная цена. Реальные цифры по ролям, что входит в стоимость и что спросить до подписания договора.</p></div></a>
-<a class="bcard" href="/ru/blog/first-hires-dubai-office/"><img loading="lazy" src="/assets/blog-first-hires-ru.webp" width="1920" height="1080" alt="hrme: Найм в ОАЭ: заметки из практики"><div><span>26 ноября 2026 &middot; 4 мин чтения</span><h3>Открываете офис в Дубае: кого нанимать первым (и сколько это стоит)</h3><p>Кого нанимать первым при открытии офиса в Дубае: офис-менеджер, бухгалтер, первый продавец. Вилки зарплат, вопросы на собеседовании и реальные сроки найма.</p></div></a>
-    </div>
-  </div>
-</section>
+<!--bl-start--><style>.bl{--paper:#f3f2ec;--ink:#0b0b0c;--mute:#5d6067;--lime:#d6fa54;--blue:#2a2ee0;--line:#d9d8d0;
+ background:var(--paper)!important;color:var(--ink);padding:120px 0 120px!important;font-family:'Inter',system-ui,sans-serif;position:relative;overflow:hidden}
+.bl *{box-sizing:border-box}
+.bl a{color:inherit;text-decoration:none}
+.bl-wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.bl-label{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--mute)}
+.bl h1,.bl h2,.bl h3{text-transform:none!important;color:var(--ink)}
+.bl-head h1{font-size:68px;line-height:1.02;font-weight:800;letter-spacing:-.03em;margin:18px 0 22px;max-width:900px}
+.bl-head h1 mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 90%,transparent 90%);color:var(--ink);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bl-head p{font-family:'JetBrains Mono',monospace;font-size:16px;line-height:1.7;color:#33363b;max-width:640px;margin:0}
+.bl-chips{display:flex;flex-wrap:wrap;gap:10px;margin:44px 0 52px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.bl-chip{font-family:'JetBrains Mono',monospace;font-size:14px;padding:10px 18px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.bl-chip i{font-style:normal;opacity:.5;margin-left:4px}
+.bl-chip:hover{background:#fff}
+.bl-chip.on{background:var(--ink);color:var(--lime)}
 
-<section class="form-sec">
+/* covers: chamfered frames like on наймлаб */
+.bl-cover{position:relative;aspect-ratio:16/11}
+.bl-panel{position:absolute;inset:0;clip-path:polygon(7% 0,100% 0,100% 86%,93% 100%,0 100%,0 14%);overflow:hidden;background:#e5e4dc}
+.bl-panel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+a:hover .bl-panel img{transform:scale(1.04)}
+
+/* featured */
+.bl-feat{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;margin-bottom:84px}
+.bl-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--mute)}
+.bl-meta b{font-weight:500;color:var(--ink);background:var(--lime);padding:3px 8px}
+.bl-feat .bl-meta b:first-child{background:var(--ink);color:var(--lime)}
+.bl-feat h2{font-size:40px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:20px 0 18px}
+.bl-feat p{font-size:17px;line-height:1.6;color:#33363b;margin:0 0 30px}
+.bl-btn{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:16px 26px;border:1.5px solid var(--ink);transition:.2s}
+.bl-feat:hover .bl-btn{background:var(--ink);color:var(--lime)}
+
+/* grid */
+.bl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 36px;padding-top:56px;border-top:1px solid var(--line)}
+.bl-card{display:flex;flex-direction:column}
+.bl-card .bl-cover{margin-bottom:22px}
+.bl-card h3{font-size:21px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px}
+.bl-card p{font-size:15px;line-height:1.6;color:#4a4d53;margin:0 0 16px}
+.bl-more{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.bl-more em{font-style:normal;display:inline-block;transition:transform .2s}
+.bl-card:hover .bl-more em{transform:translateX(5px)}
+.bl-card:hover h3{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:6px;text-underline-offset:-1px;text-decoration-skip-ink:none}
+
+@media (max-width:980px){
+ .bl{padding:120px 0 80px}
+ .bl h1,.bl h2,.bl h3{text-transform:none!important;color:var(--ink)}
+.bl-head h1{font-size:46px}
+ .bl-feat{grid-template-columns:1fr;gap:32px}
+ .bl-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:620px){
+ .bl-wrap{padding:0 18px}
+ .bl h1,.bl h2,.bl h3{text-transform:none!important;color:var(--ink)}
+.bl-head h1{font-size:34px}
+ .bl-head p{font-size:14px}
+ .bl-feat h2{font-size:28px}
+ .bl-grid{grid-template-columns:1fr;gap:44px}
+ .bl-chips{margin:32px 0 36px}
+}
+</style><section class="bl"><div class="bl-wrap"><div class="bl-head"><span class="bl-label">&lt;блог&gt;</span><h1>Найм в ОАЭ: <mark>заметки из практики</mark></h1><p>Короткие практические статьи для основателей и руководителей, которые нанимают в ОАЭ и в заливе. Зарплаты, сроки, вопросы на собеседовании и ошибки, из наших поисков.</p></div><div class="bl-chips"><button class="bl-chip on" data-f="*">Все <i>3</i></button><button class="bl-chip" data-f="Финансы">Финансы</button><button class="bl-chip" data-f="Стоимость">Стоимость</button><button class="bl-chip" data-f="Новый офис">Новый офис</button></div><a class="bl-feat" href="/ru/blog/hire-accountant-dubai-questions/" data-tag="Финансы"><div class="bl-cover big"><div class="bl-panel"><img src="/assets/blog/accountant.svg" alt="" loading="lazy"></div></div><div class="bl-ftext"><div class="bl-meta"><b>Новое</b><span>Финансы</span><span>29 ноября 2026 · 4 мин чтения</span></div><h2>Бухгалтер в Дубае: 5 вопросов, которые показывают реальный опыт в ОАЭ</h2><p>Пять вопросов про корпоративный налог ОАЭ, НДС, аудит и отчётность, на что смотреть в ответах и вилки зарплат.</p><span class="bl-btn">Читать статью</span></div></a><div class="bl-grid"><a class="bl-card" href="/ru/blog/recruitment-agency-fees-dubai/" data-tag="Стоимость"><div class="bl-cover"><div class="bl-panel"><img src="/assets/blog/fees.svg" alt="" loading="lazy"></div></div><div class="bl-meta"><b>Стоимость</b><span>29 ноября 2026</span></div><h3>Сколько стоит кадровое агентство в Дубае: фикс против процента</h3><p>15-25% годовой зарплаты или фиксированная цена. Реальные цифры по ролям, что входит в стоимость и что спросить до подписания договора.</p><span class="bl-more">Читать <em>&rarr;</em></span></a><a class="bl-card" href="/ru/blog/first-hires-dubai-office/" data-tag="Новый офис"><div class="bl-cover"><div class="bl-panel"><img src="/assets/blog/first-hires.svg" alt="" loading="lazy"></div></div><div class="bl-meta"><b>Новый офис</b><span>26 ноября 2026</span></div><h3>Открываете офис в Дубае: кого нанимать первым (и сколько это стоит)</h3><p>Офис-менеджер, бухгалтер, первый продавец. Вилки зарплат, вопросы на собеседовании и реальные сроки найма.</p><span class="bl-more">Читать <em>&rarr;</em></span></a></div></div></section><script>(function(){var b=document.querySelectorAll('.bl-chip'),c=document.querySelectorAll('[data-tag]');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.remove('on')});x.classList.add('on');var t=x.getAttribute('data-f');c.forEach(function(k){k.style.display=(t==='*'||k.getAttribute('data-tag')===t)?'':'none'})})})})();</script><!--bl-end--><section class="form-sec">
   <div class="form-stick"><img loading="lazy" decoding="async" width="1170" height="1129" src="/assets/brain_blur.webp" alt="hrme: Найм в ОАЭ: заметки из практики"></div>
   <div class="wrap">
     <h2>Хотите обсудить задачу?<br>Оставьте <span class="hl" style="font-style:italic">контакты</span>!</h2>

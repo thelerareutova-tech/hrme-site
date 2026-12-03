@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#2a2ee0"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- percent side: messy growing bars -->
+ <path d="M110 430 h230" fill="none" stroke="#fff"/>
+ <rect x="130" y="350" width="42" height="80" fill="#fff"/>
+ <rect x="190" y="290" width="42" height="140" fill="#fff"/>
+ <rect x="250" y="210" width="42" height="220" fill="#fff"/>
+ <path d="M120 330 L310 170" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="10 10"/>
+ <path d="M300 160 l22 4 -8 21" fill="none" stroke="#fff"/>
+ <!-- price tag fixed -->
+ <path d="M430 170 h210 l70 100 -70 100 h-210 z" fill="#d6fa54"/>
+ <circle cx="665" cy="270" r="14" fill="#2a2ee0"/>
+ <!-- coins -->
+ <ellipse cx="520" cy="470" rx="70" ry="22" fill="#d6fa54"/>
+ <path d="M450 470 v-26 M590 470 v-26" fill="none"/>
+ <ellipse cx="520" cy="444" rx="70" ry="22" fill="#d6fa54"/>
+ <ellipse cx="520" cy="418" rx="70" ry="22" fill="#fff"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-weight="800">
+ <text x="150" y="140" font-size="120" fill="#fff">%</text>
+ <text x="456" y="250" font-size="40" fill="#0b0b0c">FIXED</text>
+ <text x="456" y="312" font-size="56" fill="#0b0b0c">AED</text>
+ <text x="492" y="430" font-size="30" fill="#0b0b0c">AED</text>
+</g>
+</svg>

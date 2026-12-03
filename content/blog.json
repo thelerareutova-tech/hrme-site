@@ -1,0 +1,50 @@
+[
+ {
+  "slug": "hire-accountant-dubai-questions",
+  "date": "2026-11-29",
+  "min": 4,
+  "en": {
+   "tag": "Finance",
+   "title": "Hiring an accountant in Dubai: 5 questions that show real UAE experience",
+   "desc": "Five interview questions about UAE corporate tax, VAT, audit and reporting, what to listen for in the answers, and salary ranges."
+  },
+  "ru": {
+   "tag": "Финансы",
+   "title": "Бухгалтер в Дубае: 5 вопросов, которые показывают реальный опыт в ОАЭ",
+   "desc": "Пять вопросов про корпоративный налог ОАЭ, НДС, аудит и отчётность, на что смотреть в ответах и вилки зарплат."
+  },
+  "image": "/assets/blog/accountant.svg"
+ },
+ {
+  "slug": "recruitment-agency-fees-dubai",
+  "date": "2026-11-29",
+  "min": 4,
+  "en": {
+   "tag": "Fees",
+   "title": "How much does a recruitment agency cost in Dubai: fixed fee vs percentage",
+   "desc": "15 to 25 percent of the annual salary or a fixed fee. Real numbers by role, what the fee includes and what to ask before signing."
+  },
+  "ru": {
+   "tag": "Стоимость",
+   "title": "Сколько стоит кадровое агентство в Дубае: фикс против процента",
+   "desc": "15-25% годовой зарплаты или фиксированная цена. Реальные цифры по ролям, что входит в стоимость и что спросить до подписания договора."
+  },
+  "image": "/assets/blog/fees.svg"
+ },
+ {
+  "slug": "first-hires-dubai-office",
+  "date": "2026-11-26",
+  "min": 4,
+  "en": {
+   "tag": "New office",
+   "title": "Opening an office in Dubai: who to hire first (and what it costs)",
+   "desc": "Office manager, accountant, first salesperson. Salary ranges, interview questions and realistic hiring timelines."
+  },
+  "ru": {
+   "tag": "Новый офис",
+   "title": "Открываете офис в Дубае: кого нанимать первым (и сколько это стоит)",
+   "desc": "Офис-менеджер, бухгалтер, первый продавец. Вилки зарплат, вопросы на собеседовании и реальные сроки найма."
+  },
+  "image": "/assets/blog/first-hires.svg"
+ }
+]

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <!-- skyline -->
+ <path d="M60 470 h680"/>
+ <path d="M90 470 v-150 h70 v150 M180 470 v-230 h60 v230 M640 470 v-190 h70 v190"/>
+ <path d="M560 470 v-300 l40 -40 40 40 v300" />
+ <path d="M600 130 v-40"/>
+ <g stroke-width="4"><path d="M195 270 h30 M195 300 h30 M195 330 h30 M195 360 h30 M575 200 h50 M575 240 h50 M575 280 h50 M575 320 h50 M575 360 h50 M655 310 h40 M655 350 h40"/></g>
+</g>
+<!-- office door with three chairs -->
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <rect x="270" y="190" width="250" height="280" fill="#d6fa54"/>
+ <path d="M300 220 h190 v120 h-190 z" fill="#fff"/>
+ <g fill="#2a2ee0"><path d="M300 470 v-70 h40 v-40 h20 v110 z"/><path d="M375 470 v-70 h40 v-40 h20 v110 z"/><path d="M450 470 v-70 h40 v-40 h20 v110 z"/></g>
+ <circle cx="395" cy="275" r="28" fill="#fff"/>
+ <path d="M395 255 v20 l14 10" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#0b0b0c" font-size="22">
+ <text x="313" y="327">NEW OFFICE</text>
+</g>
+</svg>
