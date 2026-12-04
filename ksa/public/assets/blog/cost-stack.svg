@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M80 480 h640" stroke="#d6fa54" fill="none"/>
+ <!-- stack of layers: salary plus extras -->
+ <rect x="230" y="380" width="340" height="100" fill="#d6fa54"/>
+ <rect x="250" y="320" width="300" height="60" fill="#fff"/>
+ <rect x="270" y="262" width="260" height="58" fill="#2a2ee0"/>
+ <rect x="290" y="210" width="220" height="52" fill="#fff"/>
+ <rect x="310" y="162" width="180" height="48" fill="#d6fa54"/>
+ <!-- coin -->
+ <circle cx="640" cy="170" r="48" fill="#d6fa54"/>
+ <path d="M640 140 v60 M620 160 h40" fill="none"/>
+ <!-- iqama card -->
+ <rect x="90" y="250" width="110" height="72" rx="8" fill="#fff"/>
+ <circle cx="124" cy="278" r="12" fill="#2a2ee0"/>
+ <path d="M146 272 h36 M146 290 h36 M106 306 h78" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="226" y="110">15,000 = 17,000</text>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#0b0b0c" font-size="26">
+ <text x="330" y="438">SAR</text>
+</g>
+</svg>

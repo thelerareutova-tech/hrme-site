@@ -16,11 +16,13 @@
   "slug": "uae-or-saudi-arabia-first-office"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "The true cost of an employee in Saudi Arabia: salary, allowances, GOSI, iqama, Saudization",
   "cluster": "all",
   "owner_question": "How much does an employee really cost me in Riyadh?",
-  "notes": "Basic plus housing and transport, GOSI contributions for Saudis and expats, iqama and work permit fees, dependants levy, medical insurance, end of service benefit. Example calculation. Verify 2026 figures."
+  "notes": "Basic plus housing and transport, GOSI contributions for Saudis and expats, iqama and work permit fees, dependants levy, medical insurance, end of service benefit. Example calculation. Verify 2026 figures.",
+  "date": "2026-12-05",
+  "slug": "true-cost-of-employee-saudi-arabia"
  },
  {
   "status": "todo",

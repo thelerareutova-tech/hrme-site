@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M90 470 h620" stroke="#d6fa54" fill="none"/>
+ <!-- base block -->
+ <rect x="130" y="300" width="190" height="170" fill="#2a2ee0"/>
+ <rect x="130" y="300" width="190" height="40" fill="#fff"/>
+ <!-- commission stack growing, no cap -->
+ <rect x="360" y="380" width="80" height="90" fill="#d6fa54"/>
+ <rect x="460" y="300" width="80" height="170" fill="#d6fa54"/>
+ <rect x="560" y="200" width="80" height="270" fill="#d6fa54"/>
+ <path d="M590 170 l30 -60 30 60" fill="#fff"/>
+ <path d="M620 110 v-50" fill="none" stroke="#d6fa54"/>
+ <circle cx="250" cy="395" r="32" fill="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="130" y="520">BASE + COMMISSION</text>
+ <text x="228" y="404" font-size="30" fill="#0b0b0c">A</text>
+</g>
+</svg>

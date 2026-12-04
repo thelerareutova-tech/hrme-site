@@ -1,5 +1,21 @@
 [
  {
+  "slug": "true-cost-of-employee-saudi-arabia",
+  "date": "2026-12-05",
+  "min": 6,
+  "image": "/assets/blog/cost-stack.svg",
+  "en": {
+   "tag": "Hiring",
+   "title": "The true cost of an employee in Saudi Arabia: salary, GOSI, levy, iqama and end of service",
+   "desc": "What an employee really costs in Riyadh in 2026: package split, GOSI, the expat levy, iqama, insurance and end of service, with a worked example for an expat and a Saudi."
+  },
+  "ar": {
+   "tag": "التوظيف",
+   "title": "التكلفة الحقيقية للموظف في السعودية: الراتب والتأمينات والرسوم والإقامة ونهاية الخدمة",
+   "desc": "كم يكلف الموظف فعلاً في الرياض عام 2026: تقسيم الحزمة والتأمينات ورسم العمالة الوافدة والإقامة والتأمين الطبي ونهاية الخدمة، مع مثال محسوب لوافد وسعودي."
+  }
+ },
+ {
   "slug": "uae-or-saudi-arabia-first-office",
   "date": "2026-12-04",
   "min": 6,

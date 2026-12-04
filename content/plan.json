@@ -16,11 +16,13 @@
   "slug": "office-manager-pa-pro-dubai"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Sales salaries in the UAE 2026: base, commission and why cheap salespeople cost more",
   "cluster": "sales",
   "owner_question": "How much do I pay a salesperson in Dubai, base or commission?",
-  "notes": "Ranges by level (junior, experienced, senior/BDM), commission models by industry, OTE logic, differences Dubai / Abu Dhabi, by background (Gulf experience vs relocated). Link to build-sales-team-uae."
+  "notes": "Ranges by level (junior, experienced, senior/BDM), commission models by industry, OTE logic, differences Dubai / Abu Dhabi, by background (Gulf experience vs relocated). Link to build-sales-team-uae.",
+  "date": "2026-12-05",
+  "slug": "sales-salaries-uae-2026"
  },
  {
   "status": "todo",

@@ -78,5 +78,21 @@
    "title": "Офис-менеджер, ассистент или PRO: кто нужен новому офису в Дубае первым и сколько это стоит",
    "desc": "Один человек или трое? Что на самом деле делают офис-менеджер, ассистент и PRO в ОАЭ, зарплаты 2026 в AED, почему PRO лучше отдать на аутсорс и как проверить резюме."
   }
+ },
+ {
+  "slug": "sales-salaries-uae-2026",
+  "date": "2026-12-05",
+  "min": 6,
+  "image": "/assets/blog/sales-pay.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "Sales salaries in the UAE 2026: base, commission and why cheap salespeople cost more",
+   "desc": "How much to pay a salesperson in Dubai or Abu Dhabi in 2026: base ranges in AED by level, how to build an uncapped commission, and why the AED 7,000 hire is the expensive one."
+  },
+  "ru": {
+   "tag": "Продажи",
+   "title": "Зарплаты продажников в ОАЭ в 2026: оклад, комиссия и почему дешёвые продажники обходятся дороже",
+   "desc": "Сколько платить продажнику в Дубае или Абу-Даби в 2026: вилки оклада в AED по уровням, как построить комиссию без потолка и почему найм за AED 7 000 выходит дороже всех."
+  }
  }
 ]
