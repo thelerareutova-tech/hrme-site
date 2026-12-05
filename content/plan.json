@@ -25,11 +25,13 @@
   "slug": "sales-salaries-uae-2026"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Hiring an executive assistant in Dubai: salary, test task, timeline",
   "cluster": "assistants",
   "owner_question": "How much does an assistant cost in Dubai and how do I find a good one?",
-  "notes": "EA vs PA vs office manager, salary ranges, languages (English, Arabic, Russian), a practical test task, how long the search takes, what goes wrong."
+  "notes": "EA vs PA vs office manager, salary ranges, languages (English, Arabic, Russian), a practical test task, how long the search takes, what goes wrong.",
+  "date": "2026-12-06",
+  "slug": "executive-assistant-dubai-salary"
  },
  {
   "status": "todo",

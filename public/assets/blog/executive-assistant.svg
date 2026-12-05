@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M80 480 v-200 h110 v200"/>
+ <g stroke-width="4"><path d="M100 320 h70 M100 360 h70 M100 400 h70"/></g>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- calendar -->
+ <rect x="250" y="130" width="230" height="190" rx="12" fill="#fff"/>
+ <path d="M250 185 h230" />
+ <rect x="250" y="130" width="230" height="55" rx="12" fill="#d6fa54"/>
+ <g fill="#2a2ee0"><rect x="272" y="205" width="50" height="30" rx="5"/><rect x="340" y="250" width="50" height="30" rx="5"/></g>
+ <rect x="408" y="205" width="50" height="30" rx="5" fill="#d6fa54"/>
+ <!-- desk -->
+ <rect x="230" y="380" width="400" height="30" fill="#fff"/>
+ <path d="M250 410 v70 M610 410 v70" stroke="#d6fa54"/>
+ <!-- assistant -->
+ <circle cx="560" cy="250" r="36" fill="#2a2ee0"/>
+ <path d="M505 380 v-50 a55 55 0 0 1 110 0 v50 z" fill="#2a2ee0"/>
+ <!-- phone -->
+ <rect x="330" y="335" width="60" height="45" rx="8" fill="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="190" y="90">THE PERSON BEHIND YOU</text>
+</g>
+</svg>

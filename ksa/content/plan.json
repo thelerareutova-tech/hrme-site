@@ -25,11 +25,13 @@
   "slug": "true-cost-of-employee-saudi-arabia"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Office manager, PA or government relations: who a new Riyadh office needs first",
   "cluster": "assistants",
   "owner_question": "Who handles visas, Qiwa, the office and paperwork for me in Riyadh?",
-  "notes": "Admin roles and current Saudization rules for administrative and receptionist roles (check which are 100% Saudized), what to outsource, salary ranges, interview checks."
+  "notes": "Admin roles and current Saudization rules for administrative and receptionist roles (check which are 100% Saudized), what to outsource, salary ranges, interview checks.",
+  "date": "2026-12-06",
+  "slug": "office-manager-pa-government-relations-riyadh"
  },
  {
   "status": "todo",

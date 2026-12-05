@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M90 480 v-230 q0 -110 50 -130 q50 20 50 130 v230"/>
+ <path d="M115 150 q25 -35 50 0"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- reception desk -->
+ <path d="M280 480 v-120 h380 v120 z" fill="#2a2ee0"/>
+ <rect x="260" y="335" width="420" height="30" fill="#fff"/>
+ <!-- document with stamp -->
+ <rect x="330" y="190" width="150" height="140" fill="#fff"/>
+ <path d="M355 225 h100 M355 255 h100 M355 285 h60" fill="none"/>
+ <circle cx="450" cy="290" r="34" fill="#d6fa54"/>
+ <path d="M436 290 l10 10 18 -22" fill="none" stroke-width="7"/>
+ <!-- person -->
+ <circle cx="580" cy="250" r="34" fill="#d6fa54"/>
+ <path d="M530 335 v-30 a50 50 0 0 1 100 0 v30 z" fill="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="250" y="90">100% SAUDI DESK?</text>
+</g>
+</svg>
