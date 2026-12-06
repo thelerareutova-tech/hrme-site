@@ -1,85 +1,87 @@
 [
- {
-  "status": "published",
-  "date": "2026-12-03",
-  "slug": "build-sales-team-saudi-arabia",
-  "topic": "How to build a sales team in Saudi Arabia from zero: first hire, Saudization and what it costs",
-  "cluster": "sales"
- },
- {
-  "status": "published",
-  "topic": "UAE or Saudi Arabia: where to open the office and hire first",
-  "cluster": "all",
-  "owner_question": "Should I open in Dubai or Riyadh first, and where is it easier to hire?",
-  "notes": "Honest comparison for a foreign or UAE-based company: licensing basics in one paragraph each, Saudization vs Emiratisation, salary levels, talent pool, time to hire, RHQ rules for government contracts. Link to hrme.ae and to build-sales-team-saudi-arabia.",
-  "date": "2026-12-04",
-  "slug": "uae-or-saudi-arabia-first-office"
- },
- {
-  "status": "published",
-  "topic": "The true cost of an employee in Saudi Arabia: salary, allowances, GOSI, iqama, Saudization",
-  "cluster": "all",
-  "owner_question": "How much does an employee really cost me in Riyadh?",
-  "notes": "Basic plus housing and transport, GOSI contributions for Saudis and expats, iqama and work permit fees, dependants levy, medical insurance, end of service benefit. Example calculation. Verify 2026 figures.",
-  "date": "2026-12-05",
-  "slug": "true-cost-of-employee-saudi-arabia"
- },
- {
-  "status": "published",
-  "topic": "Office manager, PA or government relations: who a new Riyadh office needs first",
-  "cluster": "assistants",
-  "owner_question": "Who handles visas, Qiwa, the office and paperwork for me in Riyadh?",
-  "notes": "Admin roles and current Saudization rules for administrative and receptionist roles (check which are 100% Saudized), what to outsource, salary ranges, interview checks.",
-  "date": "2026-12-06",
-  "slug": "office-manager-pa-government-relations-riyadh"
- },
- {
-  "status": "todo",
-  "topic": "Hiring an executive assistant in Riyadh: Saudi nationals, salary, timeline",
-  "cluster": "assistants",
-  "owner_question": "How do I find a good assistant in Riyadh and what do I pay?",
-  "notes": "EA market, Saudi women in the workforce as a strong pool, salary ranges, languages, test task, timeline."
- },
- {
-  "status": "todo",
-  "topic": "Saudization in 2026 explained for a small company: what counts and what to plan",
-  "cluster": "all",
-  "owner_question": "What is Saudization and how many Saudis do I need?",
-  "notes": "Nitaqat bands in plain words, profession-specific quotas (sales, marketing, procurement, accounting, engineering), Qiwa contracts, salary thresholds, how a 5-10 person company plans hiring. Verify current rules. Link to /saudization/ page."
- },
- {
-  "status": "todo",
-  "topic": "Hiring Russian-speaking and CIS staff in Saudi Arabia: pool, salaries, visas",
-  "cluster": "russian-speaking",
-  "owner_question": "Can I bring Russian-speaking people to Riyadh, and what do they expect?",
-  "notes": "Where the pool is (often via Dubai), expectations vs UAE, family and lifestyle questions, which roles make sense given Saudization."
- },
- {
-  "status": "todo",
-  "topic": "Hiring Europeans in Saudi Arabia: packages, relocation and why they leave",
-  "cluster": "european",
-  "owner_question": "Will Europeans move to Riyadh and what will they cost?",
-  "notes": "Package structure, relocation, schools, what makes them stay, roles where it makes sense."
- },
- {
-  "status": "todo",
-  "topic": "Your first marketer in Saudi Arabia: Saudization, Arabic content and salaries",
-  "cluster": "marketing",
-  "owner_question": "I need marketing in Saudi Arabia, who do I hire?",
-  "notes": "60% Saudization for marketing, SAR 5,500 floor to count, Arabic-first content, agency vs in-house, salaries."
- },
- {
-  "status": "todo",
-  "topic": "Riyadh, Jeddah or Dammam: where to base your first team",
-  "cluster": "all",
-  "owner_question": "Which city should my Saudi office be in?",
-  "notes": "Talent pools, salary differences, industries, client proximity, government work and Riyadh."
- },
- {
-  "status": "todo",
-  "topic": "Sales salaries in Saudi Arabia 2026: base, allowances and commission",
-  "cluster": "sales",
-  "owner_question": "How much do I pay a salesperson in Saudi Arabia?",
-  "notes": "Ranges by level and city, allowances, commission models, Saudi vs expat expectations. Link to build-sales-team-saudi-arabia."
- }
+  {
+    "status": "published",
+    "date": "2026-12-03",
+    "slug": "build-sales-team-saudi-arabia",
+    "topic": "How to build a sales team in Saudi Arabia from zero: first hire, Saudization and what it costs",
+    "cluster": "sales"
+  },
+  {
+    "status": "published",
+    "topic": "UAE or Saudi Arabia: where to open the office and hire first",
+    "cluster": "all",
+    "owner_question": "Should I open in Dubai or Riyadh first, and where is it easier to hire?",
+    "notes": "Honest comparison for a foreign or UAE-based company: licensing basics in one paragraph each, Saudization vs Emiratisation, salary levels, talent pool, time to hire, RHQ rules for government contracts. Link to hrme.ae and to build-sales-team-saudi-arabia.",
+    "date": "2026-12-04",
+    "slug": "uae-or-saudi-arabia-first-office"
+  },
+  {
+    "status": "published",
+    "topic": "The true cost of an employee in Saudi Arabia: salary, allowances, GOSI, iqama, Saudization",
+    "cluster": "all",
+    "owner_question": "How much does an employee really cost me in Riyadh?",
+    "notes": "Basic plus housing and transport, GOSI contributions for Saudis and expats, iqama and work permit fees, dependants levy, medical insurance, end of service benefit. Example calculation. Verify 2026 figures.",
+    "date": "2026-12-05",
+    "slug": "true-cost-of-employee-saudi-arabia"
+  },
+  {
+    "status": "published",
+    "topic": "Office manager, PA or government relations: who a new Riyadh office needs first",
+    "cluster": "assistants",
+    "owner_question": "Who handles visas, Qiwa, the office and paperwork for me in Riyadh?",
+    "notes": "Admin roles and current Saudization rules for administrative and receptionist roles (check which are 100% Saudized), what to outsource, salary ranges, interview checks.",
+    "date": "2026-12-06",
+    "slug": "office-manager-pa-government-relations-riyadh"
+  },
+  {
+    "status": "published",
+    "topic": "Hiring an executive assistant in Riyadh: Saudi nationals, salary, timeline",
+    "cluster": "assistants",
+    "owner_question": "How do I find a good assistant in Riyadh and what do I pay?",
+    "notes": "EA market, Saudi women in the workforce as a strong pool, salary ranges, languages, test task, timeline.",
+    "date": "2026-12-07",
+    "slug": "hiring-executive-assistant-riyadh"
+  },
+  {
+    "status": "todo",
+    "topic": "Saudization in 2026 explained for a small company: what counts and what to plan",
+    "cluster": "all",
+    "owner_question": "What is Saudization and how many Saudis do I need?",
+    "notes": "Nitaqat bands in plain words, profession-specific quotas (sales, marketing, procurement, accounting, engineering), Qiwa contracts, salary thresholds, how a 5-10 person company plans hiring. Verify current rules. Link to /saudization/ page."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring Russian-speaking and CIS staff in Saudi Arabia: pool, salaries, visas",
+    "cluster": "russian-speaking",
+    "owner_question": "Can I bring Russian-speaking people to Riyadh, and what do they expect?",
+    "notes": "Where the pool is (often via Dubai), expectations vs UAE, family and lifestyle questions, which roles make sense given Saudization."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring Europeans in Saudi Arabia: packages, relocation and why they leave",
+    "cluster": "european",
+    "owner_question": "Will Europeans move to Riyadh and what will they cost?",
+    "notes": "Package structure, relocation, schools, what makes them stay, roles where it makes sense."
+  },
+  {
+    "status": "todo",
+    "topic": "Your first marketer in Saudi Arabia: Saudization, Arabic content and salaries",
+    "cluster": "marketing",
+    "owner_question": "I need marketing in Saudi Arabia, who do I hire?",
+    "notes": "60% Saudization for marketing, SAR 5,500 floor to count, Arabic-first content, agency vs in-house, salaries."
+  },
+  {
+    "status": "todo",
+    "topic": "Riyadh, Jeddah or Dammam: where to base your first team",
+    "cluster": "all",
+    "owner_question": "Which city should my Saudi office be in?",
+    "notes": "Talent pools, salary differences, industries, client proximity, government work and Riyadh."
+  },
+  {
+    "status": "todo",
+    "topic": "Sales salaries in Saudi Arabia 2026: base, allowances and commission",
+    "cluster": "sales",
+    "owner_question": "How much do I pay a salesperson in Saudi Arabia?",
+    "notes": "Ranges by level and city, allowances, commission models, Saudi vs expat expectations. Link to build-sales-team-saudi-arabia."
+  }
 ]

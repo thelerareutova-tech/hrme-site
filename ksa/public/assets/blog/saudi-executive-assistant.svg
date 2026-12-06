@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M90 480 v-260 l30 -50 l30 50 v260"/>
+ <path d="M175 480 v-160 h50 v160"/>
+ <path d="M640 480 v-200 h70 v200"/>
+ <path d="M655 230 q20 -30 40 0"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- desk -->
+ <rect x="250" y="390" width="360" height="28" fill="#fff"/>
+ <path d="M270 418 v62 M590 418 v62" stroke="#d6fa54"/>
+ <!-- diary with three clashes -->
+ <rect x="290" y="150" width="210" height="190" rx="12" fill="#fff"/>
+ <rect x="290" y="150" width="210" height="48" rx="12" fill="#d6fa54"/>
+ <rect x="312" y="215" width="70" height="28" rx="5" fill="#2a2ee0"/>
+ <rect x="330" y="255" width="90" height="28" rx="5" fill="#d6fa54"/>
+ <rect x="350" y="295" width="70" height="28" rx="5" fill="#2a2ee0"/>
+ <!-- assistant -->
+ <circle cx="545" cy="270" r="34" fill="#d6fa54"/>
+ <path d="M530 238 q15 -30 45 -8 q-8 30 -8 40 z" fill="#2a2ee0"/>
+ <path d="M490 390 v-30 a55 55 0 0 1 110 0 v30 z" fill="#2a2ee0"/>
+ <!-- laptop -->
+ <rect x="440" y="350" width="60" height="40" rx="6" fill="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="160" y="90">THE ONE WHO KNOWS WHO SIGNS</text>
+</g>
+</svg>

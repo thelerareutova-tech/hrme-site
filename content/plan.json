@@ -1,127 +1,129 @@
 [
- {
-  "status": "published",
-  "date": "2026-12-03",
-  "slug": "build-sales-team-uae",
-  "topic": "How to build a sales team in the UAE from zero: who to hire first, what it costs, and the first 90 days",
-  "cluster": "sales"
- },
- {
-  "status": "published",
-  "topic": "Office manager, PA or PRO: who a new Dubai office needs first",
-  "cluster": "assistants",
-  "owner_question": "I need someone to handle visas, the office, paperwork and calls. Who do I hire, one person or three?",
-  "notes": "Compare the three roles, what each does in the UAE in practice, what to outsource to a PRO agency, salary ranges for office manager / PA / PRO, interview check that the person really ran an office in the UAE, common owner mistakes.",
-  "date": "2026-12-04",
-  "slug": "office-manager-pa-pro-dubai"
- },
- {
-  "status": "published",
-  "topic": "Sales salaries in the UAE 2026: base, commission and why cheap salespeople cost more",
-  "cluster": "sales",
-  "owner_question": "How much do I pay a salesperson in Dubai, base or commission?",
-  "notes": "Ranges by level (junior, experienced, senior/BDM), commission models by industry, OTE logic, differences Dubai / Abu Dhabi, by background (Gulf experience vs relocated). Link to build-sales-team-uae.",
-  "date": "2026-12-05",
-  "slug": "sales-salaries-uae-2026"
- },
- {
-  "status": "published",
-  "topic": "Hiring an executive assistant in Dubai: salary, test task, timeline",
-  "cluster": "assistants",
-  "owner_question": "How much does an assistant cost in Dubai and how do I find a good one?",
-  "notes": "EA vs PA vs office manager, salary ranges, languages (English, Arabic, Russian), a practical test task, how long the search takes, what goes wrong.",
-  "date": "2026-12-06",
-  "slug": "executive-assistant-dubai-salary"
- },
- {
-  "status": "todo",
-  "topic": "Hiring Russian-speaking staff in Dubai: where they are, salaries, visas, mistakes",
-  "cluster": "russian-speaking",
-  "owner_question": "I want a Russian-speaking team in Dubai. Where do I find them and what do they expect?",
-  "notes": "Where the pool lives (relocated 2022-2024, CIS professionals, students), salary expectations, visa and relocation, which roles are easy and which are hard, mistakes (hiring for language only)."
- },
- {
-  "status": "todo",
-  "topic": "The true cost of an employee in the UAE: salary, visa, insurance, gratuity",
-  "cluster": "all",
-  "owner_question": "How much does an employee really cost me in Dubai with visa and insurance?",
-  "notes": "Full cost stack on top of salary: visa and Emirates ID, medical insurance, end of service gratuity, free zone vs mainland differences, example calculation for a 15,000 AED salary. Mention Abu Dhabi and other emirates where rules differ."
- },
- {
-  "status": "todo",
-  "topic": "How to sell to different nationalities in the UAE: what works with whom",
-  "cluster": "sales",
-  "owner_question": "There are so many nationalities here, how do I sell to them?",
-  "notes": "Practical, respectful, no stereotypes as jokes: decision speed, relationship vs price, who decides, WhatsApp vs email, meetings. Tie to hiring a salesperson who already knows this."
- },
- {
-  "status": "todo",
-  "topic": "Your first marketer in Dubai: generalist, agency or freelancer",
-  "cluster": "marketing",
-  "owner_question": "I need marketing but I don't know who: one person or an agency?",
-  "notes": "When a generalist beats an agency, what a first marketer does in a small UAE company, salary ranges, how to check real results, mistakes."
- },
- {
-  "status": "todo",
-  "topic": "Hiring your first employee in the UAE: contract, probation, visa, timeline",
-  "cluster": "all",
-  "owner_question": "I'm hiring in the UAE for the first time, how does it work?",
-  "notes": "Step by step: offer, MOHRE or free zone contract, probation rules, visa timeline, what the owner must do and what the PRO does. Keep it practical, current 2026 rules, verify with search."
- },
- {
-  "status": "todo",
-  "topic": "Hiring Europeans in Dubai: relocation, salary expectations and why they leave",
-  "cluster": "european",
-  "owner_question": "I want European staff. Are they more expensive? Will they leave in a year?",
-  "notes": "Salary expectations vs home market, relocation package, what makes them stay, which roles make sense, mistakes."
- },
- {
-  "status": "todo",
-  "topic": "Salary expectations by nationality in the UAE: what the market really pays",
-  "cluster": "all",
-  "owner_question": "Why do candidates from different countries ask for such different salaries?",
-  "notes": "Factual and careful: expectations are driven by home market, Gulf experience and visa situation, not by passport as such. Explain the mechanics, give examples by role, say what a fair offer looks like."
- },
- {
-  "status": "todo",
-  "topic": "Marketing salaries in Dubai 2026: from coordinator to head of marketing",
-  "cluster": "marketing",
-  "owner_question": "How much do I pay a marketer in Dubai?",
-  "notes": "Ranges by level, performance vs brand roles, agency background vs in-house, Abu Dhabi notes."
- },
- {
-  "status": "todo",
-  "topic": "How to tell a closer from a passenger when hiring sales: interview and test task",
-  "cluster": "sales",
-  "owner_question": "How do I know the salesperson is good and not just a talker?",
-  "notes": "Interview questions, a test task that takes 48 hours, reference checks that work in the UAE, red flags, the two-week rule."
- },
- {
-  "status": "todo",
-  "topic": "Hiring yourself vs a recruitment agency in the UAE: real time and cost",
-  "cluster": "fees",
-  "owner_question": "Should I search myself or use an agency?",
-  "notes": "Honest comparison: owner's hours, job board costs, time to hire, agency fee, when self-hiring makes sense. Link to recruitment-agency-fees-dubai."
- },
- {
-  "status": "todo",
-  "topic": "Hiring a Russian-speaking assistant in Dubai: where they are and what they expect",
-  "cluster": "russian-speaking",
-  "owner_question": "I want a Russian-speaking assistant in Dubai",
-  "notes": "Pool, salary expectations, what to check, visa, mistakes. Link to the EA article."
- },
- {
-  "status": "todo",
-  "topic": "Accountant, controller or CFO: who a small UAE company needs",
-  "cluster": "finance",
-  "owner_question": "Do I need an accountant, a controller or a CFO?",
-  "notes": "By company size and stage, what each does, salary ranges, part-time options, when to upgrade. Link to hire-accountant-dubai-questions."
- },
- {
-  "status": "todo",
-  "topic": "Family office staff in Dubai: roles and salaries",
-  "cluster": "family-office",
-  "owner_question": "I'm setting up a family office in Dubai, who do I hire?",
-  "notes": "Core roles (head, investment analyst, accountant, EA, house staff), salaries, discretion and reference checks, how long each search takes."
- }
+  {
+    "status": "published",
+    "date": "2026-12-03",
+    "slug": "build-sales-team-uae",
+    "topic": "How to build a sales team in the UAE from zero: who to hire first, what it costs, and the first 90 days",
+    "cluster": "sales"
+  },
+  {
+    "status": "published",
+    "topic": "Office manager, PA or PRO: who a new Dubai office needs first",
+    "cluster": "assistants",
+    "owner_question": "I need someone to handle visas, the office, paperwork and calls. Who do I hire, one person or three?",
+    "notes": "Compare the three roles, what each does in the UAE in practice, what to outsource to a PRO agency, salary ranges for office manager / PA / PRO, interview check that the person really ran an office in the UAE, common owner mistakes.",
+    "date": "2026-12-04",
+    "slug": "office-manager-pa-pro-dubai"
+  },
+  {
+    "status": "published",
+    "topic": "Sales salaries in the UAE 2026: base, commission and why cheap salespeople cost more",
+    "cluster": "sales",
+    "owner_question": "How much do I pay a salesperson in Dubai, base or commission?",
+    "notes": "Ranges by level (junior, experienced, senior/BDM), commission models by industry, OTE logic, differences Dubai / Abu Dhabi, by background (Gulf experience vs relocated). Link to build-sales-team-uae.",
+    "date": "2026-12-05",
+    "slug": "sales-salaries-uae-2026"
+  },
+  {
+    "status": "published",
+    "topic": "Hiring an executive assistant in Dubai: salary, test task, timeline",
+    "cluster": "assistants",
+    "owner_question": "How much does an assistant cost in Dubai and how do I find a good one?",
+    "notes": "EA vs PA vs office manager, salary ranges, languages (English, Arabic, Russian), a practical test task, how long the search takes, what goes wrong.",
+    "date": "2026-12-06",
+    "slug": "executive-assistant-dubai-salary"
+  },
+  {
+    "status": "published",
+    "topic": "Hiring Russian-speaking staff in Dubai: where they are, salaries, visas, mistakes",
+    "cluster": "russian-speaking",
+    "owner_question": "I want a Russian-speaking team in Dubai. Where do I find them and what do they expect?",
+    "notes": "Where the pool lives (relocated 2022-2024, CIS professionals, students), salary expectations, visa and relocation, which roles are easy and which are hard, mistakes (hiring for language only).",
+    "date": "2026-12-07",
+    "slug": "russian-speaking-staff-dubai"
+  },
+  {
+    "status": "todo",
+    "topic": "The true cost of an employee in the UAE: salary, visa, insurance, gratuity",
+    "cluster": "all",
+    "owner_question": "How much does an employee really cost me in Dubai with visa and insurance?",
+    "notes": "Full cost stack on top of salary: visa and Emirates ID, medical insurance, end of service gratuity, free zone vs mainland differences, example calculation for a 15,000 AED salary. Mention Abu Dhabi and other emirates where rules differ."
+  },
+  {
+    "status": "todo",
+    "topic": "How to sell to different nationalities in the UAE: what works with whom",
+    "cluster": "sales",
+    "owner_question": "There are so many nationalities here, how do I sell to them?",
+    "notes": "Practical, respectful, no stereotypes as jokes: decision speed, relationship vs price, who decides, WhatsApp vs email, meetings. Tie to hiring a salesperson who already knows this."
+  },
+  {
+    "status": "todo",
+    "topic": "Your first marketer in Dubai: generalist, agency or freelancer",
+    "cluster": "marketing",
+    "owner_question": "I need marketing but I don't know who: one person or an agency?",
+    "notes": "When a generalist beats an agency, what a first marketer does in a small UAE company, salary ranges, how to check real results, mistakes."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring your first employee in the UAE: contract, probation, visa, timeline",
+    "cluster": "all",
+    "owner_question": "I'm hiring in the UAE for the first time, how does it work?",
+    "notes": "Step by step: offer, MOHRE or free zone contract, probation rules, visa timeline, what the owner must do and what the PRO does. Keep it practical, current 2026 rules, verify with search."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring Europeans in Dubai: relocation, salary expectations and why they leave",
+    "cluster": "european",
+    "owner_question": "I want European staff. Are they more expensive? Will they leave in a year?",
+    "notes": "Salary expectations vs home market, relocation package, what makes them stay, which roles make sense, mistakes."
+  },
+  {
+    "status": "todo",
+    "topic": "Salary expectations by nationality in the UAE: what the market really pays",
+    "cluster": "all",
+    "owner_question": "Why do candidates from different countries ask for such different salaries?",
+    "notes": "Factual and careful: expectations are driven by home market, Gulf experience and visa situation, not by passport as such. Explain the mechanics, give examples by role, say what a fair offer looks like."
+  },
+  {
+    "status": "todo",
+    "topic": "Marketing salaries in Dubai 2026: from coordinator to head of marketing",
+    "cluster": "marketing",
+    "owner_question": "How much do I pay a marketer in Dubai?",
+    "notes": "Ranges by level, performance vs brand roles, agency background vs in-house, Abu Dhabi notes."
+  },
+  {
+    "status": "todo",
+    "topic": "How to tell a closer from a passenger when hiring sales: interview and test task",
+    "cluster": "sales",
+    "owner_question": "How do I know the salesperson is good and not just a talker?",
+    "notes": "Interview questions, a test task that takes 48 hours, reference checks that work in the UAE, red flags, the two-week rule."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring yourself vs a recruitment agency in the UAE: real time and cost",
+    "cluster": "fees",
+    "owner_question": "Should I search myself or use an agency?",
+    "notes": "Honest comparison: owner's hours, job board costs, time to hire, agency fee, when self-hiring makes sense. Link to recruitment-agency-fees-dubai."
+  },
+  {
+    "status": "todo",
+    "topic": "Hiring a Russian-speaking assistant in Dubai: where they are and what they expect",
+    "cluster": "russian-speaking",
+    "owner_question": "I want a Russian-speaking assistant in Dubai",
+    "notes": "Pool, salary expectations, what to check, visa, mistakes. Link to the EA article."
+  },
+  {
+    "status": "todo",
+    "topic": "Accountant, controller or CFO: who a small UAE company needs",
+    "cluster": "finance",
+    "owner_question": "Do I need an accountant, a controller or a CFO?",
+    "notes": "By company size and stage, what each does, salary ranges, part-time options, when to upgrade. Link to hire-accountant-dubai-questions."
+  },
+  {
+    "status": "todo",
+    "topic": "Family office staff in Dubai: roles and salaries",
+    "cluster": "family-office",
+    "owner_question": "I'm setting up a family office in Dubai, who do I hire?",
+    "notes": "Core roles (head, investment analyst, accountant, EA, house staff), salaries, discretion and reference checks, how long each search takes."
+  }
 ]

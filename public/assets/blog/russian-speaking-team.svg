@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M80 480 v-120 h60 v120 M160 480 v-180 h70 v180 M250 480 v-90 h50 v90"/>
+ <path d="M600 480 v-60 h40 v60 M660 480 v-110 h60 v110"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- bubble one -->
+ <path d="M150 130 h230 a20 20 0 0 1 20 20 v100 a20 20 0 0 1 -20 20 h-150 l-50 40 v-40 h-30 a20 20 0 0 1 -20 -20 v-100 a20 20 0 0 1 20 -20 z" fill="#d6fa54"/>
+ <path d="M190 175 h170 M190 210 h120" fill="none"/>
+ <!-- bubble two -->
+ <path d="M440 190 h210 a20 20 0 0 1 20 20 v90 a20 20 0 0 1 -20 20 h-30 v40 l-50 -40 h-130 a20 20 0 0 1 -20 -20 v-90 a20 20 0 0 1 20 -20 z" fill="#2a2ee0"/>
+ <path d="M470 235 h150 M470 270 h100" fill="none" stroke="#fff"/>
+ <!-- filter funnel -->
+ <path d="M300 340 h200 l-70 70 v50 l-60 -30 v-20 z" fill="#fff"/>
+ <circle cx="340" cy="320" r="10" fill="#d6fa54"/><circle cx="400" cy="305" r="10" fill="#2a2ee0"/><circle cx="460" cy="320" r="10" fill="#fff"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="170" y="90">LANGUAGE IS A FILTER</text>
+</g>
+</svg>

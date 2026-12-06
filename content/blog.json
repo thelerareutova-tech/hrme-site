@@ -110,5 +110,21 @@
    "title": "Найм executive assistant в Дубае: сколько она стоит, как её проверить и сколько занимает поиск",
    "desc": "EA, PA или офис-менеджер? Зарплаты 2026 в AED по уровням, что добавляют арабский и русский, тестовое задание на 45 минут, срок поиска 4-8 недель и что идёт не так."
   }
+ },
+ {
+  "slug": "russian-speaking-staff-dubai",
+  "date": "2026-12-07",
+  "min": 6,
+  "image": "/assets/blog/russian-speaking-team.svg",
+  "en": {
+   "tag": "Russian-speaking",
+   "title": "Hiring Russian-speaking staff in Dubai: where they are, what they cost and the mistakes to avoid",
+   "desc": "Where the Russian-speaking pool lives, 2026 salary ranges in AED by role, visa timing, which roles are easy or hard to fill, and the four mistakes owners make."
+  },
+  "ru": {
+   "tag": "Русскоязычные",
+   "title": "Найм русскоязычных сотрудников в Дубае: где они, сколько стоят и каких ошибок избежать",
+   "desc": "Где живёт русскоязычный пул, вилки зарплат в AED на 2026 год по ролям, сроки виз, какие роли найти легко, а какие трудно, и четыре ошибки владельцев."
+  }
  }
 ]
