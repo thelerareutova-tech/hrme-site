@@ -43,11 +43,13 @@
     "slug": "hiring-executive-assistant-riyadh"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Saudization in 2026 explained for a small company: what counts and what to plan",
     "cluster": "all",
     "owner_question": "What is Saudization and how many Saudis do I need?",
-    "notes": "Nitaqat bands in plain words, profession-specific quotas (sales, marketing, procurement, accounting, engineering), Qiwa contracts, salary thresholds, how a 5-10 person company plans hiring. Verify current rules. Link to /saudization/ page."
+    "notes": "Nitaqat bands in plain words, profession-specific quotas (sales, marketing, procurement, accounting, engineering), Qiwa contracts, salary thresholds, how a 5-10 person company plans hiring. Verify current rules. Link to /saudization/ page.",
+    "date": "2026-12-08",
+    "slug": "saudization-2026-small-company"
   },
   {
     "status": "todo",

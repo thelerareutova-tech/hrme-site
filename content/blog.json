@@ -126,5 +126,21 @@
    "title": "Найм русскоязычных сотрудников в Дубае: где они, сколько стоят и каких ошибок избежать",
    "desc": "Где живёт русскоязычный пул, вилки зарплат в AED на 2026 год по ролям, сроки виз, какие роли найти легко, а какие трудно, и четыре ошибки владельцев."
   }
+ },
+ {
+  "slug": "true-cost-employee-uae",
+  "date": "2026-12-08",
+  "min": 6,
+  "image": "/assets/blog/true-cost-uae.svg",
+  "en": {
+   "tag": "Finance",
+   "title": "The true cost of an employee in the UAE: what AED 15,000 a month really costs you",
+   "desc": "Visa, insurance, gratuity and tickets on top of salary: a line-by-line 2026 example for a AED 15,000 package, mainland and free zone, plus the Emiratisation cost."
+  },
+  "ru": {
+   "tag": "Финансы",
+   "title": "Сколько на самом деле стоит сотрудник в ОАЭ: во что вам обходятся AED 15,000 в месяц",
+   "desc": "Виза, страховка, gratuity и билеты сверх зарплаты: расчёт по строкам на 2026 год для пакета AED 15,000, материк и свободная зона, плюс расходы на эмиратизацию."
+  }
  }
 ]

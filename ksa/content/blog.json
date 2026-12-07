@@ -1,5 +1,21 @@
 [
  {
+  "slug": "saudization-2026-small-company",
+  "date": "2026-12-08",
+  "min": 6,
+  "image": "/assets/blog/saudization-bands.svg",
+  "en": {
+   "tag": "Saudization",
+   "title": "Saudization in 2026 for a small company: what counts, which jobs are closed and how to plan",
+   "desc": "Nitaqat bands in plain words, who counts as a Saudi at SAR 4,000 and above, the 2026 quotas for sales, marketing, admin and more, and how a 5-10 person team plans hiring."
+  },
+  "ar": {
+   "tag": "السعودة",
+   "title": "السعودة في 2026 للشركة الصغيرة: ما الذي يُحتسب، وأي الوظائف مغلقة، وكيف تخطط",
+   "desc": "نطاقات بكلمات بسيطة، ومن يُحتسب سعودياً عند 4,000 ريال فأكثر، ونسب 2026 للمبيعات والتسويق والدعم الإداري وغيرها، وكيف يخطط فريق من 5 إلى 10 أشخاص للتوظيف."
+  }
+ },
+ {
   "slug": "hiring-executive-assistant-riyadh",
   "date": "2026-12-07",
   "min": 6,

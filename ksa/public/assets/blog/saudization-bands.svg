@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- five band bars, growing -->
+ <rect x="90" y="360" width="90" height="90" fill="#fff"/>
+ <rect x="200" y="320" width="90" height="130" fill="#d6fa54"/>
+ <rect x="310" y="270" width="90" height="180" fill="#d6fa54"/>
+ <rect x="420" y="215" width="90" height="235" fill="#d6fa54"/>
+ <rect x="530" y="160" width="90" height="290" fill="#2a2ee0"/>
+ <path d="M70 450 h570" stroke="#fff" fill="none"/>
+ <!-- people row, some lime -->
+ <circle cx="130" cy="120" r="20" fill="#d6fa54"/><path d="M100 185 q30 -50 60 0 z" fill="#d6fa54"/>
+ <circle cx="220" cy="120" r="20" fill="#fff"/><path d="M190 185 q30 -50 60 0 z" fill="#fff"/>
+ <circle cx="310" cy="120" r="20" fill="#d6fa54"/><path d="M280 185 q30 -50 60 0 z" fill="#d6fa54"/>
+ <circle cx="400" cy="120" r="20" fill="#fff"/><path d="M370 185 q30 -50 60 0 z" fill="#fff"/>
+ <!-- gate / stamp -->
+ <circle cx="690" cy="190" r="58" fill="#d6fa54"/>
+ <path d="M664 190 l18 18 34 -38" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="90" y="500">NITAQAT BANDS</text>
+</g>
+</svg>

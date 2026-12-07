@@ -43,11 +43,13 @@
     "slug": "russian-speaking-staff-dubai"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "The true cost of an employee in the UAE: salary, visa, insurance, gratuity",
     "cluster": "all",
     "owner_question": "How much does an employee really cost me in Dubai with visa and insurance?",
-    "notes": "Full cost stack on top of salary: visa and Emirates ID, medical insurance, end of service gratuity, free zone vs mainland differences, example calculation for a 15,000 AED salary. Mention Abu Dhabi and other emirates where rules differ."
+    "notes": "Full cost stack on top of salary: visa and Emirates ID, medical insurance, end of service gratuity, free zone vs mainland differences, example calculation for a 15,000 AED salary. Mention Abu Dhabi and other emirates where rules differ.",
+    "date": "2026-12-08",
+    "slug": "true-cost-employee-uae"
   },
   {
     "status": "todo",
