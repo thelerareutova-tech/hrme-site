@@ -52,11 +52,13 @@
     "slug": "true-cost-employee-uae"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "How to sell to different nationalities in the UAE: what works with whom",
     "cluster": "sales",
     "owner_question": "There are so many nationalities here, how do I sell to them?",
-    "notes": "Practical, respectful, no stereotypes as jokes: decision speed, relationship vs price, who decides, WhatsApp vs email, meetings. Tie to hiring a salesperson who already knows this."
+    "notes": "Practical, respectful, no stereotypes as jokes: decision speed, relationship vs price, who decides, WhatsApp vs email, meetings. Tie to hiring a salesperson who already knows this.",
+    "date": "2026-12-09",
+    "slug": "sell-to-different-nationalities-uae"
   },
   {
     "status": "todo",

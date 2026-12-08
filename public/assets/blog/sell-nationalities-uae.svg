@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- four buyers -->
+ <circle cx="150" cy="330" r="38" fill="#d6fa54"/><path d="M90 480 v-60 a60 60 0 0 1 120 0 v60 z" fill="#d6fa54"/>
+ <circle cx="320" cy="330" r="38" fill="#fff"/><path d="M260 480 v-60 a60 60 0 0 1 120 0 v60 z" fill="#2a2ee0"/>
+ <circle cx="490" cy="330" r="38" fill="#2a2ee0"/><path d="M430 480 v-60 a60 60 0 0 1 120 0 v60 z" fill="#fff"/>
+ <circle cx="660" cy="330" r="38" fill="#fff"/><path d="M600 480 v-60 a60 60 0 0 1 120 0 v60 z" fill="#d6fa54"/>
+ <!-- coffee cup -->
+ <path d="M115 215 h70 v40 a35 35 0 0 1 -70 0 z" fill="#fff"/><path d="M185 225 a15 15 0 0 1 0 28" fill="none"/>
+ <!-- documents -->
+ <rect x="285" y="190" width="70" height="90" fill="#fff"/><path d="M297 215 h46 M297 235 h46 M297 255 h30" fill="none"/>
+ <!-- phone with bubble -->
+ <rect x="465" y="185" width="50" height="95" rx="10" fill="#d6fa54"/><circle cx="490" cy="265" r="5" fill="#0b0b0c"/><path d="M530 200 h60 v34 h-35 l-12 12 v-12 h-13 z" fill="#fff"/>
+ <!-- stamp -->
+ <rect x="635" y="190" width="50" height="40" fill="#2a2ee0"/><rect x="620" y="230" width="80" height="30" fill="#fff"/><path d="M625 280 h70" fill="none" stroke="#fff"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="270" y="100">WHO SIGNS? HOW?</text>
+</g>
+</svg>

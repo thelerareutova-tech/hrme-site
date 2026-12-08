@@ -52,11 +52,13 @@
     "slug": "saudization-2026-small-company"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Hiring Russian-speaking and CIS staff in Saudi Arabia: pool, salaries, visas",
     "cluster": "russian-speaking",
     "owner_question": "Can I bring Russian-speaking people to Riyadh, and what do they expect?",
-    "notes": "Where the pool is (often via Dubai), expectations vs UAE, family and lifestyle questions, which roles make sense given Saudization."
+    "notes": "Where the pool is (often via Dubai), expectations vs UAE, family and lifestyle questions, which roles make sense given Saudization.",
+    "date": "2026-12-09",
+    "slug": "russian-speaking-staff-saudi-arabia"
   },
   {
     "status": "todo",

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#d6fa54" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <path d="M40 480 h720"/>
+ <path d="M560 480 v-150 h50 v150 M630 480 v-220 h70 v220"/>
+</g>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- speech bubble -->
+ <path d="M90 150 h250 a20 20 0 0 1 20 20 v90 a20 20 0 0 1 -20 20 h-150 l-50 40 v-40 h-50 a20 20 0 0 1 -20 -20 v-90 a20 20 0 0 1 20 -20 z" fill="#d6fa54"/>
+ <path d="M120 195 h190 M120 230 h120" fill="none"/>
+ <!-- plane / visa arrow -->
+ <path d="M390 300 h200 l-30 -30 M590 300 l-30 30" fill="none" stroke="#fff"/>
+ <!-- passport -->
+ <rect x="160" y="340" width="110" height="140" rx="8" fill="#2a2ee0"/>
+ <circle cx="215" cy="395" r="22" fill="#fff"/><path d="M185 450 h60" fill="none" stroke="#fff"/>
+ <!-- stop 90 days badge -->
+ <circle cx="420" cy="410" r="62" fill="#fff"/><path d="M380 450 l80 -80" fill="none" stroke="#0b0b0c"/>
+ <circle cx="420" cy="410" r="40" fill="none" stroke="#2a2ee0"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="90" y="100">VISA-FREE IS NOT A WORK VISA</text>
+</g>
+</svg>

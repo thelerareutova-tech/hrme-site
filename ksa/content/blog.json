@@ -1,5 +1,21 @@
 [
  {
+  "slug": "russian-speaking-staff-saudi-arabia",
+  "date": "2026-12-09",
+  "min": 6,
+  "image": "/assets/blog/russian-speaking-ksa.svg",
+  "en": {
+   "tag": "Hiring",
+   "title": "Hiring Russian-speaking staff in Saudi Arabia: which roles work, what they cost and the Saudization limits",
+   "desc": "Russia-Saudi visa-free entry is not a work visa. Where the pool lives, SAR salary ranges for Riyadh, the roles closed by Saudization and the roles that make sense."
+  },
+  "ar": {
+   "tag": "التوظيف",
+   "title": "توظيف الناطقين بالروسية في السعودية: أي الأدوار تصلح، وكم تكلّف، وحدود السعودة",
+   "desc": "الإعفاء المتبادل من التأشيرة بين روسيا والسعودية ليس تأشيرة عمل. أين المرشحون، ونطاقات الرواتب بالريال في الرياض، والأدوار المغلقة بسبب السعودة والأدوار المناسبة."
+  }
+ },
+ {
   "slug": "saudization-2026-small-company",
   "date": "2026-12-08",
   "min": 6,

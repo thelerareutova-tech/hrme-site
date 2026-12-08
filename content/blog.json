@@ -142,5 +142,21 @@
    "title": "Сколько на самом деле стоит сотрудник в ОАЭ: во что вам обходятся AED 15,000 в месяц",
    "desc": "Виза, страховка, gratuity и билеты сверх зарплаты: расчёт по строкам на 2026 год для пакета AED 15,000, материк и свободная зона, плюс расходы на эмиратизацию."
   }
+ },
+ {
+  "slug": "sell-to-different-nationalities-uae",
+  "date": "2026-12-09",
+  "min": 6,
+  "image": "/assets/blog/sell-nationalities-uae.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "How to sell to different nationalities in the UAE: four buyer types and who to hire",
+   "desc": "Owner-led, corporate, small business and government buyers in the UAE: who decides, which channel works, how long it takes, and the sales profile to hire for each."
+  },
+  "ru": {
+   "tag": "Продажи",
+   "title": "Как продавать разным национальностям в ОАЭ: четыре типа покупателей и кого нанимать",
+   "desc": "Семейный бизнес, корпорации, малый бизнес и госзаказчики в ОАЭ: кто решает, какой канал работает, сколько длится сделка и какого продавца нанимать под каждый тип."
+  }
  }
 ]
