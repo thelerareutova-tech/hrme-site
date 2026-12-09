@@ -61,11 +61,13 @@
     "slug": "russian-speaking-staff-saudi-arabia"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Hiring Europeans in Saudi Arabia: packages, relocation and why they leave",
     "cluster": "european",
     "owner_question": "Will Europeans move to Riyadh and what will they cost?",
-    "notes": "Package structure, relocation, schools, what makes them stay, roles where it makes sense."
+    "notes": "Package structure, relocation, schools, what makes them stay, roles where it makes sense.",
+    "date": "2026-12-10",
+    "slug": "hiring-europeans-saudi-arabia-packages"
   },
   {
     "status": "todo",

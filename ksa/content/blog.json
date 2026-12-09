@@ -1,5 +1,21 @@
 [
  {
+  "slug": "hiring-europeans-saudi-arabia-packages",
+  "date": "2026-12-10",
+  "min": 6,
+  "image": "/assets/blog/europeans-ksa.svg",
+  "en": {
+   "tag": "Talent",
+   "title": "Hiring Europeans in Saudi Arabia: what the package must include and why they leave",
+   "desc": "Will a European move to Riyadh, and what does it cost? Package structure in SAR, housing, schooling, levies, the roles that make sense and the reasons they leave."
+  },
+  "ar": {
+   "tag": "المواهب",
+   "title": "توظيف الأوروبيين في السعودية: ماذا يجب أن تتضمن الحزمة ولماذا يغادرون",
+   "desc": "هل ينتقل الأوروبي إلى الرياض وكم يكلفك؟ هيكل الحزمة بالريال، السكن، المدارس، الرسوم، الأدوار المناسبة وأسباب المغادرة."
+  }
+ },
+ {
   "slug": "russian-speaking-staff-saudi-arabia",
   "date": "2026-12-09",
   "min": 6,

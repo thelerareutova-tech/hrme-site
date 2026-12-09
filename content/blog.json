@@ -158,5 +158,21 @@
    "title": "Как продавать разным национальностям в ОАЭ: четыре типа покупателей и кого нанимать",
    "desc": "Семейный бизнес, корпорации, малый бизнес и госзаказчики в ОАЭ: кто решает, какой канал работает, сколько длится сделка и какого продавца нанимать под каждый тип."
   }
+ },
+ {
+  "slug": "first-marketer-dubai-generalist-agency",
+  "date": "2026-12-10",
+  "min": 6,
+  "image": "/assets/blog/first-marketer-uae.svg",
+  "en": {
+   "tag": "Marketing",
+   "title": "Your first marketer in Dubai: generalist, agency or freelancer, and what each costs",
+   "desc": "One in-house generalist, an agency retainer or a freelancer? Salary ranges in AED, when each option wins in a small UAE company, and how to check real results."
+  },
+  "ru": {
+   "tag": "Маркетинг",
+   "title": "Первый маркетолог в Дубае: универсал, агентство или фрилансер, и сколько каждый стоит",
+   "desc": "Один маркетолог в штате, агентство на ретейнере или фрилансер? Вилки зарплат в дирхамах, когда что выигрывает в небольшой компании в ОАЭ и как проверить реальные результаты."
+  }
  }
 ]

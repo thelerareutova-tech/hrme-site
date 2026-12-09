@@ -61,11 +61,13 @@
     "slug": "sell-to-different-nationalities-uae"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Your first marketer in Dubai: generalist, agency or freelancer",
     "cluster": "marketing",
     "owner_question": "I need marketing but I don't know who: one person or an agency?",
-    "notes": "When a generalist beats an agency, what a first marketer does in a small UAE company, salary ranges, how to check real results, mistakes."
+    "notes": "When a generalist beats an agency, what a first marketer does in a small UAE company, salary ranges, how to check real results, mistakes.",
+    "date": "2026-12-10",
+    "slug": "first-marketer-dubai-generalist-agency"
   },
   {
     "status": "todo",
