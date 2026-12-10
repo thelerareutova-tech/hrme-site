@@ -70,11 +70,13 @@
     "slug": "first-marketer-dubai-generalist-agency"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Hiring your first employee in the UAE: contract, probation, visa, timeline",
     "cluster": "all",
     "owner_question": "I'm hiring in the UAE for the first time, how does it work?",
-    "notes": "Step by step: offer, MOHRE or free zone contract, probation rules, visa timeline, what the owner must do and what the PRO does. Keep it practical, current 2026 rules, verify with search."
+    "notes": "Step by step: offer, MOHRE or free zone contract, probation rules, visa timeline, what the owner must do and what the PRO does. Keep it practical, current 2026 rules, verify with search.",
+    "date": "2026-12-11",
+    "slug": "first-employee-uae-contract-probation-visa"
   },
   {
     "status": "todo",

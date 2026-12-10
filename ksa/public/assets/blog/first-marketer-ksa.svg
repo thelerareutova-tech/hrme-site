@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- megaphone -->
+ <path d="M120 250 L330 160 V390 L120 300 z" fill="#d6fa54"/>
+ <rect x="90" y="245" width="50" height="60" rx="8" fill="#fff"/>
+ <path d="M150 310 l20 90 h50 l-20 -80" fill="#2a2ee0"/>
+ <!-- sound arcs -->
+ <path d="M370 220 q40 55 0 110 M410 190 q70 85 0 170" fill="none" stroke="#d6fa54"/>
+ <!-- speech bubbles -->
+ <path d="M520 110 h200 a20 20 0 0 1 20 20 v90 a20 20 0 0 1 -20 20 h-130 l-40 40 v-40 h-30 a20 20 0 0 1 -20 -20 v-90 a20 20 0 0 1 20 -20 z" fill="#fff"/>
+ <path d="M540 150 h180 M540 185 h120" fill="none"/>
+ <path d="M520 330 h200 a20 20 0 0 1 20 20 v80 a20 20 0 0 1 -20 20 h-30 v40 l-40 -40 h-130 a20 20 0 0 1 -20 -20 v-80 a20 20 0 0 1 20 -20 z" fill="#2a2ee0"/>
+ <circle cx="580" cy="390" r="10" fill="#fff"/><circle cx="620" cy="390" r="10" fill="#fff"/><circle cx="660" cy="390" r="10" fill="#fff"/>
+ <!-- 60% badge -->
+ <circle cx="250" cy="450" r="50" fill="#fff"/>
+ <path d="M228 472 l44 -44" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="60" y="80">ARABIC FIRST</text>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#fff" font-size="26">
+ <text x="60" y="525">SAR 5,500 FLOOR</text>
+</g>
+</svg>

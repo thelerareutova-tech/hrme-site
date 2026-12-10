@@ -70,11 +70,13 @@
     "slug": "hiring-europeans-saudi-arabia-packages"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Your first marketer in Saudi Arabia: Saudization, Arabic content and salaries",
     "cluster": "marketing",
     "owner_question": "I need marketing in Saudi Arabia, who do I hire?",
-    "notes": "60% Saudization for marketing, SAR 5,500 floor to count, Arabic-first content, agency vs in-house, salaries."
+    "notes": "60% Saudization for marketing, SAR 5,500 floor to count, Arabic-first content, agency vs in-house, salaries.",
+    "date": "2026-12-11",
+    "slug": "first-marketer-saudi-arabia-saudization-arabic"
   },
   {
     "status": "todo",

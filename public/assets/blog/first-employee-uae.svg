@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- contract page -->
+ <rect x="110" y="120" width="300" height="360" rx="10" fill="#fff"/>
+ <path d="M150 180 h220 M150 220 h220 M150 260 h160" fill="none"/>
+ <path d="M150 400 q30 -40 50 0 t50 0 t50 0" fill="none" stroke="#2a2ee0"/>
+ <!-- stamp -->
+ <circle cx="340" cy="320" r="52" fill="#d6fa54"/>
+ <path d="M316 320 l18 18 34 -38" fill="none"/>
+ <!-- passport -->
+ <rect x="470" y="170" width="170" height="230" rx="12" fill="#2a2ee0"/>
+ <circle cx="555" cy="260" r="38" fill="#d6fa54"/>
+ <path d="M500 350 h110" fill="none" stroke="#fff"/>
+ <!-- calendar six months -->
+ <rect x="560" y="360" width="170" height="130" rx="10" fill="#d6fa54"/>
+ <path d="M560 400 h170 M600 360 v-24 M690 360 v-24" fill="none"/>
+ <path d="M585 430 h30 M640 430 h30 M695 430 h20 M585 462 h30 M640 462 h30" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="60" y="80">OFFER, PERMIT, THEN DAY ONE</text>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#fff" font-size="26">
+ <text x="60" y="525">6 MONTHS</text>
+</g>
+</svg>
