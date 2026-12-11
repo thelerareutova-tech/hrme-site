@@ -190,5 +190,21 @@
    "title": "Первый сотрудник в ОАЭ: контракт, испытательный срок, виза и реальные сроки",
    "desc": "Пошаговый гид для владельцев на 2026 год: оффер, контракт MOHRE, испытательный срок шесть месяцев, порядок визы, кто что делает с PRO и одно правило, которое нельзя нарушать."
   }
+ },
+ {
+  "slug": "hiring-europeans-dubai-relocation-salary",
+  "date": "2026-12-12",
+  "min": 6,
+  "image": "/assets/blog/europeans-dubai.svg",
+  "en": {
+   "tag": "Hiring",
+   "title": "Hiring Europeans in Dubai: what the package costs and why they leave",
+   "desc": "Are Europeans more expensive in Dubai? Salary ranges in AED, a relocation package, school fees and the four reasons they leave after two or three years."
+  },
+  "ru": {
+   "tag": "Найм",
+   "title": "Найм европейцев в Дубае: сколько стоит пакет и почему они уезжают",
+   "desc": "Европейцы в Дубае дороже? Вилки зарплат в AED, релокационный пакет, плата за школу и четыре причины, по которым они уходят через два-три года после переезда."
+  }
  }
 ]

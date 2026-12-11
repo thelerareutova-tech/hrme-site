@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<!-- coast and land -->
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M120 120 l300 -40 l200 60 l60 120 l-50 130 l-190 80 l-230 -20 l-110 -120 z" fill="#d6fa54"/>
+ <path d="M60 330 q40 -40 80 -10 l-20 90 q-60 20 -60 -80z" fill="#2a2ee0"/>
+ <path d="M700 230 q60 10 50 90 q-40 40 -80 -10z" fill="#2a2ee0"/>
+ <!-- Riyadh tower -->
+ <path d="M400 330 v-120 q0 -50 22 -60 q22 10 22 60 v120 z" fill="#fff"/>
+ <path d="M412 190 q10 -16 22 0" fill="none"/>
+ <!-- Jeddah port crane -->
+ <path d="M190 330 v-90 h70 M260 240 v30 M190 240 l-30 -20" fill="none" stroke="#0b0b0c"/>
+ <rect x="170" y="330" width="60" height="26" fill="#fff"/>
+ <!-- Dammam derrick -->
+ <path d="M590 340 l30 -110 l30 110 z M600 300 h40 M610 265 h20" fill="#fff"/>
+</g>
+<!-- routes -->
+<g stroke="#0b0b0c" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="4 14">
+ <path d="M240 340 Q320 380 410 340"/><path d="M440 340 Q520 390 600 345"/>
+</g>
+<g fill="#0b0b0c"><circle cx="422" cy="342" r="10"/><circle cx="215" cy="364" r="10"/><circle cx="620" cy="348" r="10"/></g>
+<text x="60" y="515" font-family="JetBrains Mono,monospace" font-weight="700" font-size="24" fill="#d6fa54">WHERE DOES THE CLIENT SIGN?</text>
+</svg>

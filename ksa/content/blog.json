@@ -1,5 +1,21 @@
 [
  {
+  "slug": "riyadh-jeddah-dammam-where-first-team",
+  "date": "2026-12-12",
+  "min": 6,
+  "image": "/assets/blog/three-cities-ksa.svg",
+  "en": {
+   "tag": "Hiring",
+   "title": "Riyadh, Jeddah or Dammam: where to base your first Saudi team",
+   "desc": "Which Saudi city for your first team? What each of Riyadh, Jeddah and Dammam is good for, salary and rent in SAR, why Saudization is the same everywhere."
+  },
+  "ar": {
+   "tag": "التوظيف",
+   "title": "الرياض أم جدة أم الدمام: أين تضع فريقك السعودي الأول",
+   "desc": "أي مدينة سعودية لفريقك الأول؟ ما يميز الرياض وجدة والدمام لكل قطاع، والرواتب والإيجارات بالريال، ولماذا السعودة واحدة في كل المدن مهما اخترت."
+  }
+ },
+ {
   "slug": "first-marketer-saudi-arabia-saudization-arabic",
   "date": "2026-12-11",
   "min": 6,

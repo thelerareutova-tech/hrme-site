@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- suitcase -->
+ <path d="M300 200 v-40 h110 v40" fill="none" stroke="#d6fa54"/>
+ <rect x="230" y="200" width="250" height="190" rx="20" fill="#d6fa54"/>
+ <path d="M290 200 v190 M420 200 v190" stroke="#0b0b0c"/>
+ <rect x="335" y="270" width="40" height="34" rx="6" fill="#fff"/>
+ <!-- star tags of Europe -->
+ <rect x="480" y="150" width="140" height="96" rx="8" fill="#2a2ee0" transform="rotate(10 550 198)"/>
+ <g fill="#d6fa54" transform="rotate(10 550 198)"><circle cx="550" cy="174" r="7"/><circle cx="570" cy="180" r="7"/><circle cx="578" cy="198" r="7"/><circle cx="570" cy="216" r="7"/><circle cx="550" cy="222" r="7"/><circle cx="530" cy="216" r="7"/><circle cx="522" cy="198" r="7"/><circle cx="530" cy="180" r="7"/></g>
+ <!-- plane -->
+ <path d="M90 140 l150 -30 l-60 70 l40 10 l-30 36 l-30 -34 l-70 -10 z" fill="#fff"/>
+ <!-- wheels -->
+ <circle cx="280" cy="410" r="20" fill="#fff"/><circle cx="430" cy="410" r="20" fill="#fff"/>
+</g>
+<g stroke="#d6fa54" stroke-width="6" stroke-linecap="round" fill="none">
+ <path d="M60 470 h680"/>
+ <!-- small skyline -->
+ <path d="M560 470 v-90 h30 v90 M600 470 v-140 l15 -40 15 40 v140 M640 470 v-70 h30 v70"/>
+ <path d="M130 300 q60 -60 120 0" stroke-dasharray="4 14"/>
+</g>
+<text x="60" y="520" font-family="JetBrains Mono,monospace" font-weight="700" font-size="24" fill="#d6fa54">ONE WAY TICKET. THEN SCHOOL FEES.</text>
+</svg>

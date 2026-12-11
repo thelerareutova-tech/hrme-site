@@ -79,11 +79,13 @@
     "slug": "first-employee-uae-contract-probation-visa"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Hiring Europeans in Dubai: relocation, salary expectations and why they leave",
     "cluster": "european",
     "owner_question": "I want European staff. Are they more expensive? Will they leave in a year?",
-    "notes": "Salary expectations vs home market, relocation package, what makes them stay, which roles make sense, mistakes."
+    "notes": "Salary expectations vs home market, relocation package, what makes them stay, which roles make sense, mistakes.",
+    "date": "2026-12-12",
+    "slug": "hiring-europeans-dubai-relocation-salary"
   },
   {
     "status": "todo",

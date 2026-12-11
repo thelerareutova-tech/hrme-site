@@ -79,11 +79,13 @@
     "slug": "first-marketer-saudi-arabia-saudization-arabic"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Riyadh, Jeddah or Dammam: where to base your first team",
     "cluster": "all",
     "owner_question": "Which city should my Saudi office be in?",
-    "notes": "Talent pools, salary differences, industries, client proximity, government work and Riyadh."
+    "notes": "Talent pools, salary differences, industries, client proximity, government work and Riyadh.",
+    "date": "2026-12-12",
+    "slug": "riyadh-jeddah-dammam-where-first-team"
   },
   {
     "status": "todo",
