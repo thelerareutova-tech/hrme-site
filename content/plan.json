@@ -88,11 +88,13 @@
     "slug": "hiring-europeans-dubai-relocation-salary"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Salary expectations by nationality in the UAE: what the market really pays",
     "cluster": "all",
     "owner_question": "Why do candidates from different countries ask for such different salaries?",
-    "notes": "Factual and careful: expectations are driven by home market, Gulf experience and visa situation, not by passport as such. Explain the mechanics, give examples by role, say what a fair offer looks like."
+    "notes": "Factual and careful: expectations are driven by home market, Gulf experience and visa situation, not by passport as such. Explain the mechanics, give examples by role, say what a fair offer looks like.",
+    "date": "2026-12-13",
+    "slug": "salary-expectations-by-nationality-uae"
   },
   {
     "status": "todo",

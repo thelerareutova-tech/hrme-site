@@ -206,5 +206,21 @@
    "title": "Найм европейцев в Дубае: сколько стоит пакет и почему они уезжают",
    "desc": "Европейцы в Дубае дороже? Вилки зарплат в AED, релокационный пакет, плата за школу и четыре причины, по которым они уходят через два-три года после переезда."
   }
+ },
+ {
+  "slug": "salary-expectations-by-nationality-uae",
+  "date": "2026-12-13",
+  "min": 6,
+  "image": "/assets/blog/salary-expectations-uae.svg",
+  "en": {
+   "tag": "Hiring",
+   "title": "Why candidates ask for such different salaries in the UAE, and what a fair offer looks like",
+   "desc": "Two candidates, same job, AED 14,000 versus 24,000. How home salary, Gulf experience and visa status set the ask, with 2026 ranges and how to make a fair offer."
+  },
+  "ru": {
+   "tag": "Найм",
+   "title": "Почему кандидаты в ОАЭ просят такие разные зарплаты и как выглядит честный оффер",
+   "desc": "Двое кандидатов, одна работа, AED 14 000 и 24 000. Как зарплата дома, опыт в Заливе и виза формируют запрос, вилки на 2026 год и как сделать честный оффер."
+  }
  }
 ]

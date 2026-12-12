@@ -88,10 +88,12 @@
     "slug": "riyadh-jeddah-dammam-where-first-team"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Sales salaries in Saudi Arabia 2026: base, allowances and commission",
     "cluster": "sales",
     "owner_question": "How much do I pay a salesperson in Saudi Arabia?",
-    "notes": "Ranges by level and city, allowances, commission models, Saudi vs expat expectations. Link to build-sales-team-saudi-arabia."
+    "notes": "Ranges by level and city, allowances, commission models, Saudi vs expat expectations. Link to build-sales-team-saudi-arabia.",
+    "date": "2026-12-13",
+    "slug": "sales-salaries-saudi-arabia-2026"
   }
 ]

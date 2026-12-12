@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M90 470 h620" stroke="#d6fa54" fill="none"/>
+ <!-- three stacked factors forming one pile -->
+ <rect x="110" y="380" width="150" height="90" fill="#fff"/>
+ <rect x="110" y="300" width="150" height="80" fill="#2a2ee0"/>
+ <rect x="110" y="250" width="150" height="50" fill="#d6fa54"/>
+ <!-- tall pile -->
+ <rect x="330" y="400" width="150" height="70" fill="#fff"/>
+ <rect x="330" y="300" width="150" height="100" fill="#2a2ee0"/>
+ <rect x="330" y="200" width="150" height="100" fill="#d6fa54"/>
+ <rect x="330" y="130" width="150" height="70" fill="#fff"/>
+ <!-- passport shape, crossed out -->
+ <rect x="550" y="250" width="130" height="170" rx="12" fill="#2a2ee0"/>
+ <circle cx="615" cy="320" r="28" fill="#d6fa54"/>
+ <path d="M530 230 L700 440" stroke="#d6fa54" fill="none" stroke-width="12"/>
+ <path d="M185 200 v-70 m-25 25 l25 -25 l25 25" fill="none" stroke="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="110" y="520">SAME ROLE, TWO PILES</text>
+</g>
+</svg>

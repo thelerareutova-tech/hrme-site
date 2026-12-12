@@ -1,5 +1,21 @@
 [
  {
+  "slug": "sales-salaries-saudi-arabia-2026",
+  "date": "2026-12-13",
+  "min": 6,
+  "image": "/assets/blog/sales-pay-ksa.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "Sales salaries in Saudi Arabia in 2026: what to pay in Riyadh and Jeddah, and how Saudization changes it",
+   "desc": "What to pay a salesperson in Riyadh, Jeddah or Dammam in 2026: SAR ranges by level, allowances, commission and what the 60% Saudization rule does to your hiring plan."
+  },
+  "ar": {
+   "tag": "المبيعات",
+   "title": "رواتب المبيعات في السعودية 2026: كم تدفع في الرياض وجدة وكيف تغيّرها السعودة",
+   "desc": "كم تدفع لمندوب مبيعات في الرياض أو جدة أو الدمام عام 2026: نطاقات بالريال حسب المستوى، والبدلات، والعمولة، وأثر نسبة السعودة 60% على خطة التوظيف."
+  }
+ },
+ {
   "slug": "riyadh-jeddah-dammam-where-first-team",
   "date": "2026-12-12",
   "min": 6,
