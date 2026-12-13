@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- megaphone -->
+ <path d="M120 250 L330 160 V390 L120 300 z" fill="#d6fa54"/>
+ <rect x="80" y="240" width="60" height="70" rx="10" fill="#fff"/>
+ <path d="M160 310 l20 90 h50 l-20 -80" fill="#2a2ee0"/>
+ <!-- funnel -->
+ <path d="M420 130 H720 L610 270 V400 L530 440 V270 z" fill="#2a2ee0"/>
+ <path d="M440 150 H700 L690 165 H450 z" fill="#fff"/>
+ <circle cx="470" cy="100" r="16" fill="#d6fa54"/>
+ <circle cx="560" cy="85" r="16" fill="#fff"/>
+ <circle cx="650" cy="100" r="16" fill="#d6fa54"/>
+ <!-- coin out of funnel -->
+ <circle cx="570" cy="480" r="38" fill="#d6fa54"/>
+ <path d="M570 456 v48 M554 468 h32" fill="none"/>
+ <!-- sound waves -->
+ <path d="M350 220 q30 30 0 60 M375 195 q50 55 0 110" fill="none" stroke="#d6fa54"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="60" y="520">LEADS IN, AED OUT</text>
+</g>
+</svg>

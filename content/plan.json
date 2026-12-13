@@ -97,11 +97,13 @@
     "slug": "salary-expectations-by-nationality-uae"
   },
   {
-    "status": "todo",
+    "status": "published",
     "topic": "Marketing salaries in Dubai 2026: from coordinator to head of marketing",
     "cluster": "marketing",
     "owner_question": "How much do I pay a marketer in Dubai?",
-    "notes": "Ranges by level, performance vs brand roles, agency background vs in-house, Abu Dhabi notes."
+    "notes": "Ranges by level, performance vs brand roles, agency background vs in-house, Abu Dhabi notes.",
+    "date": "2026-12-14",
+    "slug": "marketing-salaries-dubai-2026"
   },
   {
     "status": "todo",

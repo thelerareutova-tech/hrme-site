@@ -222,5 +222,21 @@
    "title": "Почему кандидаты в ОАЭ просят такие разные зарплаты и как выглядит честный оффер",
    "desc": "Двое кандидатов, одна работа, AED 14 000 и 24 000. Как зарплата дома, опыт в Заливе и виза формируют запрос, вилки на 2026 год и как сделать честный оффер."
   }
+ },
+ {
+  "slug": "marketing-salaries-dubai-2026",
+  "date": "2026-12-14",
+  "min": 6,
+  "image": "/assets/blog/marketing-pay.svg",
+  "en": {
+   "tag": "Marketing",
+   "title": "Marketing salaries in Dubai 2026: what to pay from coordinator to head of marketing",
+   "desc": "What a marketer costs in Dubai and Abu Dhabi in 2026: AED ranges from coordinator to head of marketing, performance vs brand roles, and why the title is not the price."
+  },
+  "ru": {
+   "tag": "Маркетинг",
+   "title": "Зарплаты маркетологов в Дубае в 2026: сколько платить от координатора до head of marketing",
+   "desc": "Сколько стоит маркетолог в Дубае и Абу-Даби в 2026: диапазоны в AED от координатора до head of marketing, performance и бренд, и почему цену определяет не должность."
+  }
  }
 ]
