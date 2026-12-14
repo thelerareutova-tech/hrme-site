@@ -57,3 +57,4 @@ Pages like /accountant-recruitment-dubai/ and /ru/accountant-recruitment-dubai/ 
 - New and changed pages are sent to Bing and Yandex automatically after every push (tools/indexnow.py, GitHub Action "IndexNow").
 - Phone on the site: +971 56 284 7783 (footer of every page, About page, llms.txt, EmploymentAgency markup). No legal entity details on the site for now.
 - After adding URLs to public/sitemap.xml run `python3 tools/sitemap_fix.py`: it adds the EN/RU alternates and missing lastmod dates.
+- Salary guide (/salary-guide-uae-2026/, EN and RU) is built by `cd tools && python3 salary_guide.py`. Its figures are kept in that script and must match the hub and role pages; change them together. Salary articles in the blog should link to it.

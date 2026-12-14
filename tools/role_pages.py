@@ -36,6 +36,7 @@ L = {
         "roles_intro": "Pages by role: ",
         "blog_intro": "From our blog: ",
         "hub_roles_intro": "Separate pages by role: ",
+        "guide": "All roles in one table: <a {st} href=\"/salary-guide-uae-2026/\">UAE salary guide 2026</a>.",
     },
     "ru": {
         "pre": "ru/", "hl": "в ОАЭ", "home": "Главная",
@@ -49,6 +50,7 @@ L = {
         "roles_intro": "Страницы по ролям: ",
         "blog_intro": "Из нашего блога: ",
         "hub_roles_intro": "Отдельные страницы по ролям: ",
+        "guide": "Все роли в одной таблице: <a {st} href=\"/ru/salary-guide-uae-2026/\">зарплаты в ОАЭ 2026</a>.",
     },
 }
 A_ST = 'style="color:#fff;text-decoration:underline"'
@@ -298,10 +300,11 @@ def build_page(t, cl, role, siblings):
       %s
     </div>
     %s
+    <p class="ev-outro" style="margin-top:18px;max-width:860px">%s</p>
   </div>
 </section>
 
-""" % (t.labels[4], d["sal_ttl"], srow, t.sal_outro)
+""" % (t.labels[4], d["sal_ttl"], srow, t.sal_outro, ll["guide"].format(st=A_ST))
 
     # 10 real cases, copied from the hub page of the cluster
     sec10 = hub_cases
@@ -368,7 +371,7 @@ def update_hub(cl, lang):
     path = os.path.join(PUB, ll["pre"], cl["hub"], "index.html")
     s = read(path)
     links = ", ".join('<a %s href="%s%s/">%s</a>' % (A_ST, pre, r["slug"], link_name(r, lang)) for r in cl["roles"])
-    para = '<!-- role-links --><p class="ev-outro" style="margin-top:18px">%s%s.</p><!-- /role-links -->' % (ll["hub_roles_intro"], links)
+    para = '<!-- role-links --><p class="ev-outro" style="margin-top:18px">%s%s. %s</p><!-- /role-links -->' % (ll["hub_roles_intro"], links, ll["guide"].format(st=A_ST))
     if "<!-- role-links -->" in s:
         s = re.sub(r"<!-- role-links -->.*?<!-- /role-links -->", lambda m: para, s, flags=re.S)
     else:
