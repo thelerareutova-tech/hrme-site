@@ -27,6 +27,8 @@ SITES = [
 # A push that touches these files resubmits everything.
 FULL_TRIGGERS = {".github/workflows/indexnow.yml", "tools/indexnow.py"}
 ZERO_SHA = "0" * 40
+# Cloudflare answers 403 to the default Python user agent.
+UA = "Mozilla/5.0 (compatible; hrme-indexnow/1.0; +https://hrme.ae/)"
 
 
 def sitemap_urls(root):
@@ -66,7 +68,8 @@ def wait_for_key(host):
     url = "https://%s/%s.txt" % (host, KEY)
     for _ in range(20):
         try:
-            with urllib.request.urlopen(url, timeout=15) as r:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=15) as r:
                 if r.read().decode().strip() == KEY:
                     return True
         except Exception:
@@ -84,7 +87,8 @@ def submit(host, urls):
     }).encode()
     req = urllib.request.Request(
         ENDPOINT, data=body,
-        headers={"Content-Type": "application/json; charset=utf-8"},
+        headers={"Content-Type": "application/json; charset=utf-8",
+                 "User-Agent": UA},
     )
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
