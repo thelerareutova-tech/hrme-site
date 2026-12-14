@@ -120,7 +120,13 @@ def hub_blocks(lang, hub):
     s = read(os.path.join(PUB, L[lang]["pre"], hub, "index.html"))
     cond = block(s, '<div class="cond">')
     chan = block(s, '<div class="chan">') if '<div class="chan">' in s else None
-    return cond, chan
+    # The cases block of the hub page holds real hrme cases. It is copied as is:
+    # never rewrite, relabel or shorten it here.
+    body = s[s.index('<div class="cy">'):s.index('<section class="form-sec">')]
+    cases = [x for x in ["<section" + y for y in body.split("<section")[1:]] if 'class="case-big"' in x]
+    assert len(cases) == 1, "expected one cases section in hub " + hub
+    cases = cases[0][:cases[0].index("</section>") + len("</section>")] + "\n\n"
+    return cond, chan, cases
 
 
 def build_page(t, cl, role, siblings):
@@ -131,7 +137,7 @@ def build_page(t, cl, role, siblings):
     pop = "#popup:" + role["key"]
     pre = "/" + ll["pre"]
     alt = html.escape(d["alt"], quote=True)
-    cond, chan = hub_blocks(lang, cl["hub"])
+    cond, chan, hub_cases = hub_blocks(lang, cl["hub"])
     if chan is None:
         chan = block(t.secs[6], '<div class="chan">')
 
@@ -274,22 +280,8 @@ def build_page(t, cl, role, siblings):
 
 """ % (t.labels[4], d["sal_ttl"], srow, t.sal_outro)
 
-    # 10 typical requests
-    cases = "\n".join("""      <div class="case-big"><h3>%s</h3>
-        <span class="cm">%s</span><p>%s</p>
-        <span class="cm">%s</span><p>%s</p></div>""" % (h, t.cm[0], task, t.cm[1], solve) for h, task, solve in d["req"])
-    sec10 = """<section>
-  <div class="glow g-blue" style="left:-8%%;top:-10%%;width:1000px;height:950px"></div>
-  <div class="wrap">
-    <div class="circuit c-right"><span class="bin">00000101</span><svg viewBox="0 0 1440 70" preserveAspectRatio="none" fill="none"><path d="M0 14 H760 L820 54 H1440" stroke="rgba(255,255,255,.85)" stroke-width="1.2"/></svg></div>
-    <div class="h2-linerow" style="margin-bottom:70px"><h2>%s</h2></div>
-    <div class="cards3">
-%s
-    </div>
-  </div>
-</section>
-
-""" % (t.h2[2], cases)
+    # 10 real cases, copied from the hub page of the cluster
+    sec10 = hub_cases
 
     # 11 faq
     g = role["guarantee"]
