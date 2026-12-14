@@ -153,6 +153,29 @@ def build_page(t, cl, role, siblings):
     # 1 advantages (standard, fee swapped)
     sec1 = re.sub(r"<b>[^<]*AED [\d,]+</b>", "<b>%s</b>" % ll["fee_adv"].format(fee=money(role["fee"])), t.secs[1], count=1)
 
+    # 1b short direct answer (price, speed, salary) for Bing and AI assistants
+    sn0 = d["snap"]
+    level = sn0["ttl"].split(" &middot; ")[0]
+    if lang == "en":
+        ans = ("%s in Dubai through hrme costs a fixed fee from AED %s per hire, not a percentage of salary. "
+               "You see the first candidates in %d working days, and an accepted offer usually takes %s. "
+               "Market salary (%s): %s.") % (
+            d["h1"], money(role["fee"]), role["days"], sn0["time"].replace(" to an accepted offer", ""),
+            level, sn0["salary"].replace("/month", " a month"))
+    else:
+        ans = ("%s в Дубае через hrme стоит от AED %s за найм: цена фиксированная и не зависит от зарплаты. "
+               "Первые кандидаты через %s, принятый оффер обычно за %s. "
+               "Рыночная зарплата (%s): %s.") % (
+            d["h1"], money(role["fee"]), "5 рабочих дней" if role["days"] == 5 else "3 рабочих дня",
+            sn0["time"].replace(" до принятого оффера", ""), level, sn0["salary"])
+    sec1 += """<section style="padding:0 0 20px">
+  <div class="wrap">
+    <p class="ev-intro" style="max-width:900px;margin:0">%s</p>
+  </div>
+</section>
+
+""" % ans
+
     # 2 who it is for
     cards = "\n".join(
         '      <div class="card"><span class="m">/%02d</span><h3>%s</h3><p>%s</p></div>' % (i + 1, h, p)
