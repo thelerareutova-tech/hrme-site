@@ -1,0 +1,44 @@
+name: IndexNow
+
+# Tells Bing, Yandex and other IndexNow search engines about new and changed
+# pages of hrme.ae and ksa.hrme.ae right after each publish.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "ksa/public/**"
+      - ".github/workflows/indexnow.yml"
+      - "tools/indexnow.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Wait for the Cloudflare deploy to finish
+        run: sleep 150
+
+      - name: Submit URLs
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 tools/indexnow.py --all
+          else
+            python3 tools/indexnow.py
+          fi
