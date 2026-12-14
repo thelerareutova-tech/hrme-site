@@ -1,0 +1,353 @@
+{
+ "cluster": "sales",
+ "hub": "sales-recruitment-uae",
+ "img": "/assets/bolt.webp",
+ "hub_name": {"en": "Sales and commercial", "ru": "Продажи и коммерция"},
+ "hub_link": {"en": "sales recruitment in Dubai", "ru": "подбор в продажах"},
+ "blog": [
+  {"slug": "build-sales-team-uae", "en": "how to build a sales team in the UAE from zero", "ru": "как с нуля собрать отдел продаж в ОАЭ"},
+  {"slug": "sales-salaries-uae-2026", "en": "sales salaries in the UAE in 2026", "ru": "зарплаты продажников в ОАЭ в 2026 году"}
+ ],
+ "roles": [
+  {
+   "slug": "sales-manager-recruitment-dubai",
+   "key": "sales-manager",
+   "fee": 6000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Sales manager",
+    "title": "Sales Manager Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a sales manager in Dubai for a fixed fee from AED 6,000. B2B salespeople with a network in your segment, checked on real deals. First candidates in 3 working days.",
+    "h1": "Sales manager recruitment",
+    "sub": "We find B2B sales managers in Dubai and Abu Dhabi who have closed deals in your segment and can show them: who the client was, how long it took and what was signed. Fixed fee from AED 6,000 instead of a percentage of salary, first candidates in 3 working days.",
+    "alt": "hrme: sales manager recruitment in the UAE",
+    "for": [
+     ["The founder still sells everything", "Every deal goes through you, and growth stops at the number of meetings you can attend. You need the first salesperson who closes without you in the room."],
+     ["The last salesperson talked well and sold nothing", "Six months of salary, a CRM full of warm leads and no contracts. You need someone whose results can be checked before the offer."],
+     ["You are entering the UAE from another market", "The product sells at home, but here nobody knows the company. You need a person with a local network in your segment, not a relocated colleague."]
+    ],
+    "check_intro": "Every sales CV in Dubai says the target was exceeded. We check what is behind the number.",
+    "check": [
+     ["Deals they closed themselves", "Three recent deals in detail: who the buyer was, where the lead came from, how long it took, what the margin was. Vague answers mean the deal belonged to someone else."],
+     ["Network in your segment", "Which decision makers they can call tomorrow, and in which companies. We ask for roles and industries, not for a promised client book."],
+     ["Numbers", "Target, actual, average deal and cycle length for the last two years, and how commission was paid. We confirm it with a former manager."],
+     ["How they sell", "A short role play on your product: a first call or a first meeting. You see how the person asks questions and handles a no."]
+    ],
+    "levels": [
+     {"h": "Sales Manager", "prev": "B2B &middot; new clients &middot; full cycle", "rd": "Brings new clients and closes the deal.", "fee": 6000, "days": 3, "li": ["Prospecting and first meetings", "Proposals and negotiations", "Closing and handover to delivery", "CRM and pipeline reporting", "Exhibitions and networking events", "Collecting payments with finance"]},
+     {"h": "Senior Sales Manager", "prev": "Large deals &middot; tenders &middot; key clients", "rd": "For longer cycles and bigger contracts.", "fee": 12000, "days": 3, "li": ["Deals with several decision makers", "Tenders and vendor registration", "Pricing and contract terms", "Key client development", "Forecast for management", "Mentoring junior salespeople"]},
+     {"h": "Sales Executive", "prev": "Leads &middot; calls &middot; meetings &middot; follow-up", "rd": "A second or third hire next to an experienced seller.", "fee": 6000, "days": 3, "li": ["Outbound calls and messages", "Qualifying inbound leads", "Booking meetings", "Quotations and follow-up", "Keeping the CRM clean"]}
+    ],
+    "snap": {"ttl": "Sales Manager &middot; B2B services &middot; Dubai", "salary": "AED 12,000-20,000/month plus commission", "cand": "~150 relevant profiles, 30 open to a move", "time": "3-4 weeks to an accepted offer", "donors": "B2B service providers, distributors, logistics operators, software vendors", "fix": "Commission-only offers and a demand for an existing client book leave you with people nobody else hired"},
+    "sal_ttl": "What sales managers earn in Dubai",
+    "sal": [["Sales executive, 1-2 years", "AED 6,000-10,000 + commission"], ["Sales manager with a network in the segment", "AED 12,000-20,000 + commission"], ["Senior sales manager", "AED 18,000-25,000 + commission"], ["Target total with commission", "1.5-2 times the base"]],
+    "req": [
+     ["First salesperson after the founder", "The founder has sold everything for three years and cannot hand it over.", "We write down how the founder sells, look for a manager from the same segment and test candidates on a real lead."],
+     ["Sales manager for a foreign company's new office", "A European software company opens in Dubai with a product and no local contacts.", "We search among salespeople who already sell to the same buyers in the Gulf and show the base and commission the market expects."],
+     ["Replacing a seller who did not deliver", "Eight months, a good story every week and two small contracts.", "We agree what success looks like in numbers, check candidates' past deals with their former managers and fix the first 90 days in the offer."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a sales manager in Dubai through hrme?", "A fixed fee from AED 6,000 per hire for a sales manager and from AED 12,000 for a senior sales manager. It does not depend on salary or commission."],
+     ["What salary does a sales manager expect in Dubai?", "In our 2026 searches the base is AED 12,000-20,000 a month for an experienced B2B sales manager and AED 18,000-25,000 for a senior one. Commission comes on top; the usual target total is 1.5-2 times the base."],
+     ["Can I hire a sales manager on commission only?", "You can try, but strong people do not take it. In the UAE a salesperson has rent and school fees to pay. A fair base plus commission brings better candidates and costs less than a year of empty pipeline."],
+     ["Do candidates bring their own clients?", "They bring relationships, not contracts. A client book rarely moves with the person, and non-compete clauses exist. We check which decision makers the candidate really knows."],
+     ["How long does it take to hire a sales manager in Dubai?", "First candidates in 3 working days after the contract. An accepted offer usually takes 3-4 weeks, plus a notice period of one to three months for employed candidates."]
+    ]
+   },
+   "ru": {
+    "name": "Менеджер по продажам",
+    "title": "Подбор менеджера по продажам в Дубае | hrme",
+    "desc": "Подбор менеджера по продажам в Дубае за фиксированную цену от AED 6,000. B2B-продавцы с контактами в вашем сегменте, проверенные на реальных сделках. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор менеджера по продажам",
+    "sub": "Находим B2B-менеджеров по продажам в Дубае и Абу-Даби, которые закрывали сделки в вашем сегменте и могут это показать: кто был клиентом, сколько заняло и что подписали. Фиксированная цена от AED 6,000 вместо процента от зарплаты, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор менеджера по продажам в ОАЭ",
+    "for": [
+     ["Основатель до сих пор продаёт сам", "Каждая сделка идёт через вас, и рост упирается в число встреч, на которые вы успеваете. Нужен первый продавец, который закрывает без вас в комнате."],
+     ["Прошлый продавец хорошо говорил и ничего не продал", "Полгода зарплаты, CRM с тёплыми лидами и ни одного контракта. Нужен человек, чьи результаты можно проверить до оффера."],
+     ["Вы выходите в ОАЭ с другого рынка", "Дома продукт продаётся, а здесь компанию никто не знает. Нужен человек с местными контактами в вашем сегменте, а не коллега после релокации."]
+    ],
+    "check_intro": "В каждом резюме продавца в Дубае написано, что план перевыполнен. Проверяем, что стоит за цифрой.",
+    "check": [
+     ["Сделки, которые закрыл сам", "Три последние сделки в деталях: кто покупатель, откуда лид, сколько длилось, какая маржа. Расплывчатые ответы значат, что сделка была чужой."],
+     ["Контакты в вашем сегменте", "Кому из тех, кто принимает решения, человек может позвонить завтра и в каких компаниях. Спрашиваем должности и отрасли, а не обещанную клиентскую базу."],
+     ["Цифры", "План, факт, средний чек и длина цикла за два года и как платилась комиссия. Подтверждаем у бывшего руководителя."],
+     ["Как продаёт", "Короткая ролевая игра на вашем продукте: первый звонок или первая встреча. Вы видите, как человек задаёт вопросы и реагирует на отказ."]
+    ],
+    "levels": [
+     {"h": "Sales Manager", "prev": "B2B &middot; новые клиенты &middot; полный цикл", "rd": "Приводит новых клиентов и закрывает сделку.", "fee": 6000, "days": 3, "li": ["Поиск клиентов и первые встречи", "Предложения и переговоры", "Закрытие и передача в работу", "CRM и отчёт по воронке", "Выставки и нетворкинг", "Сбор оплат вместе с финансами"]},
+     {"h": "Senior Sales Manager", "prev": "Крупные сделки &middot; тендеры &middot; ключевые клиенты", "rd": "Для длинного цикла и крупных контрактов.", "fee": 12000, "days": 3, "li": ["Сделки с несколькими лицами, принимающими решение", "Тендеры и регистрация поставщиком", "Цена и условия договора", "Развитие ключевых клиентов", "Прогноз для руководства", "Наставничество для младших продавцов"]},
+     {"h": "Sales Executive", "prev": "Лиды &middot; звонки &middot; встречи &middot; дожим", "rd": "Второй или третий найм рядом с опытным продавцом.", "fee": 6000, "days": 3, "li": ["Исходящие звонки и сообщения", "Квалификация входящих лидов", "Назначение встреч", "Коммерческие предложения и дожим", "Порядок в CRM"]}
+    ],
+    "snap": {"ttl": "Sales Manager &middot; B2B-услуги &middot; Дубай", "salary": "AED 12,000-20,000 в месяц плюс комиссия", "cand": "~150 подходящих профилей, 30 готовы к переходу", "time": "3-4 недели до принятого оффера", "donors": "B2B-провайдеры услуг, дистрибьюторы, логистические операторы, софтверные вендоры", "fix": "Оффер только на комиссии и требование готовой клиентской базы оставляют вам тех, кого больше никто не взял"},
+    "sal_ttl": "Сколько зарабатывают менеджеры по продажам в Дубае",
+    "sal": [["Sales executive, 1-2 года", "AED 6,000-10,000 + комиссия"], ["Менеджер по продажам с контактами в сегменте", "AED 12,000-20,000 + комиссия"], ["Старший менеджер по продажам", "AED 18,000-25,000 + комиссия"], ["Целевой доход с комиссией", "1,5-2 оклада"]],
+    "req": [
+     ["Первый продавец после основателя", "Основатель три года продавал всё сам и не может это передать.", "Записываем, как продаёт основатель, ищем менеджера из того же сегмента и проверяем кандидатов на реальном лиде."],
+     ["Менеджер по продажам для нового офиса иностранной компании", "Европейская софтверная компания открывается в Дубае с продуктом и без местных контактов.", "Ищем среди продавцов, которые уже продают тем же покупателям в Заливе, и показываем оклад и комиссию, которых ждёт рынок."],
+     ["Замена продавца, который не дал результата", "Восемь месяцев, каждую неделю хорошая история и два небольших контракта.", "Договариваемся, как выглядит успех в цифрах, проверяем прошлые сделки кандидатов у их бывших руководителей и фиксируем первые 90 дней в оффере."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор менеджера по продажам в Дубае через hrme?", "Фиксированная цена от AED 6,000 за найм менеджера по продажам и от AED 12,000 за старшего менеджера. От зарплаты и комиссии она не зависит."],
+     ["На какую зарплату рассчитывает менеджер по продажам в Дубае?", "В наших поисках 2026 года оклад опытного B2B-менеджера AED 12,000-20,000 в месяц, старшего AED 18,000-25,000. Комиссия идёт сверху, обычный целевой доход 1,5-2 оклада."],
+     ["Можно нанять менеджера по продажам только на комиссию?", "Попробовать можно, но сильные на это не идут. В ОАЭ у продавца аренда и школа для детей. Нормальный оклад плюс комиссия приводит лучших кандидатов и стоит дешевле, чем год с пустой воронкой."],
+     ["Кандидаты приходят со своими клиентами?", "Они приходят с отношениями, а не с контрактами. Клиентская база редко уходит вместе с человеком, и бывают условия о неконкуренции. Проверяем, кого из лиц, принимающих решения, кандидат знает на самом деле."],
+     ["Сколько времени занимает подбор менеджера по продажам в Дубае?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 3-4 недели, плюс срок отработки от одного до трёх месяцев у работающих кандидатов."]
+    ]
+   }
+  },
+  {
+   "slug": "business-development-manager-recruitment-dubai",
+   "key": "bdm",
+   "fee": 12000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Business development manager",
+    "title": "Business Development Manager Recruitment in Dubai | hrme",
+    "desc": "Hire a business development manager in Dubai for a fixed fee from AED 12,000. BDMs who opened the UAE or GCC market for a company like yours. First candidates in 3 working days.",
+    "h1": "Business development manager recruitment",
+    "sub": "We find business development managers in Dubai and Abu Dhabi who have already opened this market for a company: first clients, partners, distributors and a pipeline that others can work. For new offices and new product lines. Fixed fee from AED 12,000, first candidates in 3 working days.",
+    "alt": "hrme: business development manager recruitment in the UAE",
+    "for": [
+     ["A new market with no pipeline", "The office is open, the product is ready, and there is not one local client. You need someone who has started from zero here before."],
+     ["You sell through partners", "Growth depends on distributors, resellers or agents, and nobody owns those relationships. You need a BDM who builds the channel and makes it sell."],
+     ["The region is run from another country", "Someone flies in once a quarter, and deals die between visits. You need a person on the ground in Dubai who covers the UAE and the wider Gulf."]
+    ],
+    "check_intro": "BDM is the most stretched title in Dubai sales. We separate people who opened a market from people who attended meetings.",
+    "check": [
+     ["What they built from zero", "First clients, first partners, first revenue in a new market: what existed when they joined and what existed when they left."],
+     ["Reach in the Gulf", "Which countries they really sold in: the UAE only, or also Saudi Arabia, Qatar and Kuwait. We ask about travel, local partners and signed contracts in each."],
+     ["Partners and channels", "Which distributors or resellers they signed, on what terms, and how much those partners sold a year later."],
+     ["From pipeline to contract", "Three deals from first contact to signature, with timelines. A BDM who only opens doors needs a closer next to them, and you should know it before the offer."]
+    ],
+    "levels": [
+     {"h": "Business Development Manager", "prev": "New clients &middot; partners &middot; market entry", "rd": "Opens the market and brings the first contracts.", "fee": 12000, "days": 3, "li": ["Market mapping and target list", "First meetings with decision makers", "Partner and distributor search", "Proposals, pricing and negotiations", "Pipeline and forecast", "Exhibitions and industry events"]},
+     {"h": "Regional BDM, GCC", "prev": "UAE &middot; Saudi Arabia &middot; Qatar &middot; Kuwait", "rd": "Covers several Gulf countries from Dubai.", "fee": 12000, "days": 3, "li": ["Country plans and priorities", "Local partners and agents", "Vendor registration and tenders", "Travel and key meetings in the region", "Coordination with head office", "Regional forecast"]},
+     {"h": "Partnerships and Channel Manager", "prev": "Distributors &middot; resellers &middot; alliances", "rd": "When the product sells through others.", "fee": 12000, "days": 3, "li": ["Recruiting and onboarding partners", "Partner agreements and targets", "Joint marketing and events", "Partner training", "Channel conflict and pricing rules"]}
+    ],
+    "snap": {"ttl": "Business Development Manager &middot; B2B &middot; Dubai", "salary": "AED 20,000-32,000/month plus commission", "cand": "~120 relevant profiles, 22 open to a move", "time": "3-5 weeks to an accepted offer", "donors": "Technology vendors, industrial suppliers, logistics and professional services", "fix": "Asking for experience in every Gulf country plus one narrow industry leaves a dozen people; the UAE plus Saudi Arabia is usually enough"},
+    "sal_ttl": "What business development managers earn in Dubai",
+    "sal": [["Business development manager", "AED 18,000-25,000 + commission"], ["Senior or regional BDM", "AED 25,000-32,000 + commission"], ["Partnerships and channel manager", "AED 18,000-28,000 + bonus"], ["Target total with commission", "1.5-2 times the base"]],
+    "req": [
+     ["BDM for market entry", "A foreign manufacturer registers a company in JAFZA and needs its first distributors.", "We search among BDMs who signed distributors in the same product category and check what those distributors sold."],
+     ["BDM for a new product line", "The company sells well to one segment and wants to enter another.", "We look in the target segment, not in your current one, and test candidates on a 90-day plan."],
+     ["Regional BDM covering Saudi Arabia from Dubai", "Saudi clients ask for meetings in person, and nobody travels.", "We bring candidates who already work with Saudi buyers, and say plainly when a hire in Riyadh would do better."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a business development manager in Dubai?", "A fixed fee from AED 12,000 per hire. It is written into the contract and does not depend on salary or commission."],
+     ["What salary does a business development manager expect in Dubai?", "In our 2026 searches the base is AED 18,000-25,000 a month, and AED 25,000-32,000 for a senior or regional BDM. Commission or bonus comes on top."],
+     ["What is the difference between a BDM and a sales manager?", "A sales manager works an existing market: leads, meetings, deals. A BDM creates the market: first clients, partners, channels. In a small office one person may do both, and we fix the split in the brief."],
+     ["Should the first hire in a new office be a BDM?", "Usually yes, if you have no clients here yet. Take someone who has opened this market before and can also close. A junior salesperson alone in a new office rarely works."],
+     ["How long does the search take?", "First candidates in 3 working days after the contract. An accepted offer usually takes 3-5 weeks, plus the candidate's notice period."]
+    ]
+   },
+   "ru": {
+    "name": "Менеджер по развитию бизнеса",
+    "title": "Подбор менеджера по развитию бизнеса (BDM) в Дубае | hrme",
+    "desc": "Подбор менеджера по развитию бизнеса (BDM) в Дубае за фиксированную цену от AED 12,000. Люди, которые уже открывали рынок ОАЭ или Залива для компании. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор менеджера по развитию бизнеса",
+    "sub": "Находим менеджеров по развитию бизнеса (BDM) в Дубае и Абу-Даби, которые уже открывали этот рынок для компании: первые клиенты, партнёры, дистрибьюторы и воронка, с которой могут работать другие. Для новых офисов и новых продуктовых линий. Фиксированная цена от AED 12,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор менеджера по развитию бизнеса в ОАЭ",
+    "for": [
+     ["Новый рынок и пустая воронка", "Офис открыт, продукт готов, и нет ни одного местного клиента. Нужен человек, который уже начинал здесь с нуля."],
+     ["Вы продаёте через партнёров", "Рост зависит от дистрибьюторов, реселлеров или агентов, и этими отношениями никто не занимается. Нужен BDM, который строит канал и добивается, чтобы он продавал."],
+     ["Регионом управляют из другой страны", "Кто-то прилетает раз в квартал, и сделки умирают между визитами. Нужен человек на месте в Дубае, который закрывает ОАЭ и остальной Залив."]
+    ],
+    "check_intro": "BDM в Дубае называют кого угодно. Отделяем тех, кто открывал рынок, от тех, кто ходил на встречи.",
+    "check": [
+     ["Что построил с нуля", "Первые клиенты, первые партнёры, первая выручка на новом рынке: что было, когда человек пришёл, и что стало, когда ушёл."],
+     ["Охват в Заливе", "В каких странах реально продавал: только ОАЭ или ещё Саудовская Аравия, Катар и Кувейт. Спрашиваем про поездки, местных партнёров и подписанные контракты в каждой."],
+     ["Партнёры и каналы", "Каких дистрибьюторов или реселлеров подписал, на каких условиях и сколько эти партнёры продали через год."],
+     ["От воронки до контракта", "Три сделки от первого контакта до подписи, со сроками. BDM, который только открывает двери, требует рядом того, кто закрывает, и это лучше знать до оффера."]
+    ],
+    "levels": [
+     {"h": "Business Development Manager", "prev": "Новые клиенты &middot; партнёры &middot; выход на рынок", "rd": "Открывает рынок и приносит первые контракты.", "fee": 12000, "days": 3, "li": ["Карта рынка и список целей", "Первые встречи с теми, кто принимает решения", "Поиск партнёров и дистрибьюторов", "Предложения, цена и переговоры", "Воронка и прогноз", "Выставки и отраслевые мероприятия"]},
+     {"h": "Региональный BDM, GCC", "prev": "ОАЭ &middot; Саудовская Аравия &middot; Катар &middot; Кувейт", "rd": "Закрывает несколько стран Залива из Дубая.", "fee": 12000, "days": 3, "li": ["Планы и приоритеты по странам", "Местные партнёры и агенты", "Регистрация поставщиком и тендеры", "Поездки и ключевые встречи в регионе", "Координация с головным офисом", "Региональный прогноз"]},
+     {"h": "Менеджер по партнёрствам и каналам", "prev": "Дистрибьюторы &middot; реселлеры &middot; альянсы", "rd": "Когда продукт продаётся через других.", "fee": 12000, "days": 3, "li": ["Поиск и подключение партнёров", "Партнёрские соглашения и планы", "Совместный маркетинг и мероприятия", "Обучение партнёров", "Конфликты каналов и ценовые правила"]}
+    ],
+    "snap": {"ttl": "Business Development Manager &middot; B2B &middot; Дубай", "salary": "AED 20,000-32,000 в месяц плюс комиссия", "cand": "~120 подходящих профилей, 22 готовы к переходу", "time": "3-5 недель до принятого оффера", "donors": "Технологические вендоры, промышленные поставщики, логистика и professional services", "fix": "Требование опыта во всех странах Залива плюс одной узкой отрасли оставляет десяток человек; ОАЭ плюс Саудовская Аравия обычно достаточно"},
+    "sal_ttl": "Сколько зарабатывают менеджеры по развитию бизнеса в Дубае",
+    "sal": [["Business development manager", "AED 18,000-25,000 + комиссия"], ["Старший или региональный BDM", "AED 25,000-32,000 + комиссия"], ["Менеджер по партнёрствам и каналам", "AED 18,000-28,000 + бонус"], ["Целевой доход с комиссией", "1,5-2 оклада"]],
+    "req": [
+     ["BDM для выхода на рынок", "Иностранный производитель регистрирует компанию в JAFZA, и ему нужны первые дистрибьюторы.", "Ищем среди BDM, которые подписывали дистрибьюторов в той же товарной категории, и проверяем, сколько эти дистрибьюторы продали."],
+     ["BDM для новой продуктовой линии", "Компания хорошо продаёт одному сегменту и хочет зайти в другой.", "Ищем в целевом сегменте, а не в вашем текущем, и проверяем кандидатов на плане первых 90 дней."],
+     ["Региональный BDM, который закрывает Саудовскую Аравию из Дубая", "Саудовские клиенты просят личных встреч, а ездить некому.", "Приводим кандидатов, которые уже работают с саудовскими покупателями, и прямо говорим, когда найм в Эр-Рияде сработает лучше."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор менеджера по развитию бизнеса в Дубае?", "Фиксированная цена от AED 12,000 за найм. Она прописана в договоре и не зависит от зарплаты и комиссии."],
+     ["На какую зарплату рассчитывает BDM в Дубае?", "В наших поисках 2026 года оклад AED 18,000-25,000 в месяц, у старшего или регионального BDM AED 25,000-32,000. Комиссия или бонус идут сверху."],
+     ["Чем BDM отличается от менеджера по продажам?", "Менеджер по продажам работает на существующем рынке: лиды, встречи, сделки. BDM создаёт рынок: первые клиенты, партнёры, каналы. В небольшом офисе это может быть один человек, и границу мы фиксируем в брифе."],
+     ["Первым в новый офис стоит нанимать BDM?", "Обычно да, если клиентов здесь ещё нет. Берите человека, который уже открывал этот рынок и умеет закрывать сам. Младший продавец в одиночку в новом офисе почти никогда не работает."],
+     ["Сколько времени занимает поиск?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 3-5 недель, плюс срок отработки кандидата."]
+    ]
+   }
+  },
+  {
+   "slug": "head-of-sales-recruitment-dubai",
+   "key": "head-of-sales",
+   "fee": 12000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Head of Sales",
+    "title": "Head of Sales Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a Head of Sales in Dubai for a fixed fee from AED 12,000. Sales leaders who built a team and a process in the UAE, with checked results. First candidates in 3 working days.",
+    "h1": "Head of Sales recruitment",
+    "sub": "We find sales leaders in Dubai and Abu Dhabi who have built a team and a process here: hiring, targets, pipeline, forecast, and results that held after the first year. Fixed fee from AED 12,000, Commercial Director from AED 20,000. First candidates in 3 working days.",
+    "alt": "hrme: Head of Sales recruitment in the UAE",
+    "for": [
+     ["Five salespeople and no system", "Everyone sells their own way, the forecast is a guess and the founder is still the sales manager. You need someone who turns people into a department."],
+     ["The best seller was promoted and it did not work", "You lost a top salesperson and got a weak manager. You need a person who has already managed, hired and let people go."],
+     ["Growth has stalled", "Revenue has been flat for a year with the same team and the same clients. You need a leader who has taken a company through this stage before."]
+    ],
+    "check_intro": "A strong seller and a strong sales leader are different people. We check the leader.",
+    "check": [
+     ["The team they built", "How many people they hired, how many stayed, how many they let go and why. We speak with people who reported to them."],
+     ["Numbers before and after", "Revenue, margin, average deal and cycle when they joined and when they left. What changed because of them, not because of the market."],
+     ["Process", "How they set targets, run the weekly pipeline review and build the forecast. We ask them to show it on your case."],
+     ["Their own selling", "Whether they still close key deals themselves. In a team under ten people a Head of Sales who only manages is a luxury."]
+    ],
+    "levels": [
+     {"h": "Head of Sales", "prev": "Team &middot; targets &middot; pipeline &middot; key deals", "rd": "Leads a team of 3-15 salespeople.", "fee": 12000, "days": 3, "li": ["Hiring and onboarding salespeople", "Targets, commission plan and KPIs", "Weekly pipeline review and forecast", "Key deals and negotiations", "CRM and sales process", "Reporting to the owner or the board"]},
+     {"h": "Sales Director", "prev": "Several teams &middot; regions &middot; strategy", "rd": "For a larger organisation or several countries.", "fee": 20000, "days": 5, "li": ["Sales strategy and annual plan", "Managing team leads", "Regional expansion in the Gulf", "Pricing and commercial policy", "Major accounts and partners", "Budget and headcount"]},
+     {"h": "Commercial Director", "prev": "Sales &middot; marketing &middot; pricing &middot; P&amp;L", "rd": "Owns revenue as a whole.", "fee": 20000, "days": 5, "li": ["Revenue and margin responsibility", "Sales and marketing under one plan", "Pricing and product mix", "Key partners and contracts", "Commercial terms with large clients", "Member of the management team"]}
+    ],
+    "snap": {"ttl": "Head of Sales &middot; B2B &middot; Dubai", "salary": "AED 25,000-45,000/month plus bonus", "cand": "~70 relevant profiles, 12 open to a move", "time": "4-6 weeks to an accepted offer", "donors": "Regional offices of international vendors, distributors, B2B service groups", "fix": "Looking only inside your own industry halves the pool; a leader from a neighbouring B2B segment often does better"},
+    "sal_ttl": "What sales leaders earn in Dubai",
+    "sal": [["Sales team leader", "AED 18,000-28,000 + bonus"], ["Head of Sales", "AED 25,000-45,000 + bonus"], ["Sales Director", "AED 40,000-60,000 + bonus"], ["Commercial Director", "AED 45,000-80,000"]],
+    "req": [
+     ["First Head of Sales under a founder", "The founder has led sales for five years and wants to step back.", "We agree what the founder really hands over, look for a leader used to working next to an owner and plan the first 90 days."],
+     ["Head of Sales for a regional office", "Head office is in Europe, the Dubai team has four sellers and no local leader.", "We search for someone who has reported to a foreign head office and managed a Gulf team, and we check both by reference."],
+     ["Rebuilding a sales team", "Half the team left in a year and targets have been missed for three quarters.", "We first look at pay and process with you, then search for a leader who has rebuilt a team before."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a Head of Sales in Dubai through hrme?", "A fixed fee from AED 12,000 for a Head of Sales and from AED 20,000 for a Sales Director or Commercial Director. It never depends on the candidate's salary."],
+     ["What salary does a Head of Sales expect in Dubai?", "In our 2026 searches a Head of Sales in Dubai earns AED 25,000-45,000 a month plus bonus. A Commercial Director earns AED 45,000-80,000."],
+     ["Should I promote my best salesperson or hire from outside?", "Promote if the person already helps others sell and wants to manage. Hire from outside if they simply sell the most. Losing your best seller to a role they do not enjoy costs twice."],
+     ["When does a company need a Head of Sales?", "Usually from three to five salespeople, or when the founder can no longer run the weekly pipeline. Before that, an experienced senior seller is enough."],
+     ["How long does it take to hire a Head of Sales?", "First candidates in 3 working days, for director-level roles in 5. An accepted offer usually takes 4-6 weeks. Notice periods at this level are often three months."]
+    ]
+   },
+   "ru": {
+    "name": "Руководитель отдела продаж",
+    "title": "Подбор руководителя отдела продаж в Дубае | hrme",
+    "desc": "Подбор руководителя отдела продаж (Head of Sales) в Дубае за фиксированную цену от AED 12,000. Лидеры, которые строили команду и процесс в ОАЭ. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор руководителя отдела продаж",
+    "sub": "Находим руководителей продаж в Дубае и Абу-Даби, которые строили здесь команду и процесс: найм, планы, воронка, прогноз и результат, который удержался после первого года. Фиксированная цена от AED 12,000, коммерческий директор от AED 20,000. Первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор руководителя отдела продаж в ОАЭ",
+    "for": [
+     ["Пять продавцов и никакой системы", "Каждый продаёт по-своему, прогноз берётся с потолка, а руководит продажами всё ещё основатель. Нужен человек, который превратит людей в отдел."],
+     ["Лучшего продавца повысили, и не сработало", "Вы потеряли сильного продавца и получили слабого руководителя. Нужен человек, который уже управлял, нанимал и расставался с людьми."],
+     ["Рост остановился", "Выручка год стоит на месте с той же командой и теми же клиентами. Нужен лидер, который уже проводил компанию через этот этап."]
+    ],
+    "check_intro": "Сильный продавец и сильный руководитель продаж это разные люди. Проверяем руководителя.",
+    "check": [
+     ["Команда, которую построил", "Скольких нанял, сколько осталось, с кем расстался и почему. Говорим с людьми, которые ему подчинялись."],
+     ["Цифры до и после", "Выручка, маржа, средний чек и цикл на момент прихода и ухода. Что изменилось благодаря человеку, а не рынку."],
+     ["Процесс", "Как ставит планы, проводит еженедельный разбор воронки и собирает прогноз. Просим показать на вашем кейсе."],
+     ["Собственные продажи", "Закрывает ли сам ключевые сделки. В команде меньше десяти человек руководитель, который только управляет, это роскошь."]
+    ],
+    "levels": [
+     {"h": "Head of Sales", "prev": "Команда &middot; планы &middot; воронка &middot; ключевые сделки", "rd": "Руководит командой из 3-15 продавцов.", "fee": 12000, "days": 3, "li": ["Найм и ввод продавцов", "Планы, схема комиссии и KPI", "Еженедельный разбор воронки и прогноз", "Ключевые сделки и переговоры", "CRM и процесс продаж", "Отчёт собственнику или совету"]},
+     {"h": "Sales Director", "prev": "Несколько команд &middot; регионы &middot; стратегия", "rd": "Для крупной структуры или нескольких стран.", "fee": 20000, "days": 5, "li": ["Стратегия продаж и годовой план", "Управление тимлидами", "Региональная экспансия в Заливе", "Цены и коммерческая политика", "Крупные клиенты и партнёры", "Бюджет и штат"]},
+     {"h": "Commercial Director", "prev": "Продажи &middot; маркетинг &middot; цены &middot; P&amp;L", "rd": "Отвечает за выручку целиком.", "fee": 20000, "days": 5, "li": ["Ответственность за выручку и маржу", "Продажи и маркетинг в одном плане", "Цены и продуктовый микс", "Ключевые партнёры и контракты", "Коммерческие условия с крупными клиентами", "Член управленческой команды"]}
+    ],
+    "snap": {"ttl": "Head of Sales &middot; B2B &middot; Дубай", "salary": "AED 25,000-45,000 в месяц плюс бонус", "cand": "~70 подходящих профилей, 12 готовы к переходу", "time": "4-6 недель до принятого оффера", "donors": "Региональные офисы международных вендоров, дистрибьюторы, группы B2B-услуг", "fix": "Поиск только внутри своей отрасли режет рынок вдвое; лидер из соседнего B2B-сегмента часто справляется лучше"},
+    "sal_ttl": "Сколько зарабатывают руководители продаж в Дубае",
+    "sal": [["Тимлид отдела продаж", "AED 18,000-28,000 + бонус"], ["Head of Sales", "AED 25,000-45,000 + бонус"], ["Sales Director", "AED 40,000-60,000 + бонус"], ["Commercial Director", "AED 45,000-80,000"]],
+    "req": [
+     ["Первый Head of Sales при основателе", "Основатель пять лет руководил продажами и хочет отойти.", "Договариваемся, что основатель реально передаёт, ищем лидера с опытом работы рядом с собственником и планируем первые 90 дней."],
+     ["Head of Sales для регионального офиса", "Головной офис в Европе, в Дубае четыре продавца и нет местного руководителя.", "Ищем человека, который отчитывался иностранному головному офису и управлял командой в Заливе, и проверяем обе стороны рекомендациями."],
+     ["Пересборка отдела продаж", "За год ушла половина команды, план не выполняется три квартала.", "Сначала вместе смотрим на оплату и процесс, потом ищем лидера, который уже пересобирал команду."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор руководителя отдела продаж в Дубае через hrme?", "Фиксированная цена от AED 12,000 за Head of Sales и от AED 20,000 за Sales Director или Commercial Director. От зарплаты кандидата она не зависит."],
+     ["На какую зарплату рассчитывает Head of Sales в Дубае?", "В наших поисках 2026 года Head of Sales в Дубае зарабатывает AED 25,000-45,000 в месяц плюс бонус. Commercial Director зарабатывает AED 45,000-80,000."],
+     ["Повысить лучшего продавца или нанять снаружи?", "Повышайте, если человек уже помогает продавать другим и хочет управлять. Нанимайте снаружи, если он просто продаёт больше всех. Потерять лучшего продавца на роли, которая ему не нравится, значит заплатить дважды."],
+     ["Когда компании нужен Head of Sales?", "Обычно от трёх-пяти продавцов или когда основатель больше не успевает вести еженедельную воронку. До этого хватает опытного старшего продавца."],
+     ["Сколько времени занимает подбор Head of Sales?", "Первые кандидаты через 3 рабочих дня, для директорских ролей через 5. Принятый оффер обычно занимает 4-6 недель. Срок отработки на этом уровне часто три месяца."]
+    ]
+   }
+  },
+  {
+   "slug": "account-manager-recruitment-dubai",
+   "key": "account-manager",
+   "fee": 6000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Account manager",
+    "title": "Account Manager Recruitment Agency in Dubai | hrme",
+    "desc": "Hire an account manager or key account manager in Dubai for a fixed fee from AED 6,000. People who keep and grow existing clients. First candidates in 3 working days.",
+    "h1": "Account manager recruitment",
+    "sub": "We find account managers and key account managers in Dubai and Abu Dhabi who keep clients and grow them: renewals, upsell, payments on time and a relationship that survives a price increase. Fixed fee from AED 6,000, key accounts from AED 12,000. First candidates in 3 working days.",
+    "alt": "hrme: account manager recruitment in the UAE",
+    "for": [
+     ["Salespeople close and disappear", "After the contract nobody owns the client, and renewals come as a surprise. You need a person whose job starts where the sale ends."],
+     ["Three clients make half the revenue", "If one of them leaves, the year is lost. You need a key account manager who knows every decision maker there, not only the buyer."],
+     ["Clients stay but do not grow", "The same order every year while they buy the rest elsewhere. You need someone who sees what else to sell and has the standing to offer it."]
+    ],
+    "check_intro": "An account manager's CV lists big client names. We check what happened to those accounts under them.",
+    "check": [
+     ["Retention and growth", "How many accounts they held, how many renewed, and how revenue per account changed over two years."],
+     ["A lost client", "One account they lost: why, what they tried and what they would do now. People who never lost one usually never owned one."],
+     ["Money", "Who chased overdue invoices and negotiated price increases. In the UAE collecting on time is half of account management."],
+     ["Level of contacts", "Whether they spoke with the owner and the finance director or only with a coordinator. We ask for the roles and confirm with a reference."]
+    ],
+    "levels": [
+     {"h": "Account Manager", "prev": "Renewals &middot; service &middot; upsell &middot; payments", "rd": "Owns a portfolio of existing clients.", "fee": 6000, "days": 3, "li": ["Day-to-day client contact", "Renewals and contract extensions", "Upsell and cross-sell", "Coordination with delivery and support", "Collecting payments with finance", "Account reports"]},
+     {"h": "Key Account Manager", "prev": "Largest clients &middot; account plans &middot; negotiations", "rd": "For the few clients that make most of the revenue.", "fee": 12000, "days": 3, "li": ["Account plans and growth targets", "Relationships with all decision makers", "Annual negotiations and pricing", "Tenders and framework agreements", "Escalations and service levels", "Forecast per account"]},
+     {"h": "Customer Success Manager", "prev": "Onboarding &middot; adoption &middot; retention", "rd": "For software and subscription businesses.", "fee": 6000, "days": 3, "li": ["Client onboarding", "Product adoption and training", "Health checks and renewal risk", "Renewals and expansion", "Feedback to the product team"]}
+    ],
+    "snap": {"ttl": "Key Account Manager &middot; distribution &middot; Dubai", "salary": "AED 15,000-25,000/month plus bonus", "cand": "~130 relevant profiles, 25 open to a move", "time": "3-4 weeks to an accepted offer", "donors": "FMCG distributors, logistics operators, technology vendors, B2B services", "fix": "Expecting one person to hunt new clients and hold large accounts gives you neither; choose the main task"},
+    "sal_ttl": "What account managers earn in Dubai",
+    "sal": [["Account manager", "AED 10,000-16,000 + bonus"], ["Key account manager", "AED 12,000-25,000 + commission"], ["Senior KAM, regional accounts", "AED 22,000-32,000 + bonus"], ["Customer success manager", "AED 12,000-20,000"]],
+    "req": [
+     ["First account manager", "Sales bring clients, delivery serves them, and nobody renews them.", "We describe the portfolio and the targets, and bring candidates who have carried renewals and collections themselves."],
+     ["Key account manager for retail chains", "A distributor works with the large UAE retail chains and loses shelf space every year.", "We look for key account managers who have negotiated annual terms with the same chains."],
+     ["Customer success for a software company", "Clients sign and stop using the product by month four.", "We search among customer success managers from software companies in the Gulf and test them on a renewal case."]
+    ],
+    "faq": [
+     ["How much does it cost to hire an account manager in Dubai through hrme?", "A fixed fee from AED 6,000 per hire for an account manager and from AED 12,000 for a key account manager."],
+     ["What salary does an account manager expect in Dubai?", "In our 2026 searches: AED 10,000-16,000 a month for an account manager and AED 12,000-25,000 for a key account manager, plus bonus or commission."],
+     ["Account manager or sales manager: who do I need?", "If you lack new clients, a sales manager. If clients come and then leave or stop growing, an account manager. Mixing both in one role works only in a very small team."],
+     ["How is an account manager paid?", "Usually a base plus a bonus tied to retention and growth of the portfolio, not to new deals. We show the usual split for your industry with the market analytics."],
+     ["How long does the search take?", "First candidates in 3 working days after the contract. An accepted offer usually takes 3-4 weeks."]
+    ]
+   },
+   "ru": {
+    "name": "Аккаунт-менеджер",
+    "title": "Подбор аккаунт-менеджера в Дубае | hrme",
+    "desc": "Подбор аккаунт-менеджера или менеджера по ключевым клиентам в Дубае за фиксированную цену от AED 6,000. Люди, которые удерживают и развивают клиентов. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор аккаунт-менеджера",
+    "sub": "Находим аккаунт-менеджеров и менеджеров по ключевым клиентам в Дубае и Абу-Даби, которые удерживают клиентов и развивают их: продления, допродажи, оплаты вовремя и отношения, которые переживают повышение цены. Фиксированная цена от AED 6,000, ключевые клиенты от AED 12,000. Первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор аккаунт-менеджера в ОАЭ",
+    "for": [
+     ["Продавцы закрывают сделку и исчезают", "После контракта за клиента никто не отвечает, и продление каждый раз сюрприз. Нужен человек, чья работа начинается там, где заканчивается продажа."],
+     ["Три клиента дают половину выручки", "Если один уйдёт, год потерян. Нужен менеджер по ключевым клиентам, который знает там всех, кто принимает решения, а не только закупщика."],
+     ["Клиенты остаются, но не растут", "Каждый год тот же заказ, а остальное они покупают у других. Нужен человек, который видит, что ещё продать, и имеет вес, чтобы это предложить."]
+    ],
+    "check_intro": "В резюме аккаунт-менеджера стоят громкие названия клиентов. Проверяем, что с этими клиентами происходило при нём.",
+    "check": [
+     ["Удержание и рост", "Сколько клиентов вёл, сколько продлились и как изменилась выручка на клиента за два года."],
+     ["Потерянный клиент", "Один клиент, которого человек потерял: почему, что пробовал и что сделал бы сейчас. Кто не терял ни одного, обычно ни одного и не вёл."],
+     ["Деньги", "Кто добивался оплаты просроченных счетов и договаривался о повышении цены. В ОАЭ сбор оплат вовремя это половина работы с клиентом."],
+     ["Уровень контактов", "Общался с собственником и финансовым директором или только с координатором. Спрашиваем должности и подтверждаем рекомендацией."]
+    ],
+    "levels": [
+     {"h": "Account Manager", "prev": "Продления &middot; сервис &middot; допродажи &middot; оплаты", "rd": "Ведёт портфель действующих клиентов.", "fee": 6000, "days": 3, "li": ["Ежедневный контакт с клиентом", "Продления и пролонгации договоров", "Допродажи и кросс-продажи", "Координация с исполнением и поддержкой", "Сбор оплат вместе с финансами", "Отчёты по клиентам"]},
+     {"h": "Key Account Manager", "prev": "Крупнейшие клиенты &middot; планы &middot; переговоры", "rd": "Для нескольких клиентов, которые дают основную выручку.", "fee": 12000, "days": 3, "li": ["Планы по клиентам и цели роста", "Отношения со всеми, кто принимает решения", "Годовые переговоры и цены", "Тендеры и рамочные договоры", "Эскалации и уровень сервиса", "Прогноз по каждому клиенту"]},
+     {"h": "Customer Success Manager", "prev": "Запуск &middot; использование &middot; удержание", "rd": "Для софтверных и подписочных компаний.", "fee": 6000, "days": 3, "li": ["Запуск клиента", "Обучение и использование продукта", "Контроль здоровья клиента и риска ухода", "Продления и расширение", "Обратная связь продуктовой команде"]}
+    ],
+    "snap": {"ttl": "Key Account Manager &middot; дистрибуция &middot; Дубай", "salary": "AED 15,000-25,000 в месяц плюс бонус", "cand": "~130 подходящих профилей, 25 готовы к переходу", "time": "3-4 недели до принятого оффера", "donors": "FMCG-дистрибьюторы, логистические операторы, технологические вендоры, B2B-услуги", "fix": "Если ждать от одного человека и охоты за новыми клиентами, и ведения крупных, не получится ни то ни другое; выберите главную задачу"},
+    "sal_ttl": "Сколько зарабатывают аккаунт-менеджеры в Дубае",
+    "sal": [["Аккаунт-менеджер", "AED 10,000-16,000 + бонус"], ["Key account manager", "AED 12,000-25,000 + комиссия"], ["Старший KAM, региональные клиенты", "AED 22,000-32,000 + бонус"], ["Customer success manager", "AED 12,000-20,000"]],
+    "req": [
+     ["Первый аккаунт-менеджер", "Продажи приводят клиентов, исполнение их обслуживает, и никто их не продлевает.", "Описываем портфель и цели и приводим кандидатов, которые сами вели продления и сбор оплат."],
+     ["Key account manager для розничных сетей", "Дистрибьютор работает с крупными сетями ОАЭ и каждый год теряет место на полке.", "Ищем менеджеров по ключевым клиентам, которые договаривались о годовых условиях с теми же сетями."],
+     ["Customer success для софтверной компании", "Клиенты подписываются и к четвёртому месяцу перестают пользоваться продуктом.", "Ищем среди customer success менеджеров софтверных компаний Залива и проверяем на кейсе продления."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор аккаунт-менеджера в Дубае через hrme?", "Фиксированная цена от AED 6,000 за найм аккаунт-менеджера и от AED 12,000 за менеджера по ключевым клиентам."],
+     ["На какую зарплату рассчитывает аккаунт-менеджер в Дубае?", "В наших поисках 2026 года: AED 10,000-16,000 в месяц для аккаунт-менеджера и AED 12,000-25,000 для key account manager, плюс бонус или комиссия."],
+     ["Аккаунт-менеджер или менеджер по продажам: кто мне нужен?", "Если не хватает новых клиентов, менеджер по продажам. Если клиенты приходят, а потом уходят или не растут, аккаунт-менеджер. Совмещать обе задачи в одной роли получается только в очень маленькой команде."],
+     ["Как платят аккаунт-менеджеру?", "Обычно оклад плюс бонус за удержание и рост портфеля, а не за новые сделки. Привычное соотношение для вашей отрасли показываем вместе с аналитикой рынка."],
+     ["Сколько времени занимает поиск?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 3-4 недели."]
+    ]
+   }
+  }
+ ]
+}

@@ -47,3 +47,11 @@ The Saudi site lives in `ksa/` in the same repo (`ksa/public` is the site, deplo
 - Cover: `ksa/public/assets/blog/<name>.svg`, same style as the UAE covers.
 - Build: `python3 ksa/tools/blog.py` (rebuilds all KSA article pages, both blog indexes, sitemap block and footer link). Then mark the plan entry published.
 - Check: no em dashes, EN and AR title/h1 correct, then curl https://ksa.hrme.ae/blog/<slug>/ and https://ksa.hrme.ae/ar/blog/<slug>/ after push.
+
+## Role pages (one page per role)
+Pages like /accountant-recruitment-dubai/ and /ru/accountant-recruitment-dubai/ are built from `content/roles/<cluster>.json` (assistants, sales, finance) by `python3 tools/role_pages.py`. The script takes the page shell from /russian-speaking-accountant-dubai/, rebuilds every role page in EN and RU, links them from the hub page (between `<!-- role-links -->` markers), and adds them to sitemap.xml and _redirects.
+- To add a role: add an entry to the cluster file (same fields as the existing ones, EN and RU), run the script, add the page to public/llms.txt, commit and push.
+- Rules: the pages speak to employers, never to job seekers. Headings say "in the UAE" (RU: "в ОАЭ"), Dubai goes into the title and the text. No em or en dashes. Fees and salary ranges must match the hub page of the cluster. The "Typical requests" block is not real client cases and must not name clients.
+- Role pages stay out of the top menus. They are linked only from the hub page, from each other and from articles.
+- New and changed pages are sent to Bing and Yandex automatically after every push (tools/indexnow.py, GitHub Action "IndexNow").
+- Phone on the site: +971 56 284 7783 (footer of every page, About page, llms.txt, EmploymentAgency markup). No legal entity details on the site for now.

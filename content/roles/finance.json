@@ -1,0 +1,438 @@
+{
+ "cluster": "finance",
+ "hub": "finance-recruitment-uae",
+ "img": "/assets/currency.webp",
+ "hub_name": {"en": "Finance and banking", "ru": "Финансы и банкинг"},
+ "hub_link": {"en": "finance recruitment in Dubai", "ru": "подбор в финансах"},
+ "blog": [
+  {"slug": "hire-accountant-dubai-questions", "en": "5 questions that show an accountant's real UAE experience", "ru": "5 вопросов, которые показывают реальный опыт бухгалтера в ОАЭ"},
+  {"slug": "true-cost-employee-uae", "en": "the true cost of an employee in the UAE", "ru": "реальная стоимость сотрудника в ОАЭ"}
+ ],
+ "roles": [
+  {
+   "slug": "accountant-recruitment-dubai",
+   "key": "accountant",
+   "fee": 8000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Accountant",
+    "title": "Accountant Recruitment Agency in Dubai | hrme",
+    "desc": "Hire an accountant in Dubai for a fixed fee from AED 8,000. Accountants with real UAE experience: IFRS, VAT, corporate tax, audit. First candidates in 3 working days.",
+    "h1": "Accountant recruitment",
+    "sub": "We find accountants in Dubai and Abu Dhabi who have already kept the books of a UAE company: IFRS, VAT returns, corporate tax, payroll through WPS and a free zone audit. Fixed fee from AED 8,000, first candidates in 3 working days.",
+    "alt": "hrme: accountant recruitment in the UAE",
+    "for": [
+     ["The outsourced bookkeeper is no longer enough", "Invoices wait a week, the bank asks for documents and nobody in the office can answer. You need your own accountant on site."],
+     ["The first corporate tax return is due", "The books were kept for the licence renewal, and now they have to stand up to the tax authority. You need someone who has already filed."],
+     ["The accountant left and took the knowledge", "Passwords, the logic of the entries and the auditor's contacts were all in one head. You need a replacement fast, and a handover that is written down."]
+    ],
+    "check_intro": "Many accountants in Dubai have years of experience on paper. We check what they did with their own hands in the UAE.",
+    "check": [
+     ["UAE VAT and corporate tax", "Which returns they prepared and filed themselves, for what type of company, and what questions came back from the tax authority."],
+     ["Closing the month", "What they close on their own and in how many days: bank, receivables, payables, accruals, stock. We ask them to walk through last month."],
+     ["Audit", "How many annual audits they passed in a free zone or on the mainland, and what the auditor's remarks were."],
+     ["Systems and a practical test", "The accounting system they worked in, from Zoho Books, QuickBooks and Xero to Tally, Odoo and SAP, and a short task with real entries."]
+    ],
+    "levels": [
+     {"h": "Accountant", "prev": "Books &middot; VAT &middot; bank &middot; payroll", "rd": "Keeps the day-to-day books of one company.", "fee": 8000, "days": 3, "li": ["Accounting under IFRS", "VAT returns", "Bank operations and reconciliations", "Invoices, receivables and payables", "Payroll and WPS", "Documents for the audit"]},
+     {"h": "Senior Accountant", "prev": "Month-end close &middot; corporate tax &middot; reports", "rd": "Closes the period without supervision.", "fee": 8000, "days": 3, "li": ["Month-end and year-end close", "Corporate tax computation", "Management reports for the owner", "Intercompany reconciliations", "Work with auditors", "Supervising a junior accountant"]},
+     {"h": "Accounts Payable and Receivable", "prev": "Suppliers &middot; collections &middot; reconciliations", "rd": "For companies with a high volume of documents.", "fee": 8000, "days": 3, "li": ["Supplier invoices and payments", "Customer invoices and statements", "Collections and credit control", "Reconciliations", "Ageing reports"]}
+    ],
+    "snap": {"ttl": "Senior Accountant &middot; trading company &middot; Dubai", "salary": "AED 10,000-16,000/month", "cand": "~400 relevant profiles, 80 open to a move", "time": "2-3 weeks to an accepted offer", "donors": "Trading and distribution companies, audit firms, logistics operators", "fix": "Requiring one specific accounting system removes two thirds of good candidates; a strong accountant learns a new system in weeks"},
+    "sal_ttl": "What accountants earn in Dubai",
+    "sal": [["Junior accountant, AP/AR", "AED 5,000-8,000"], ["Accountant", "AED 8,000-14,000"], ["Senior accountant", "AED 10,000-16,000"], ["Chief accountant", "AED 15,000-25,000"]],
+    "req": [
+     ["First in-house accountant", "A company of 25 people moves from outsourced bookkeeping to its own accountant.", "We compare the cost of both options, describe the role and bring accountants who have taken over books from an outsourcer."],
+     ["Accountant before the first tax return", "Corporate tax is due and the books have gaps from previous years.", "We look for a senior accountant who has cleaned up books and filed, and agree the scope with your auditor."],
+     ["Urgent replacement", "The accountant resigned with one month's notice in the middle of the audit.", "We show the first candidates in 3 working days and focus on people who can start within the notice period."]
+    ],
+    "faq": [
+     ["How much does it cost to hire an accountant in Dubai through hrme?", "A fixed fee from AED 8,000 per hire for accountants and senior accountants. It is in the contract before the search and does not depend on the salary."],
+     ["What salary does an accountant expect in Dubai?", "In our 2026 searches: AED 8,000-14,000 a month for an accountant and AED 10,000-16,000 for a senior accountant. Juniors and AP/AR clerks start from AED 5,000."],
+     ["In-house accountant or outsourcing: which is better?", "Up to about 15 people and a simple business, outsourcing is usually enough. With stock, many invoices, several entities or bank financing, an in-house accountant pays for itself. We show the numbers for your case."],
+     ["Do your candidates know UAE corporate tax and VAT?", "Yes, that is the main filter. We ask which returns the candidate filed in the UAE and confirm it with a former manager or auditor."],
+     ["How fast can you find an accountant in Dubai?", "First candidates in 3 working days after the contract. An accepted offer usually takes 2-3 weeks."]
+    ]
+   },
+   "ru": {
+    "name": "Бухгалтер",
+    "title": "Подбор бухгалтера в Дубае | hrme",
+    "desc": "Подбор бухгалтера в Дубае за фиксированную цену от AED 8,000. Бухгалтеры с реальным опытом в ОАЭ: МСФО, НДС, корпоративный налог, аудит. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор бухгалтера",
+    "sub": "Находим бухгалтеров в Дубае и Абу-Даби, которые уже вели учёт компании в ОАЭ: МСФО, декларации по НДС, корпоративный налог, зарплата через WPS и аудит во фризоне. Фиксированная цена от AED 8,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор бухгалтера в ОАЭ",
+    "for": [
+     ["Бухгалтера на аутсорсе уже не хватает", "Счета ждут неделю, банк просит документы, и в офисе некому ответить. Нужен свой бухгалтер на месте."],
+     ["Подходит первая декларация по корпоративному налогу", "Учёт вели для продления лицензии, а теперь он должен выдержать вопросы налоговой. Нужен человек, который уже подавал декларации."],
+     ["Бухгалтер ушёл и унёс знания с собой", "Пароли, логика проводок и контакты аудитора были в одной голове. Нужна быстрая замена и передача дел в письменном виде."]
+    ],
+    "check_intro": "У многих бухгалтеров в Дубае на бумаге годы опыта. Проверяем, что человек делал в ОАЭ своими руками.",
+    "check": [
+     ["НДС и корпоративный налог ОАЭ", "Какие декларации готовил и подавал сам, для какого типа компании и какие вопросы потом пришли от налоговой."],
+     ["Закрытие месяца", "Что закрывает самостоятельно и за сколько дней: банк, дебиторка, кредиторка, начисления, склад. Просим пройтись по прошлому месяцу."],
+     ["Аудит", "Сколько годовых аудитов прошёл во фризоне или на мейнленде и какие замечания были у аудитора."],
+     ["Системы и практическое задание", "В какой учётной системе работал, от Zoho Books, QuickBooks и Xero до Tally, Odoo, SAP и 1С, и короткое задание с реальными проводками."]
+    ],
+    "levels": [
+     {"h": "Бухгалтер", "prev": "Учёт &middot; НДС &middot; банк &middot; зарплата", "rd": "Ведёт текущий учёт одной компании.", "fee": 8000, "days": 3, "li": ["Учёт по МСФО", "Декларации по НДС", "Банковские операции и сверки", "Счета, дебиторка и кредиторка", "Зарплата и WPS", "Документы для аудита"]},
+     {"h": "Старший бухгалтер", "prev": "Закрытие месяца &middot; корпоративный налог &middot; отчёты", "rd": "Закрывает период без контроля сверху.", "fee": 8000, "days": 3, "li": ["Закрытие месяца и года", "Расчёт корпоративного налога", "Управленческие отчёты для собственника", "Внутригрупповые сверки", "Работа с аудиторами", "Контроль младшего бухгалтера"]},
+     {"h": "Бухгалтер по расчётам (AP/AR)", "prev": "Поставщики &middot; сбор оплат &middot; сверки", "rd": "Для компаний с большим потоком документов.", "fee": 8000, "days": 3, "li": ["Счета поставщиков и платежи", "Счета клиентам и акты сверки", "Сбор оплат и кредитный контроль", "Сверки", "Отчёты по срокам задолженности"]}
+    ],
+    "snap": {"ttl": "Старший бухгалтер &middot; торговая компания &middot; Дубай", "salary": "AED 10,000-16,000 в месяц", "cand": "~400 подходящих профилей, 80 готовы к переходу", "time": "2-3 недели до принятого оффера", "donors": "Торговые и дистрибуционные компании, аудиторские фирмы, логистические операторы", "fix": "Требование одной конкретной учётной системы убирает две трети хороших кандидатов; сильный бухгалтер осваивает новую систему за несколько недель"},
+    "sal_ttl": "Сколько зарабатывают бухгалтеры в Дубае",
+    "sal": [["Младший бухгалтер, AP/AR", "AED 5,000-8,000"], ["Бухгалтер", "AED 8,000-14,000"], ["Старший бухгалтер", "AED 10,000-16,000"], ["Главный бухгалтер", "AED 15,000-25,000"]],
+    "req": [
+     ["Первый бухгалтер в штате", "Компания на 25 человек переходит с аутсорса на своего бухгалтера.", "Сравниваем стоимость обоих вариантов, описываем роль и приводим бухгалтеров, которые уже принимали учёт от аутсорсера."],
+     ["Бухгалтер перед первой налоговой декларацией", "Пора подавать корпоративный налог, а в учёте пробелы за прошлые годы.", "Ищем старшего бухгалтера, который приводил учёт в порядок и подавал декларации, и согласуем объём работы с вашим аудитором."],
+     ["Срочная замена", "Бухгалтер уволился с отработкой в месяц прямо посреди аудита.", "Показываем первых кандидатов через 3 рабочих дня и смотрим в первую очередь на тех, кто может выйти за срок отработки."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор бухгалтера в Дубае через hrme?", "Фиксированная цена от AED 8,000 за найм бухгалтера или старшего бухгалтера. Она прописана в договоре до начала поиска и не зависит от зарплаты."],
+     ["На какую зарплату рассчитывает бухгалтер в Дубае?", "В наших поисках 2026 года: AED 8,000-14,000 в месяц для бухгалтера и AED 10,000-16,000 для старшего бухгалтера. Младшие и бухгалтеры по расчётам начинают от AED 5,000."],
+     ["Свой бухгалтер или аутсорс: что лучше?", "До 15 человек и при простом бизнесе аутсорса обычно хватает. Если есть склад, много счетов, несколько юрлиц или банковское финансирование, свой бухгалтер окупается. Покажем расчёт для вашего случая."],
+     ["Ваши кандидаты знают корпоративный налог и НДС ОАЭ?", "Да, это главный фильтр. Спрашиваем, какие декларации кандидат подавал в ОАЭ, и подтверждаем у бывшего руководителя или аудитора."],
+     ["Как быстро вы найдёте бухгалтера в Дубае?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 2-3 недели."]
+    ]
+   }
+  },
+  {
+   "slug": "chief-accountant-recruitment-dubai",
+   "key": "chief-accountant",
+   "fee": 15000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Chief accountant",
+    "title": "Chief Accountant Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a chief accountant in Dubai for a fixed fee from AED 15,000. People who own the books, the audit and the tax of a UAE company or group. First candidates in 3 working days.",
+    "h1": "Chief accountant recruitment",
+    "sub": "We find chief accountants in Dubai and Abu Dhabi who own the whole accounting function: policy, close, audit, corporate tax and VAT, with a small team or an outsourcer under them. Fixed fee from AED 15,000, first candidates in 3 working days.",
+    "alt": "hrme: chief accountant recruitment in the UAE",
+    "for": [
+     ["Several entities, one overloaded accountant", "A mainland company, a free zone company and a holding, each with its own books, closed whenever there is time. You need someone who owns all of them."],
+     ["The auditor's list of remarks grows every year", "Late close, missing documents, intercompany balances that do not match. You need a person who fixes the process, not the symptoms."],
+     ["The bank or an investor asks for proper reports", "Financing or a deal is on the table, and the numbers arrive late and keep changing. You need accounting that outsiders can trust."]
+    ],
+    "check_intro": "The title chief accountant in the UAE covers everything from a senior bookkeeper to a head of finance. We check the scope the person really carried.",
+    "check": [
+     ["Scope", "How many entities, people and transactions, which jurisdictions, and what was outsourced."],
+     ["Audit and tax as the responsible person", "Annual audits they led, corporate tax and VAT filings they answered for, and any penalties or inspections."],
+     ["Building the process", "What they changed: the close calendar, the chart of accounts, approvals, the accounting system. We ask how long the close took before and after."],
+     ["Managing people", "The team or outsourcer under them, how they divided the work and how they checked it."]
+    ],
+    "levels": [
+     {"h": "Chief Accountant", "prev": "Full books &middot; audit &middot; tax &middot; team", "rd": "Owns the accounting of a company.", "fee": 15000, "days": 3, "li": ["Accounting policy and processes", "Month-end and year-end close", "Annual audit", "Corporate tax and VAT filings", "Managing accountants and outsourcers", "Bank and free zone compliance"]},
+     {"h": "Group Chief Accountant", "prev": "Several entities &middot; consolidation &middot; intercompany", "rd": "For a group in the UAE and abroad.", "fee": 15000, "days": 3, "li": ["Books of several legal entities", "Intercompany and consolidation", "Group reporting calendar", "Transfer pricing documentation with advisers", "Auditors in several jurisdictions", "One chart of accounts for the group"]},
+     {"h": "Accounting Manager", "prev": "Team lead &middot; close &middot; controls", "rd": "Runs the accounting team under a CFO or a controller.", "fee": 15000, "days": 3, "li": ["Daily management of the team", "Close and reconciliations", "Internal controls and approvals", "Reports to the controller", "Rolling out the accounting system"]}
+    ],
+    "snap": {"ttl": "Chief Accountant &middot; group of 3 entities &middot; Dubai", "salary": "AED 15,000-25,000/month", "cand": "~160 relevant profiles, 30 open to a move", "time": "3-4 weeks to an accepted offer", "donors": "Trading groups, holdings, construction and logistics companies", "fix": "Expecting CFO-level strategy on a chief accountant's salary; if you need both, plan two roles or a higher budget"},
+    "sal_ttl": "What chief accountants earn in Dubai",
+    "sal": [["Senior accountant", "AED 10,000-16,000"], ["Chief accountant", "AED 15,000-25,000"], ["Group chief accountant, accounting manager", "AED 20,000-30,000"], ["Finance manager", "AED 18,000-30,000"]],
+    "req": [
+     ["Chief accountant instead of an outsourcer", "The company has outgrown outsourced bookkeeping and wants its own function.", "We describe the role, plan the takeover of the books and bring people who have been through such a transition."],
+     ["Chief accountant for a group", "Three entities in the UAE and one abroad, and reports that never agree.", "We search for candidates with intercompany and consolidation experience and test them on your structure."],
+     ["Chief accountant after a difficult audit", "The auditor issued a long list of remarks and the bank noticed.", "We look for someone who has already put accounting in order after such an audit, and we speak with the auditor they worked with."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a chief accountant in Dubai through hrme?", "A fixed fee from AED 15,000 per hire, written into the contract. It does not depend on the salary."],
+     ["What salary does a chief accountant expect in Dubai?", "In our 2026 searches a chief accountant in Dubai earns AED 15,000-25,000 a month, and AED 20,000-30,000 with several entities and a team."],
+     ["Chief accountant or finance manager: what is the difference?", "A chief accountant makes sure the books, tax and audit are right. A finance manager turns the numbers into budgets, forecasts and decisions. Smaller companies start with a chief accountant."],
+     ["Do I need a chief accountant if I already have an auditor?", "Yes. The auditor checks the books once a year. The chief accountant keeps them right every month, so the audit brings no surprises."],
+     ["How long does the search take?", "First candidates in 3 working days after the contract. An accepted offer usually takes 3-4 weeks, plus a notice period of one to three months."]
+    ]
+   },
+   "ru": {
+    "name": "Главный бухгалтер",
+    "title": "Подбор главного бухгалтера в Дубае | hrme",
+    "desc": "Подбор главного бухгалтера в Дубае за фиксированную цену от AED 15,000. Люди, которые отвечают за учёт, аудит и налоги компании или группы в ОАЭ. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор главного бухгалтера",
+    "sub": "Находим главных бухгалтеров в Дубае и Абу-Даби, которые отвечают за всю бухгалтерию: учётная политика, закрытие, аудит, корпоративный налог и НДС, небольшая команда или аутсорсер в подчинении. Фиксированная цена от AED 15,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор главного бухгалтера в ОАЭ",
+    "for": [
+     ["Несколько юрлиц и один перегруженный бухгалтер", "Компания на мейнленде, компания во фризоне и холдинг, у каждой свой учёт, который закрывают, когда есть время. Нужен человек, который отвечает за все."],
+     ["Список замечаний аудитора растёт каждый год", "Позднее закрытие, нет документов, внутригрупповые остатки не сходятся. Нужен человек, который чинит процесс, а не симптомы."],
+     ["Банк или инвестор просит нормальную отчётность", "На столе финансирование или сделка, а цифры приходят поздно и меняются. Нужен учёт, которому доверяют люди со стороны."]
+    ],
+    "check_intro": "Главным бухгалтером в ОАЭ называют и старшего бухгалтера, и руководителя финансов. Проверяем, какой объём человек нёс на самом деле.",
+    "check": [
+     ["Объём", "Сколько юрлиц, людей и операций, какие юрисдикции и что было на аутсорсе."],
+     ["Аудит и налоги как ответственное лицо", "Годовые аудиты, которые вёл, декларации по корпоративному налогу и НДС, за которые отвечал, штрафы и проверки."],
+     ["Построение процесса", "Что изменил: календарь закрытия, план счетов, согласования, учётную систему. Спрашиваем, сколько занимало закрытие до и после."],
+     ["Управление людьми", "Команда или аутсорсер в подчинении, как делил работу и как проверял."]
+    ],
+    "levels": [
+     {"h": "Главный бухгалтер", "prev": "Весь учёт &middot; аудит &middot; налоги &middot; команда", "rd": "Отвечает за бухгалтерию компании.", "fee": 15000, "days": 3, "li": ["Учётная политика и процессы", "Закрытие месяца и года", "Годовой аудит", "Декларации по корпоративному налогу и НДС", "Управление бухгалтерами и аутсорсерами", "Требования банков и фризон"]},
+     {"h": "Главный бухгалтер группы", "prev": "Несколько юрлиц &middot; консолидация &middot; внутригрупповые расчёты", "rd": "Для группы в ОАЭ и за рубежом.", "fee": 15000, "days": 3, "li": ["Учёт нескольких юрлиц", "Внутригрупповые расчёты и консолидация", "Календарь отчётности группы", "Документация по трансфертным ценам с консультантами", "Аудиторы в нескольких юрисдикциях", "Единый план счетов группы"]},
+     {"h": "Accounting Manager", "prev": "Руководитель команды &middot; закрытие &middot; контроль", "rd": "Руководит бухгалтерией под CFO или контролёром.", "fee": 15000, "days": 3, "li": ["Ежедневное управление командой", "Закрытие и сверки", "Внутренний контроль и согласования", "Отчёты контролёру", "Внедрение учётной системы"]}
+    ],
+    "snap": {"ttl": "Главный бухгалтер &middot; группа из 3 юрлиц &middot; Дубай", "salary": "AED 15,000-25,000 в месяц", "cand": "~160 подходящих профилей, 30 готовы к переходу", "time": "3-4 недели до принятого оффера", "donors": "Торговые группы, холдинги, строительные и логистические компании", "fix": "Ожидание стратегии уровня CFO за зарплату главного бухгалтера; если нужно и то и другое, планируйте две роли или бюджет выше"},
+    "sal_ttl": "Сколько зарабатывают главные бухгалтеры в Дубае",
+    "sal": [["Старший бухгалтер", "AED 10,000-16,000"], ["Главный бухгалтер", "AED 15,000-25,000"], ["Главный бухгалтер группы, accounting manager", "AED 20,000-30,000"], ["Финансовый менеджер", "AED 18,000-30,000"]],
+    "req": [
+     ["Главный бухгалтер вместо аутсорсера", "Компания выросла из аутсорса и хочет свою бухгалтерию.", "Описываем роль, планируем приём учёта и приводим людей, которые уже проходили такой переход."],
+     ["Главный бухгалтер для группы", "Три юрлица в ОАЭ и одно за рубежом, и отчёты, которые никогда не сходятся.", "Ищем кандидатов с опытом внутригрупповых расчётов и консолидации и проверяем на вашей структуре."],
+     ["Главный бухгалтер после тяжёлого аудита", "Аудитор выдал длинный список замечаний, и это заметил банк.", "Ищем человека, который уже наводил порядок в учёте после такого аудита, и говорим с аудитором, с которым он работал."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор главного бухгалтера в Дубае через hrme?", "Фиксированная цена от AED 15,000 за найм, прописана в договоре. От зарплаты она не зависит."],
+     ["На какую зарплату рассчитывает главный бухгалтер в Дубае?", "В наших поисках 2026 года главный бухгалтер в Дубае зарабатывает AED 15,000-25,000 в месяц, а с несколькими юрлицами и командой AED 20,000-30,000."],
+     ["Главный бухгалтер или финансовый менеджер: в чём разница?", "Главный бухгалтер отвечает за то, чтобы учёт, налоги и аудит были в порядке. Финансовый менеджер превращает цифры в бюджеты, прогнозы и решения. Небольшие компании начинают с главного бухгалтера."],
+     ["Нужен ли главный бухгалтер, если уже есть аудитор?", "Да. Аудитор проверяет учёт раз в год. Главный бухгалтер держит его в порядке каждый месяц, чтобы аудит проходил без сюрпризов."],
+     ["Сколько времени занимает поиск?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 3-4 недели, плюс срок отработки от одного до трёх месяцев."]
+    ]
+   }
+  },
+  {
+   "slug": "financial-controller-recruitment-dubai",
+   "key": "financial-controller",
+   "fee": 15000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Financial controller",
+    "title": "Financial Controller Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a financial controller in Dubai for a fixed fee from AED 15,000. Controllers with hands-on consolidation, IFRS and UAE tax experience. First candidates in 3 working days.",
+    "h1": "Financial controller recruitment",
+    "sub": "We find financial controllers in Dubai and Abu Dhabi for groups that need reliable numbers: consolidation across entities, IFRS, internal controls, audit, UAE corporate tax and VAT. Fixed fee from AED 15,000, first candidates in 3 working days.",
+    "alt": "hrme: financial controller recruitment in the UAE",
+    "for": [
+     ["The group has outgrown its accounting", "New entities and countries were added, and reporting stayed as it was. The month closes in three weeks and nobody trusts the result."],
+     ["The owner wants one version of the numbers", "Management reports, the books and the figures for the bank all differ. You need someone who makes them agree."],
+     ["The CFO is buried in the close", "Your finance head spends the month in reconciliations instead of working with the business. You need a controller under them."]
+    ],
+    "check_intro": "Controller CVs read the same: IFRS, consolidation, audit. We check how much of it the person did personally.",
+    "check": [
+     ["Consolidation by hand", "How many entities and currencies, which eliminations, and in what tool. We ask them to explain one difficult adjustment."],
+     ["Speed of the close", "How many working days the close took when they joined and when they left, and what they changed to get there."],
+     ["Controls", "Which controls they introduced after a mistake or a loss: approvals, access, reconciliations. Real cases, not a policy document."],
+     ["Audit and tax", "Their role with Big4 or mid-tier auditors, and their hands-on part in corporate tax and transfer pricing."]
+    ],
+    "levels": [
+     {"h": "Financial Controller", "prev": "Reporting &middot; close &middot; controls &middot; audit", "rd": "Owns reporting and control of a company or a small group.", "fee": 15000, "days": 3, "li": ["Monthly reporting pack", "Close calendar and reconciliations", "Internal controls", "External audit", "Corporate tax and VAT oversight", "Managing the accounting team"]},
+     {"h": "Group Financial Controller", "prev": "Consolidation &middot; several countries &middot; IFRS", "rd": "For a group with entities in several jurisdictions.", "fee": 15000, "days": 3, "li": ["Group consolidation under IFRS", "Intercompany and eliminations", "Group accounting policies", "Auditors across jurisdictions", "Transfer pricing documentation", "Treasury and payment discipline"]},
+     {"h": "Business Controller", "prev": "Margins &middot; budgets &middot; business partner", "rd": "Works with the business, not only with the books.", "fee": 15000, "days": 3, "li": ["Budget against actual", "Margin by product and client", "Cost control", "Investment cases", "Reports for management decisions"]}
+    ],
+    "snap": {"ttl": "Group Financial Controller &middot; trading group &middot; Dubai", "salary": "AED 25,000-35,000/month", "cand": "~120 relevant profiles, 22 open to a move", "time": "3-5 weeks to an accepted offer", "donors": "Trading and distribution groups, logistics operators, audit firms", "fix": "An industry-only filter cuts the pool by half; consolidation and close experience matter more than the sector"},
+    "sal_ttl": "What financial controllers earn in Dubai",
+    "sal": [["Financial controller, single company", "AED 18,000-25,000"], ["Group financial controller with consolidation", "AED 25,000-35,000"], ["Business controller", "AED 20,000-32,000"], ["Finance manager", "AED 18,000-30,000"]],
+    "req": [
+     ["First controller in a growing group", "Four entities, two countries, and the chief accountant cannot consolidate.", "We search for a controller with hands-on consolidation and plan how the role sits next to the chief accountant."],
+     ["Controller before bank financing", "The bank asks for quarterly IFRS reports and covenant figures.", "We bring controllers who have reported to lenders and passed a major audit, and check both by reference."],
+     ["Controller under a CFO", "The CFO needs to get out of the monthly close.", "We agree with the CFO what is handed over and look for a strong second, not a competitor."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a financial controller in Dubai through hrme?", "A fixed fee from AED 15,000 per hire. It is in the contract before the search and does not depend on the salary."],
+     ["What salary does a financial controller expect in Dubai?", "In our 2026 searches a financial controller in Dubai earns AED 18,000-35,000 a month, depending on the size of the group and the consolidation scope."],
+     ["Financial controller or finance manager: who do I need?", "A controller looks back and makes the numbers right: close, consolidation, controls, audit. A finance manager looks forward: budget, cash flow, banks. A group usually needs the controller first."],
+     ["Is a Big4 background necessary?", "It helps with audit and IFRS, but it is not enough. We look for people who after audit also worked inside a company and closed the books themselves."],
+     ["How long does it take to hire a financial controller in Dubai?", "Usually 3-5 weeks from the contract to an accepted offer. First candidates in 3 working days. The start date depends on the notice period, often up to three months."]
+    ]
+   },
+   "ru": {
+    "name": "Финансовый контролёр",
+    "title": "Подбор финансового контролёра в Дубае | hrme",
+    "desc": "Подбор финансового контролёра в Дубае за фиксированную цену от AED 15,000. Контролёры с опытом консолидации, МСФО и налогов ОАЭ. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор финансового контролёра",
+    "sub": "Находим финансовых контролёров в Дубае и Абу-Даби для групп, которым нужны надёжные цифры: консолидация по юрлицам, МСФО, внутренний контроль, аудит, корпоративный налог и НДС ОАЭ. Фиксированная цена от AED 15,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор финансового контролёра в ОАЭ",
+    "for": [
+     ["Группа выросла из своей бухгалтерии", "Добавились юрлица и страны, а отчётность осталась прежней. Месяц закрывается три недели, и результату никто не верит."],
+     ["Собственник хочет одну версию цифр", "Управленческие отчёты, учёт и цифры для банка расходятся. Нужен человек, который сведёт их вместе."],
+     ["CFO утонул в закрытии", "Ваш финансовый руководитель весь месяц сидит в сверках, вместо того чтобы работать с бизнесом. Нужен контролёр под ним."]
+    ],
+    "check_intro": "Резюме контролёров одинаковые: МСФО, консолидация, аудит. Проверяем, какую часть этого человек делал лично.",
+    "check": [
+     ["Консолидация руками", "Сколько юрлиц и валют, какие элиминации и в каком инструменте. Просим объяснить одну сложную корректировку."],
+     ["Скорость закрытия", "Сколько рабочих дней занимало закрытие, когда человек пришёл и когда ушёл, и что он для этого изменил."],
+     ["Контроли", "Какие контроли ввёл после ошибки или потери: согласования, доступы, сверки. Реальные случаи, а не документ с политикой."],
+     ["Аудит и налоги", "Его роль в работе с аудиторами Big4 или второго эшелона и личное участие в корпоративном налоге и трансфертных ценах."]
+    ],
+    "levels": [
+     {"h": "Financial Controller", "prev": "Отчётность &middot; закрытие &middot; контроли &middot; аудит", "rd": "Отвечает за отчётность и контроль компании или небольшой группы.", "fee": 15000, "days": 3, "li": ["Ежемесячный пакет отчётности", "Календарь закрытия и сверки", "Внутренний контроль", "Внешний аудит", "Контроль корпоративного налога и НДС", "Управление бухгалтерией"]},
+     {"h": "Group Financial Controller", "prev": "Консолидация &middot; несколько стран &middot; МСФО", "rd": "Для группы с юрлицами в нескольких юрисдикциях.", "fee": 15000, "days": 3, "li": ["Консолидация группы по МСФО", "Внутригрупповые расчёты и элиминации", "Учётная политика группы", "Аудиторы в разных юрисдикциях", "Документация по трансфертным ценам", "Казначейство и платёжная дисциплина"]},
+     {"h": "Business Controller", "prev": "Маржа &middot; бюджеты &middot; партнёр бизнеса", "rd": "Работает с бизнесом, а не только с учётом.", "fee": 15000, "days": 3, "li": ["План-факт по бюджету", "Маржа по продуктам и клиентам", "Контроль затрат", "Инвестиционные кейсы", "Отчёты для управленческих решений"]}
+    ],
+    "snap": {"ttl": "Group Financial Controller &middot; торговая группа &middot; Дубай", "salary": "AED 25,000-35,000 в месяц", "cand": "~120 подходящих профилей, 22 готовы к переходу", "time": "3-5 недель до принятого оффера", "donors": "Торговые и дистрибуционные группы, логистические операторы, аудиторские фирмы", "fix": "Фильтр только по отрасли режет рынок вдвое; опыт консолидации и закрытия важнее сектора"},
+    "sal_ttl": "Сколько зарабатывают финансовые контролёры в Дубае",
+    "sal": [["Финансовый контролёр, одна компания", "AED 18,000-25,000"], ["Контролёр группы с консолидацией", "AED 25,000-35,000"], ["Business controller", "AED 20,000-32,000"], ["Финансовый менеджер", "AED 18,000-30,000"]],
+    "req": [
+     ["Первый контролёр в растущей группе", "Четыре юрлица, две страны, и главный бухгалтер не умеет консолидировать.", "Ищем контролёра, который делал консолидацию сам, и продумываем, как роль встанет рядом с главным бухгалтером."],
+     ["Контролёр перед банковским финансированием", "Банк просит квартальную отчётность по МСФО и расчёт ковенант.", "Приводим контролёров, которые отчитывались кредиторам и проходили крупный аудит, и проверяем обе стороны рекомендациями."],
+     ["Контролёр под CFO", "CFO нужно выйти из ежемесячного закрытия.", "Договариваемся с CFO, что именно передаётся, и ищем сильного второго, а не конкурента."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор финансового контролёра в Дубае через hrme?", "Фиксированная цена от AED 15,000 за найм. Она прописана в договоре до начала поиска и не зависит от зарплаты."],
+     ["На какую зарплату рассчитывает финансовый контролёр в Дубае?", "В наших поисках 2026 года финансовый контролёр в Дубае зарабатывает AED 18,000-35,000 в месяц в зависимости от размера группы и объёма консолидации."],
+     ["Финансовый контролёр или финансовый менеджер: кто мне нужен?", "Контролёр смотрит назад и отвечает за правильность цифр: закрытие, консолидация, контроли, аудит. Финансовый менеджер смотрит вперёд: бюджет, денежный поток, банки. Группе обычно сначала нужен контролёр."],
+     ["Обязателен ли опыт в Big4?", "Он помогает с аудитом и МСФО, но его недостаточно. Ищем людей, которые после аудита работали внутри компании и сами закрывали учёт."],
+     ["Сколько времени занимает подбор финансового контролёра в Дубае?", "Обычно 3-5 недель от договора до принятого оффера. Первые кандидаты через 3 рабочих дня. Дата выхода зависит от срока отработки, часто до трёх месяцев."]
+    ]
+   }
+  },
+  {
+   "slug": "finance-manager-recruitment-dubai",
+   "key": "finance-manager",
+   "fee": 15000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Finance manager",
+    "title": "Finance Manager Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a finance manager in Dubai for a fixed fee from AED 15,000. Budget, cash flow, banks and management reporting for owners. First candidates in 3 working days.",
+    "h1": "Finance manager recruitment",
+    "sub": "We find finance managers in Dubai and Abu Dhabi who give the owner numbers for decisions: management reporting, budget, cash flow forecast, banks and margins. Fixed fee from AED 15,000, first candidates in 3 working days.",
+    "alt": "hrme: finance manager recruitment in the UAE",
+    "for": [
+     ["The books are fine, the decisions are blind", "The accountant closes the month, but you still do not know which product or client makes money. You need management numbers, not only accounting."],
+     ["Cash is tight although there is profit", "Receivables grow, stock grows, and the account is empty before payday. You need someone who plans cash twelve weeks ahead."],
+     ["You are talking to banks", "A credit line, trade finance or guarantees are needed, and the bank asks questions nobody can answer quickly."]
+    ],
+    "check_intro": "A finance manager is judged by what the owner could decide because of them. We check that.",
+    "check": [
+     ["Reports they built", "Which management reports existed before them and which they created, and who used them. We ask for an example with the numbers removed."],
+     ["Cash flow", "How they forecast cash, how accurate it was and what they did in a tight month."],
+     ["Banks", "Facilities they opened or renegotiated: limits, pricing, covenants, and with which banks."],
+     ["Working with the owner", "A decision they influenced: a price, a client, a hire, an investment. People who only report cannot name one."]
+    ],
+    "levels": [
+     {"h": "Finance Manager", "prev": "Management reporting &middot; budget &middot; cash &middot; banks", "rd": "The finance lead of a small or mid-size company.", "fee": 15000, "days": 3, "li": ["Management reporting", "Budget and forecast", "Cash flow planning", "Banks and financing", "Margin and cost analysis", "Oversight of accounting and tax"]},
+     {"h": "FP&amp;A Manager", "prev": "Planning &middot; analysis &middot; models", "rd": "For companies that already have a controller.", "fee": 15000, "days": 3, "li": ["Annual budget and rolling forecast", "Financial models", "Variance analysis", "Unit economics by product and client", "Investment and pricing cases", "Reports for the board"]},
+     {"h": "Treasury Manager", "prev": "Liquidity &middot; FX &middot; guarantees &middot; credit lines", "rd": "When cash and banks are a job in themselves.", "fee": 15000, "days": 3, "li": ["Daily liquidity and payment calendar", "Bank facilities and covenants", "FX exposure", "Guarantees and letters of credit", "Bank relationships"]}
+    ],
+    "snap": {"ttl": "Finance Manager &middot; distribution company &middot; Dubai", "salary": "AED 18,000-30,000/month", "cand": "~170 relevant profiles, 32 open to a move", "time": "3-5 weeks to an accepted offer", "donors": "Distribution and trading companies, contracting, healthcare groups, family businesses", "fix": "Asking one person for daily bookkeeping and for strategy; the bookkeeping always wins, so keep an accountant under the role"},
+    "sal_ttl": "What finance managers earn in Dubai",
+    "sal": [["Finance manager", "AED 18,000-30,000"], ["FP&amp;A manager", "AED 22,000-38,000"], ["Treasury manager", "AED 20,000-35,000"], ["Head of Finance, CFO", "AED 45,000-90,000"]],
+    "req": [
+     ["First finance manager above an accountant", "The owner wants a budget and monthly management reports for the first time.", "We look for a finance manager who has built reporting from zero in a company of the same size."],
+     ["Finance manager for bank financing", "A trading company needs a credit line and trade finance.", "We bring candidates who have opened such facilities with UAE banks, and check with which ones."],
+     ["FP&amp;A for a growing company", "Three business lines, and nobody knows which one earns.", "We search among FP&amp;A managers who have built unit economics by business line and test them on your structure."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a finance manager in Dubai through hrme?", "A fixed fee from AED 15,000 per hire, written into the contract before the search."],
+     ["What salary does a finance manager expect in Dubai?", "In our 2026 searches a finance manager in Dubai earns AED 18,000-30,000 a month. FP&A managers earn AED 22,000-38,000."],
+     ["When does a company need a finance manager and not only an accountant?", "When decisions depend on numbers the books do not show: margins by product, a cash forecast, a bank facility, a budget. Usually from 30-50 people or from the first bank financing."],
+     ["Finance manager or CFO?", "A finance manager runs finance day to day. A CFO also shapes strategy, deals and investor relations. Most companies under 100 people need a strong finance manager and do not need a CFO yet."],
+     ["How long does the search take?", "First candidates in 3 working days after the contract. An accepted offer usually takes 3-5 weeks, plus the notice period."]
+    ]
+   },
+   "ru": {
+    "name": "Финансовый менеджер",
+    "title": "Подбор финансового менеджера в Дубае | hrme",
+    "desc": "Подбор финансового менеджера в Дубае за фиксированную цену от AED 15,000. Бюджет, денежный поток, банки и управленческая отчётность для собственника. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор финансового менеджера",
+    "sub": "Находим финансовых менеджеров в Дубае и Абу-Даби, которые дают собственнику цифры для решений: управленческая отчётность, бюджет, прогноз денежного потока, банки и маржа. Фиксированная цена от AED 15,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор финансового менеджера в ОАЭ",
+    "for": [
+     ["Учёт в порядке, а решения вслепую", "Бухгалтер закрывает месяц, но вы всё равно не знаете, какой продукт или клиент приносит деньги. Нужны управленческие цифры, а не только бухгалтерия."],
+     ["Прибыль есть, а денег не хватает", "Дебиторка растёт, склад растёт, а счёт пустой перед зарплатой. Нужен человек, который планирует деньги на двенадцать недель вперёд."],
+     ["Вы ведёте переговоры с банками", "Нужна кредитная линия, торговое финансирование или гарантии, а банк задаёт вопросы, на которые некому быстро ответить."]
+    ],
+    "check_intro": "Финансового менеджера оценивают по тому, какие решения собственник смог принять благодаря ему. Это и проверяем.",
+    "check": [
+     ["Отчёты, которые построил", "Какие управленческие отчёты были до него, какие он создал и кто ими пользовался. Просим пример без цифр."],
+     ["Денежный поток", "Как прогнозировал деньги, насколько точно и что делал в тяжёлый месяц."],
+     ["Банки", "Какие линии открыл или пересогласовал: лимиты, ставки, ковенанты и в каких банках."],
+     ["Работа с собственником", "Решение, на которое повлиял: цена, клиент, найм, инвестиция. Кто только отчитывается, не назовёт ни одного."]
+    ],
+    "levels": [
+     {"h": "Finance Manager", "prev": "Управленческая отчётность &middot; бюджет &middot; деньги &middot; банки", "rd": "Руководит финансами небольшой или средней компании.", "fee": 15000, "days": 3, "li": ["Управленческая отчётность", "Бюджет и прогноз", "Планирование денежного потока", "Банки и финансирование", "Анализ маржи и затрат", "Контроль бухгалтерии и налогов"]},
+     {"h": "FP&amp;A Manager", "prev": "Планирование &middot; анализ &middot; модели", "rd": "Для компаний, где уже есть контролёр.", "fee": 15000, "days": 3, "li": ["Годовой бюджет и скользящий прогноз", "Финансовые модели", "Анализ отклонений", "Юнит-экономика по продуктам и клиентам", "Инвестиционные и ценовые кейсы", "Отчёты для совета"]},
+     {"h": "Treasury Manager", "prev": "Ликвидность &middot; валюта &middot; гарантии &middot; кредитные линии", "rd": "Когда деньги и банки это отдельная работа.", "fee": 15000, "days": 3, "li": ["Ежедневная ликвидность и платёжный календарь", "Банковские линии и ковенанты", "Валютный риск", "Гарантии и аккредитивы", "Отношения с банками"]}
+    ],
+    "snap": {"ttl": "Finance Manager &middot; дистрибуционная компания &middot; Дубай", "salary": "AED 18,000-30,000 в месяц", "cand": "~170 подходящих профилей, 32 готовы к переходу", "time": "3-5 недель до принятого оффера", "donors": "Дистрибуционные и торговые компании, подрядчики, медицинские группы, семейный бизнес", "fix": "Если ждать от одного человека и ежедневного учёта, и стратегии, учёт всегда побеждает; оставьте под этой ролью бухгалтера"},
+    "sal_ttl": "Сколько зарабатывают финансовые менеджеры в Дубае",
+    "sal": [["Финансовый менеджер", "AED 18,000-30,000"], ["FP&amp;A менеджер", "AED 22,000-38,000"], ["Treasury менеджер", "AED 20,000-35,000"], ["Head of Finance, CFO", "AED 45,000-90,000"]],
+    "req": [
+     ["Первый финансовый менеджер над бухгалтером", "Собственник впервые хочет бюджет и ежемесячные управленческие отчёты.", "Ищем финансового менеджера, который строил отчётность с нуля в компании такого же размера."],
+     ["Финансовый менеджер под банковское финансирование", "Торговой компании нужна кредитная линия и торговое финансирование.", "Приводим кандидатов, которые открывали такие линии в банках ОАЭ, и проверяем, в каких именно."],
+     ["FP&amp;A для растущей компании", "Три направления бизнеса, и никто не знает, какое из них зарабатывает.", "Ищем среди FP&amp;A менеджеров, которые строили юнит-экономику по направлениям, и проверяем на вашей структуре."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор финансового менеджера в Дубае через hrme?", "Фиксированная цена от AED 15,000 за найм, прописана в договоре до начала поиска."],
+     ["На какую зарплату рассчитывает финансовый менеджер в Дубае?", "В наших поисках 2026 года финансовый менеджер в Дубае зарабатывает AED 18,000-30,000 в месяц. FP&A менеджеры зарабатывают AED 22,000-38,000."],
+     ["Когда компании нужен финансовый менеджер, а не только бухгалтер?", "Когда решения зависят от цифр, которых нет в учёте: маржа по продуктам, прогноз денег, банковская линия, бюджет. Обычно от 30-50 человек или с первого банковского финансирования."],
+     ["Финансовый менеджер или CFO?", "Финансовый менеджер ведёт финансы каждый день. CFO ещё отвечает за стратегию, сделки и отношения с инвесторами. Большинству компаний до 100 человек нужен сильный финансовый менеджер, а CFO пока не нужен."],
+     ["Сколько времени занимает поиск?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 3-5 недель, плюс срок отработки."]
+    ]
+   }
+  },
+  {
+   "slug": "cfo-recruitment-dubai",
+   "key": "cfo",
+   "fee": 30000, "days": 5, "guarantee": 6,
+   "en": {
+    "name": "CFO",
+    "title": "CFO Recruitment in Dubai | Fixed-Fee Executive Search | hrme",
+    "desc": "Hire a CFO or Head of Finance in Dubai for a fixed fee from AED 30,000. Finance leaders for groups, family businesses and funded companies. First candidates in 5 working days.",
+    "h1": "CFO recruitment",
+    "sub": "We find CFOs and Heads of Finance in Dubai and Abu Dhabi for groups, family businesses and funded companies: people who have run finance through growth, financing, a major audit or a deal. Fixed fee from AED 30,000 instead of a percentage of annual salary, first candidates in 5 working days.",
+    "alt": "hrme: CFO recruitment in the UAE",
+    "for": [
+     ["The business has outgrown its finance head", "The person who was right for 30 people cannot carry 200 people, three countries and bank debt. You need the next level."],
+     ["A deal or a funding round is coming", "Investors, lenders or a buyer will look at every number. You need a CFO who has been through due diligence."],
+     ["The owner wants a partner, not a reporter", "Someone who argues about pricing, investments and structure, and whose word banks and auditors respect."]
+    ],
+    "check_intro": "At CFO level everyone presents well. We check what happened to the companies they ran finance for.",
+    "check": [
+     ["Scale and stage", "Revenue, headcount, countries and ownership of the companies they served, and whether it matches where you are going."],
+     ["Financing and deals", "Debt they raised, funding rounds, acquisitions or exits: their personal role, the terms, and the banks or investors involved."],
+     ["Team and systems", "The finance team they built, the ERP or reporting they implemented, and how the close and the forecast changed."],
+     ["References at owner level", "We speak with shareholders, CEOs and auditors they worked with, and ask how they behaved in a bad quarter."]
+    ],
+    "levels": [
+     {"h": "CFO", "prev": "Strategy &middot; financing &middot; reporting &middot; team", "rd": "Leads the finance of a group.", "fee": 30000, "days": 5, "li": ["Financial strategy with the owner or CEO", "Banks, investors and financing", "Group reporting and audit", "Tax structure with advisers", "Budget, forecast and capital allocation", "Building the finance team"]},
+     {"h": "Head of Finance", "prev": "Finance function of a mid-size company", "rd": "The top finance role where a CFO title is too early.", "fee": 30000, "days": 5, "li": ["Accounting, reporting and tax under one lead", "Budget and cash flow", "Bank relationships", "Internal controls", "Reports for the owner", "Managing the finance team"]},
+     {"h": "Finance Director", "prev": "Regional finance &middot; reporting to head office", "rd": "For the regional office of an international company.", "fee": 30000, "days": 5, "li": ["Regional reporting to head office", "Local compliance and audit", "Commercial support for the region", "Treasury and intercompany", "Managing finance teams in several countries"]}
+    ],
+    "snap": {"ttl": "CFO &middot; family group &middot; Dubai", "salary": "AED 60,000-90,000/month", "cand": "~60 relevant profiles, 9 open to a move", "time": "6-10 weeks to an accepted offer", "donors": "Family groups, private equity portfolio companies, regional offices of international groups", "fix": "Looking only at people who hold a CFO title today; strong Heads of Finance and Finance Directors ready for the step are often the better hire"},
+    "sal_ttl": "What CFOs and Heads of Finance earn in Dubai",
+    "sal": [["Head of Finance", "AED 45,000-60,000"], ["Finance Director, regional office", "AED 45,000-70,000"], ["CFO of a group", "AED 60,000-90,000"]],
+    "req": [
+     ["First CFO in a family business", "The owner has made every financial decision personally for twenty years.", "We agree what authority the CFO really gets and look for people who have worked next to a strong owner."],
+     ["CFO before a funding round", "A funded company prepares for the next round and the data room is empty.", "We search for finance leaders who have closed a round in the region and speak with the investors they worked with."],
+     ["Head of Finance for a regional office", "An international group opens a regional hub in Dubai.", "We bring candidates who have reported to a foreign head office and built local finance from zero."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a CFO in Dubai through hrme?", "A fixed fee from AED 30,000 per hire, instead of the 15-25% of annual salary that agencies usually charge. The amount is in the contract before the search."],
+     ["What salary does a CFO expect in Dubai?", "In our 2026 searches a Head of Finance or CFO in Dubai earns AED 45,000-90,000 a month, depending on the size of the group, financing and reporting scope."],
+     ["How long does a CFO search take?", "Usually 6-10 weeks from the contract to an accepted offer. First candidates in 5 working days. Notice periods at this level are often three months."],
+     ["Is the search confidential?", "Yes. If the current finance head does not know, we approach candidates without naming the company until you approve each one."],
+     ["CFO or Head of Finance: which title do I need?", "If the role includes financing, investors and strategy, CFO. If it is about running the finance function well, Head of Finance. The title changes who applies, so we agree it before the search."]
+    ]
+   },
+   "ru": {
+    "name": "CFO",
+    "title": "Подбор CFO в Дубае: финансовый директор | hrme",
+    "desc": "Подбор CFO или Head of Finance в Дубае за фиксированную цену от AED 30,000. Финансовые директора для групп, семейного бизнеса и компаний с инвестициями. Первые кандидаты через 5 рабочих дней.",
+    "h1": "Подбор CFO и финансового директора",
+    "sub": "Находим CFO и Head of Finance в Дубае и Абу-Даби для групп, семейного бизнеса и компаний с инвестициями: людей, которые вели финансы через рост, привлечение финансирования, крупный аудит или сделку. Фиксированная цена от AED 30,000 вместо процента от годовой зарплаты, первые кандидаты через 5 рабочих дней.",
+    "alt": "hrme: подбор CFO в ОАЭ",
+    "for": [
+     ["Бизнес перерос своего финансового руководителя", "Человек, который подходил для 30 сотрудников, не тянет 200 человек, три страны и банковский долг. Нужен следующий уровень."],
+     ["Впереди сделка или раунд", "Инвесторы, кредиторы или покупатель будут смотреть каждую цифру. Нужен CFO, который уже проходил due diligence."],
+     ["Собственнику нужен партнёр, а не докладчик", "Человек, который спорит о ценах, инвестициях и структуре и чьё слово уважают банки и аудиторы."]
+    ],
+    "check_intro": "На уровне CFO все хорошо себя подают. Проверяем, что происходило с компаниями, где человек вёл финансы.",
+    "check": [
+     ["Масштаб и стадия", "Выручка, численность, страны и структура собственности компаний, где он работал, и совпадает ли это с тем, куда идёте вы."],
+     ["Финансирование и сделки", "Привлечённый долг, раунды, покупки или выходы: личная роль, условия и какие банки или инвесторы участвовали."],
+     ["Команда и системы", "Финансовая команда, которую построил, ERP или отчётность, которые внедрил, и как изменились закрытие и прогноз."],
+     ["Рекомендации на уровне собственников", "Говорим с акционерами, CEO и аудиторами, с которыми он работал, и спрашиваем, как он вёл себя в плохой квартал."]
+    ],
+    "levels": [
+     {"h": "CFO", "prev": "Стратегия &middot; финансирование &middot; отчётность &middot; команда", "rd": "Руководит финансами группы.", "fee": 30000, "days": 5, "li": ["Финансовая стратегия вместе с собственником или CEO", "Банки, инвесторы и финансирование", "Отчётность группы и аудит", "Налоговая структура с консультантами", "Бюджет, прогноз и распределение капитала", "Построение финансовой команды"]},
+     {"h": "Head of Finance", "prev": "Финансовая функция средней компании", "rd": "Главная финансовая роль там, где CFO пока рано.", "fee": 30000, "days": 5, "li": ["Учёт, отчётность и налоги под одним руководителем", "Бюджет и денежный поток", "Отношения с банками", "Внутренний контроль", "Отчёты для собственника", "Управление финансовой командой"]},
+     {"h": "Finance Director", "prev": "Финансы региона &middot; отчётность в головной офис", "rd": "Для регионального офиса международной компании.", "fee": 30000, "days": 5, "li": ["Региональная отчётность в головной офис", "Местные требования и аудит", "Коммерческая поддержка региона", "Казначейство и внутригрупповые расчёты", "Управление финансовыми командами в нескольких странах"]}
+    ],
+    "snap": {"ttl": "CFO &middot; семейная группа &middot; Дубай", "salary": "AED 60,000-90,000 в месяц", "cand": "~60 подходящих профилей, 9 готовы к переходу", "time": "6-10 недель до принятого оффера", "donors": "Семейные группы, портфельные компании фондов, региональные офисы международных групп", "fix": "Смотреть только на тех, у кого должность CFO уже сейчас; сильные Head of Finance и Finance Director, готовые к следующему шагу, часто оказываются лучшим наймом"},
+    "sal_ttl": "Сколько зарабатывают CFO и Head of Finance в Дубае",
+    "sal": [["Head of Finance", "AED 45,000-60,000"], ["Finance Director, региональный офис", "AED 45,000-70,000"], ["CFO группы", "AED 60,000-90,000"]],
+    "req": [
+     ["Первый CFO в семейном бизнесе", "Собственник двадцать лет принимал все финансовые решения сам.", "Договариваемся, какие полномочия CFO получит на самом деле, и ищем людей, которые работали рядом с сильным собственником."],
+     ["CFO перед инвестиционным раундом", "Компания с инвестициями готовится к следующему раунду, а data room пустой.", "Ищем финансовых директоров, которые закрывали раунд в регионе, и говорим с инвесторами, с которыми они работали."],
+     ["Head of Finance для регионального офиса", "Международная группа открывает региональный хаб в Дубае.", "Приводим кандидатов, которые отчитывались иностранному головному офису и строили местные финансы с нуля."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор CFO в Дубае через hrme?", "Фиксированная цена от AED 30,000 за найм вместо 15-25% годовой зарплаты, которые обычно берут агентства. Сумма прописана в договоре до начала поиска."],
+     ["На какую зарплату рассчитывает CFO в Дубае?", "В наших поисках 2026 года Head of Finance или CFO в Дубае зарабатывает AED 45,000-90,000 в месяц в зависимости от размера группы, финансирования и объёма отчётности."],
+     ["Сколько времени занимает поиск CFO?", "Обычно 6-10 недель от договора до принятого оффера. Первые кандидаты через 5 рабочих дней. Срок отработки на этом уровне часто три месяца."],
+     ["Поиск конфиденциальный?", "Да. Если действующий финансовый руководитель не в курсе, выходим на кандидатов без названия компании, пока вы не одобрите каждого."],
+     ["CFO или Head of Finance: какая должность мне нужна?", "Если в роль входят финансирование, инвесторы и стратегия, это CFO. Если задача в том, чтобы хорошо вести финансовую функцию, это Head of Finance. От названия зависит, кто откликнется, поэтому согласуем его до поиска."]
+    ]
+   }
+  }
+ ]
+}

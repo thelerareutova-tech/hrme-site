@@ -1,0 +1,268 @@
+{
+ "cluster": "assistants",
+ "hub": "assistants-recruitment-uae",
+ "img": "/assets/star.webp",
+ "hub_name": {"en": "Assistants and office support", "ru": "Ассистенты и офисная поддержка"},
+ "hub_link": {"en": "executive assistant recruitment in Dubai", "ru": "подбор ассистентов и офисной поддержки"},
+ "blog": [
+  {"slug": "executive-assistant-dubai-salary", "en": "hiring an executive assistant in Dubai: salary, test and timeline", "ru": "найм ассистента руководителя в Дубае: зарплата, тест и сроки"},
+  {"slug": "office-manager-pa-pro-dubai", "en": "office manager, PA or PRO: who a new office needs first", "ru": "офис-менеджер, PA или PRO: кто нужен новому офису первым"}
+ ],
+ "roles": [
+  {
+   "slug": "personal-assistant-recruitment-dubai",
+   "key": "personal-assistant",
+   "fee": 6000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Personal assistant",
+    "title": "Personal Assistant Recruitment Agency in Dubai | hrme",
+    "desc": "Hire a personal assistant in Dubai for a fixed fee from AED 6,000. PAs with Gulf experience for owners, directors and private offices. First candidates in 3 working days.",
+    "h1": "Personal assistant recruitment",
+    "sub": "We find personal assistants in Dubai and Abu Dhabi for owners, directors and private offices: people who run the calendar, travel, documents and the personal side without being managed. Fixed fee from AED 6,000, first candidates in 3 working days.",
+    "alt": "hrme: personal assistant recruitment in the UAE",
+    "for": [
+     ["You are the bottleneck", "Meetings, visas, travel, renewals and payments all wait for your answer. You need one person who takes this off you and closes it without asking twice."],
+     ["The last assistant was really a secretary", "Things were booked when you asked and then waited. You need someone who sees the week ahead, moves things without a reminder and brings you only what needs a decision."],
+     ["Business and private life are mixed", "School, the villa, the driver, family travel and the company calendar sit in one head: yours. A PA with private office experience keeps both sides and keeps them confidential."]
+    ],
+    "check_intro": "A PA CV in Dubai always looks good. What matters is how the person acts when the plan breaks at 7 in the morning. We check that.",
+    "check": [
+     ["Who they really supported", "The level of the principal, how many people, for how long and why it ended. We confirm it with a reference call, not a letter."],
+     ["A live task", "A real situation from your week: a moved flight, three clashing meetings, a visa that expires. We look at the order of actions and at the questions the candidate asks."],
+     ["Discretion", "How they handled private information before: family matters, money, guests. One careless story in the interview is enough for a no."],
+     ["UAE practice", "Visas, Emirates ID, attestations, government portals, drivers and household staff. Someone who has done it here saves you weeks."]
+    ],
+    "levels": [
+     {"h": "Personal Assistant", "prev": "Calendar &middot; travel &middot; documents &middot; errands", "rd": "Supports one manager day to day.", "fee": 6000, "days": 3, "li": ["Calendar and meeting logistics", "Travel, visas and bookings", "Documents, renewals and government portals", "Personal errands and payments", "Calls and correspondence on your behalf", "Coordination with the office and the driver"]},
+     {"h": "Senior PA to an owner", "prev": "Business and private &middot; confidentiality &middot; projects", "rd": "For an owner or a family where business and private life run together.", "fee": 6000, "days": 3, "li": ["Business and private calendar in one place", "Family travel, schools and household staff", "Confidential documents and payments", "Events and guests", "Small projects from start to finish", "Liaison with lawyers, banks and the PRO"]},
+     {"h": "Bilingual PA", "prev": "English plus Arabic or Russian", "rd": "When the owner, the family or key partners work in another language.", "fee": 6000, "days": 3, "li": ["Correspondence in two languages", "Interpreting in meetings and calls", "Work with authorities in Arabic or with a head office in Russian", "Translation of short documents", "Travel and protocol for visiting partners"]}
+    ],
+    "snap": {"ttl": "Personal Assistant &middot; owner's office &middot; Dubai", "salary": "AED 10,000-18,000/month", "cand": "~180 relevant profiles, 35 open to a move", "time": "2-3 weeks to an accepted offer", "donors": "Family offices, investment firms, real estate developers, hospitality groups", "fix": "Asking for a driving licence, Arabic and round-the-clock availability at once leaves a handful of people; decide which one is a must"},
+    "sal_ttl": "What personal assistants earn in Dubai",
+    "sal": [["Personal assistant, 1-3 years in the Gulf", "AED 6,000-10,000"], ["Personal assistant with Gulf experience", "AED 10,000-18,000"], ["Senior PA to an owner or a family", "AED 18,000-30,000"], ["Arabic or Russian at business level, on top", "AED 1,000-2,000"]],
+    "req": [
+     ["PA for a founder who travels three weeks a month", "The office does not know where the founder is, meetings clash and invoices wait for approval.", "We look for a PA who has supported a travelling principal and test candidates on a real week from the calendar."],
+     ["Private PA for a family", "A family has moved to Dubai: schools, villa, staff, visas, and nobody owns it.", "We search among PAs from private and family offices, speak with former principals and agree confidentiality before the first interview."],
+     ["Replacement for a long-serving assistant", "The assistant of eight years is leaving and everything sits in one head.", "We start while the assistant is still there, write down what the role really covers and find someone who can take it over within the notice period."]
+    ],
+    "faq": [
+     ["How much does it cost to hire a personal assistant in Dubai through hrme?", "A fixed fee from AED 6,000 per hire. It is written into the contract before the search and does not depend on the assistant's salary."],
+     ["What salary does a personal assistant expect in Dubai?", "In our 2026 searches: AED 6,000-10,000 a month for a PA with 1-3 years in the Gulf, AED 10,000-18,000 for an experienced PA, AED 18,000-30,000 for a senior PA to an owner or a family."],
+     ["What is the difference between a PA and an executive assistant?", "A PA takes over the manager's day, including the personal side. An executive assistant works more with the business: meetings, reports, follow-up with the team. In a small company one person often does both, so we fix the split in the brief."],
+     ["How long does it take to hire a PA in Dubai?", "You see the first candidates in 3 working days after the contract. An accepted offer usually takes 2-3 weeks, then the notice period, typically one month."],
+     ["Can you find a PA who speaks Arabic or Russian?", "Yes. We search inside the UAE and across 45+ countries. A second language narrows the pool, so before the search we show how many such candidates exist and what they cost."]
+    ]
+   },
+   "ru": {
+    "name": "Личный ассистент",
+    "title": "Подбор личного ассистента в Дубае | hrme",
+    "desc": "Подбор личного ассистента (PA) в Дубае за фиксированную цену от AED 6,000. Ассистенты с опытом в Заливе для собственников и директоров. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор личного ассистента",
+    "sub": "Находим личных ассистентов в Дубае и Абу-Даби для собственников, директоров и частных офисов: людей, которые ведут календарь, поездки, документы и личные вопросы без контроля сверху. Фиксированная цена от AED 6,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор личного ассистента в ОАЭ",
+    "for": [
+     ["Всё замыкается на вас", "Встречи, визы, поездки, продления и платежи ждут вашего ответа. Нужен один человек, который заберёт это и доведёт до конца, не переспрашивая дважды."],
+     ["Прошлый ассистент оказался секретарём", "Бронировалось только то, о чём вы сказали, остальное ждало. Нужен человек, который видит неделю вперёд, двигает дела сам и приносит вам только то, где нужно решение."],
+     ["Бизнес и личное смешаны", "Школа, вилла, водитель, семейные поездки и рабочий календарь держатся в одной голове: вашей. PA с опытом в частном офисе ведёт обе стороны и хранит конфиденциальность."]
+    ],
+    "check_intro": "Резюме PA в Дубае всегда выглядит хорошо. Важно, как человек действует, когда план ломается в 7 утра. Это и проверяем.",
+    "check": [
+     ["Кого на самом деле поддерживал", "Уровень руководителя, сколько человек, как долго и почему закончилось. Подтверждаем звонком рекомендателю, а не письмом."],
+     ["Живое задание", "Реальная ситуация из вашей недели: перенесённый рейс, три пересекающиеся встречи, истекающая виза. Смотрим на порядок действий и на вопросы, которые задаёт кандидат."],
+     ["Конфиденциальность", "Как человек обращался с личной информацией раньше: семья, деньги, гости. Одной неосторожной истории на интервью достаточно для отказа."],
+     ["Практика в ОАЭ", "Визы, Emirates ID, аттестации, государственные порталы, водители и домашний персонал. Тот, кто уже делал это здесь, экономит вам недели."]
+    ],
+    "levels": [
+     {"h": "Personal Assistant", "prev": "Календарь &middot; поездки &middot; документы &middot; поручения", "rd": "Поддерживает одного руководителя каждый день.", "fee": 6000, "days": 3, "li": ["Календарь и логистика встреч", "Поездки, визы и бронирования", "Документы, продления и госпорталы", "Личные поручения и платежи", "Звонки и переписка от вашего имени", "Координация с офисом и водителем"]},
+     {"h": "Senior PA собственника", "prev": "Бизнес и личное &middot; конфиденциальность &middot; проекты", "rd": "Для собственника или семьи, где бизнес и личная жизнь идут вместе.", "fee": 6000, "days": 3, "li": ["Рабочий и личный календарь в одном месте", "Семейные поездки, школы и домашний персонал", "Конфиденциальные документы и платежи", "Мероприятия и гости", "Небольшие проекты от начала до конца", "Связь с юристами, банками и PRO"]},
+     {"h": "Двуязычный PA", "prev": "Английский плюс арабский или русский", "rd": "Когда собственник, семья или ключевые партнёры работают на другом языке.", "fee": 6000, "days": 3, "li": ["Переписка на двух языках", "Перевод на встречах и звонках", "Работа с госорганами на арабском или с головным офисом на русском", "Перевод коротких документов", "Поездки и протокол для приезжающих партнёров"]}
+    ],
+    "snap": {"ttl": "Personal Assistant &middot; офис собственника &middot; Дубай", "salary": "AED 10,000-18,000 в месяц", "cand": "~180 подходящих профилей, 35 готовы к переходу", "time": "2-3 недели до принятого оффера", "donors": "Family office, инвестиционные компании, девелоперы, гостиничные группы", "fix": "Требование водительских прав, арабского и доступности круглые сутки одновременно оставляет несколько человек; решите, что из этого обязательно"},
+    "sal_ttl": "Сколько зарабатывают личные ассистенты в Дубае",
+    "sal": [["Личный ассистент, 1-3 года в Заливе", "AED 6,000-10,000"], ["Личный ассистент с опытом в Заливе", "AED 10,000-18,000"], ["Senior PA собственника или семьи", "AED 18,000-30,000"], ["Арабский или русский на деловом уровне, сверху", "AED 1,000-2,000"]],
+    "req": [
+     ["PA для основателя, который три недели в месяц в поездках", "Офис не знает, где основатель, встречи пересекаются, счета ждут согласования.", "Ищем PA, который уже работал с руководителем в разъездах, и проверяем кандидатов на реальной неделе из календаря."],
+     ["Личный PA для семьи", "Семья переехала в Дубай: школы, вилла, персонал, визы, и за это никто не отвечает.", "Ищем среди PA из частных и семейных офисов, говорим с бывшими руководителями и договариваемся о конфиденциальности до первого интервью."],
+     ["Замена ассистента, который работал много лет", "Ассистент уходит после восьми лет, и всё держится в одной голове.", "Начинаем, пока ассистент ещё на месте, записываем, что на самом деле входит в роль, и находим человека, который примет дела за срок отработки."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор личного ассистента в Дубае через hrme?", "Фиксированная цена от AED 6,000 за найм. Она прописана в договоре до начала поиска и не зависит от зарплаты ассистента."],
+     ["На какую зарплату рассчитывает личный ассистент в Дубае?", "В наших поисках 2026 года: AED 6,000-10,000 в месяц для PA с опытом 1-3 года в Заливе, AED 10,000-18,000 для опытного PA, AED 18,000-30,000 для Senior PA собственника или семьи."],
+     ["Чем PA отличается от executive assistant?", "PA забирает на себя день руководителя, включая личные вопросы. Executive assistant больше работает с бизнесом: встречи, отчёты, контроль поручений команде. В небольшой компании это часто один человек, поэтому границу фиксируем в брифе."],
+     ["Сколько времени занимает подбор PA в Дубае?", "Первых кандидатов вы видите через 3 рабочих дня после договора. Принятый оффер обычно занимает 2-3 недели, дальше срок отработки, как правило месяц."],
+     ["Можете найти PA с арабским или русским?", "Да. Ищем внутри ОАЭ и в 45+ странах. Второй язык сужает рынок, поэтому до поиска показываем, сколько таких кандидатов есть и сколько они стоят."]
+    ]
+   }
+  },
+  {
+   "slug": "office-manager-recruitment-dubai",
+   "key": "office-manager",
+   "fee": 6000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Office manager",
+    "title": "Office Manager Recruitment Agency in Dubai | hrme",
+    "desc": "Hire an office manager in Dubai for a fixed fee from AED 6,000. People who have run an office in the UAE: visas, suppliers, landlord, admin. First candidates in 3 working days.",
+    "h1": "Office manager recruitment",
+    "sub": "We find office managers in Dubai and Abu Dhabi who have already run an office here: licence and visa renewals, the landlord, suppliers, petty cash and the front desk. For new offices and for teams that have outgrown doing it themselves. Fixed fee from AED 6,000, first candidates in 3 working days.",
+    "alt": "hrme: office manager recruitment in the UAE",
+    "for": [
+     ["You are opening an office", "The licence is ready, the lease is signed, and now someone has to deal with Ejari, internet, furniture, visas and the first employees. That should not be the managing director."],
+     ["The office runs on whoever is free", "Renewals are remembered on the last day, couriers wait at reception, nobody knows who orders what. You need one owner for all of it."],
+     ["The team has grown past 20 people", "Onboarding, medical insurance, attendance, travel and events now take a full working day. The assistant who did it between other tasks cannot keep up."]
+    ],
+    "check_intro": "Plenty of people in Dubai have the title office manager. Far fewer have really run an office here. We check the second.",
+    "check": [
+     ["What they ran themselves", "Office size, budget, which suppliers and renewals were theirs, and what was done by a PRO or by head office. We ask for specifics and confirm them with a reference."],
+     ["UAE procedures", "Trade licence and establishment card renewals, visas and Emirates ID, medical insurance, Ejari, free zone portals. We ask what they did last year, step by step."],
+     ["Money and suppliers", "How they chose a supplier, what they negotiated and how they kept petty cash. A good office manager brings the cost down in the first quarter."],
+     ["The people side", "Onboarding, attendance, leave records, first-line HR admin. In a small company the office manager carries it, so we test it."]
+    ],
+    "levels": [
+     {"h": "Office Manager", "prev": "Office &middot; suppliers &middot; renewals &middot; admin", "rd": "Runs one office of up to 30 people.", "fee": 6000, "days": 3, "li": ["Day-to-day running of the office", "Suppliers, contracts and petty cash", "Licence, lease and insurance renewals", "Visas and Emirates ID with the PRO", "Onboarding and leave records", "Travel and team events"]},
+     {"h": "Office Manager with HR admin", "prev": "Office plus contracts, payroll inputs, records", "rd": "For a company without its own HR person.", "fee": 6000, "days": 3, "li": ["Everything an office manager does", "Employment contracts and MOHRE paperwork", "Payroll inputs and WPS coordination", "Medical insurance for the team", "Employee files and leave records", "First point of contact for staff questions"]},
+     {"h": "Office Administrator", "prev": "Front desk &middot; couriers &middot; supplies &middot; support", "rd": "Supports the office manager or a small office.", "fee": 4000, "days": 3, "li": ["Front desk and calls", "Couriers and deliveries", "Supplies and meeting rooms", "Travel bookings", "Document filing", "Support for the team"]}
+    ],
+    "snap": {"ttl": "Office Manager &middot; 25-person office &middot; Dubai", "salary": "AED 10,000-16,000/month", "cand": "~260 relevant profiles, 50 open to a move", "time": "2-3 weeks to an accepted offer", "donors": "Trading companies, professional services, regional offices of international firms", "fix": "Adding full accounting or PRO work to the role turns it into three jobs; decide what stays outsourced"},
+    "sal_ttl": "What office managers earn in Dubai",
+    "sal": [["Office administrator, coordinator", "AED 5,000-8,000"], ["Office manager, small office", "AED 8,000-13,000"], ["Office manager, 30+ people or several sites", "AED 13,000-20,000"], ["Office manager with HR admin", "AED 12,000-18,000"]],
+    "req": [
+     ["First office manager for a new Dubai office", "A foreign company opens an office of eight people and has nobody local.", "We look for an office manager who has opened an office in the same free zone and can start with the setup list from day one."],
+     ["One office manager instead of three part-time helpers", "The receptionist, the accountant and the founder's PA each do a piece of office admin, and things fall between them.", "We describe one role, agree what stays with the PRO and the accountant, and bring people who have owned the whole list."],
+     ["Office manager for a second site", "The company adds a warehouse office in JAFZA and needs the same order there.", "We search for someone who has run two sites and is comfortable outside a business-centre tower."]
+    ],
+    "faq": [
+     ["How much does it cost to hire an office manager in Dubai through hrme?", "A fixed fee from AED 6,000 per hire for an office manager and from AED 4,000 for an office administrator. The amount is in the contract before the search."],
+     ["What salary does an office manager expect in Dubai?", "In our 2026 searches: AED 8,000-13,000 a month in a small office, AED 13,000-20,000 for an office of 30+ people or several sites, AED 5,000-8,000 for an office administrator."],
+     ["Do I need an office manager or a PRO?", "A PRO handles government paperwork: visas, licences, labour cards. An office manager runs the office and coordinates the PRO. A new office usually needs an office manager and an outsourced PRO."],
+     ["Can the office manager also do HR and accounting?", "HR admin, yes: contracts, onboarding, leave, insurance. Accounting, no: books and tax returns need an accountant. We say this before the search so the role stays realistic."],
+     ["How fast can you find an office manager?", "First candidates in 3 working days after the contract. An accepted offer usually takes 2-3 weeks. Many candidates in Dubai can start within a month."]
+    ]
+   },
+   "ru": {
+    "name": "Офис-менеджер",
+    "title": "Подбор офис-менеджера в Дубае | hrme",
+    "desc": "Подбор офис-менеджера в Дубае за фиксированную цену от AED 6,000. Люди, которые уже вели офис в ОАЭ: визы, поставщики, арендодатель, администрирование. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор офис-менеджера",
+    "sub": "Находим офис-менеджеров в Дубае и Абу-Даби, которые уже вели офис здесь: продление лицензии и виз, арендодатель, поставщики, касса и ресепшн. Для новых офисов и для команд, которые выросли из режима «делаем сами». Фиксированная цена от AED 6,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор офис-менеджера в ОАЭ",
+    "for": [
+     ["Вы открываете офис", "Лицензия готова, аренда подписана, и теперь кто-то должен заняться Ejari, интернетом, мебелью, визами и первыми сотрудниками. Это не должен быть управляющий директор."],
+     ["Офисом занимается тот, кто свободен", "О продлениях вспоминают в последний день, курьеры ждут на ресепшн, никто не знает, кто что заказывает. Нужен один ответственный за всё."],
+     ["Команда выросла за 20 человек", "Онбординг, медстраховка, учёт присутствия, поездки и мероприятия занимают полный рабочий день. Ассистент, который делал это между другими задачами, не успевает."]
+    ],
+    "check_intro": "Должность офис-менеджера в Дубае есть у многих. Реально вели офис здесь гораздо меньше людей. Проверяем второе.",
+    "check": [
+     ["Что человек вёл сам", "Размер офиса, бюджет, какие поставщики и продления были на нём, а что делал PRO или головной офис. Спрашиваем конкретику и подтверждаем рекомендацией."],
+     ["Процедуры ОАЭ", "Продление лицензии и establishment card, визы и Emirates ID, медстраховка, Ejari, порталы фризон. Просим рассказать по шагам, что делал в прошлом году."],
+     ["Деньги и поставщики", "Как выбирал поставщика, о чём договорился и как вёл кассу. Хороший офис-менеджер снижает расходы уже в первом квартале."],
+     ["Работа с людьми", "Онбординг, учёт присутствия и отпусков, кадровое администрирование. В небольшой компании это на офис-менеджере, поэтому проверяем."]
+    ],
+    "levels": [
+     {"h": "Офис-менеджер", "prev": "Офис &middot; поставщики &middot; продления &middot; администрирование", "rd": "Ведёт один офис до 30 человек.", "fee": 6000, "days": 3, "li": ["Ежедневная работа офиса", "Поставщики, договоры и касса", "Продление лицензии, аренды и страховок", "Визы и Emirates ID вместе с PRO", "Онбординг и учёт отпусков", "Поездки и мероприятия команды"]},
+     {"h": "Офис-менеджер с кадровым администрированием", "prev": "Офис плюс договоры, данные для зарплаты, документы", "rd": "Для компании без своего HR.", "fee": 6000, "days": 3, "li": ["Всё, что делает офис-менеджер", "Трудовые договоры и документы MOHRE", "Данные для зарплаты и координация WPS", "Медстраховка команды", "Личные дела и учёт отпусков", "Первый контакт для вопросов сотрудников"]},
+     {"h": "Администратор офиса", "prev": "Ресепшн &middot; курьеры &middot; закупки &middot; поддержка", "rd": "Помогает офис-менеджеру или ведёт небольшой офис.", "fee": 4000, "days": 3, "li": ["Ресепшн и звонки", "Курьеры и доставки", "Расходники и переговорные", "Бронирование поездок", "Архив документов", "Поддержка команды"]}
+    ],
+    "snap": {"ttl": "Офис-менеджер &middot; офис на 25 человек &middot; Дубай", "salary": "AED 10,000-16,000 в месяц", "cand": "~260 подходящих профилей, 50 готовы к переходу", "time": "2-3 недели до принятого оффера", "donors": "Торговые компании, professional services, региональные офисы международных фирм", "fix": "Если добавить в роль полную бухгалтерию или работу PRO, получится три должности в одной; решите, что остаётся на аутсорсе"},
+    "sal_ttl": "Сколько зарабатывают офис-менеджеры в Дубае",
+    "sal": [["Администратор офиса, координатор", "AED 5,000-8,000"], ["Офис-менеджер, небольшой офис", "AED 8,000-13,000"], ["Офис-менеджер, 30+ человек или несколько площадок", "AED 13,000-20,000"], ["Офис-менеджер с кадровым администрированием", "AED 12,000-18,000"]],
+    "req": [
+     ["Первый офис-менеджер для нового офиса в Дубае", "Иностранная компания открывает офис на восемь человек, и на месте никого нет.", "Ищем офис-менеджера, который уже открывал офис в той же фризоне и с первого дня начнёт со списка запуска."],
+     ["Один офис-менеджер вместо трёх помощников по совместительству", "Ресепшн, бухгалтер и PA основателя делают каждый свой кусок офисных задач, и дела теряются между ними.", "Описываем одну роль, договариваемся, что остаётся у PRO и бухгалтера, и приводим людей, которые вели весь список целиком."],
+     ["Офис-менеджер для второй площадки", "Компания добавляет офис при складе в JAFZA, и там нужен такой же порядок.", "Ищем человека, который вёл две площадки и спокойно работает не только в башне бизнес-центра."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор офис-менеджера в Дубае через hrme?", "Фиксированная цена от AED 6,000 за найм офис-менеджера и от AED 4,000 за администратора офиса. Сумма прописана в договоре до начала поиска."],
+     ["На какую зарплату рассчитывает офис-менеджер в Дубае?", "В наших поисках 2026 года: AED 8,000-13,000 в месяц в небольшом офисе, AED 13,000-20,000 в офисе на 30+ человек или с несколькими площадками, AED 5,000-8,000 для администратора офиса."],
+     ["Мне нужен офис-менеджер или PRO?", "PRO занимается государственными документами: визы, лицензии, трудовые карты. Офис-менеджер ведёт офис и координирует PRO. Новому офису обычно нужен офис-менеджер и PRO на аутсорсе."],
+     ["Может ли офис-менеджер вести ещё HR и бухгалтерию?", "Кадровое администрирование да: договоры, онбординг, отпуска, страховка. Бухгалтерию нет: учёт и налоговые декларации требуют бухгалтера. Говорим об этом до поиска, чтобы роль оставалась реальной."],
+     ["Как быстро вы найдёте офис-менеджера?", "Первые кандидаты через 3 рабочих дня после договора. Принятый оффер обычно занимает 2-3 недели. Многие кандидаты в Дубае могут выйти в течение месяца."]
+    ]
+   }
+  },
+  {
+   "slug": "office-administrator-recruitment-dubai",
+   "key": "office-administrator",
+   "fee": 4000, "days": 3, "guarantee": 3,
+   "en": {
+    "name": "Office administrator and receptionist",
+    "title": "Office Administrator & Receptionist Recruitment Dubai | hrme",
+    "desc": "Hire an office administrator or receptionist in Dubai for a fixed fee from AED 4,000. Candidates already in the UAE, checked on a live task. First candidates in 3 working days.",
+    "h1": "Office administrator and receptionist recruitment",
+    "sub": "We find office administrators, receptionists and team assistants in Dubai and Abu Dhabi: people who are already in the UAE, speak clear English and keep the front desk, the documents and the small things in order. Fixed fee from AED 4,000, first candidates in 3 working days.",
+    "alt": "hrme: office administrator and receptionist recruitment in the UAE",
+    "for": [
+     ["The front desk is the first thing clients see", "Guests wait, calls go unanswered, the meeting room is double booked. You need a person who owns the reception and represents the company well."],
+     ["A job ad brought hundreds of CVs", "Most are outside the UAE, on a visit visa or from another profession. Reading them takes a week you do not have. We bring five people who fit."],
+     ["The last three left within months", "The salary was fine, the role was not explained: shifts, Saturday work, tasks beyond the desk. We set expectations before the offer, so people stay."]
+    ],
+    "check_intro": "An administrator is an easy hire to get wrong, because everyone applies. We filter hard on four things.",
+    "check": [
+     ["Status in the UAE", "Visa type, notice period, where they live and how they get to your office. A two-hour commute ends in a resignation."],
+     ["English, spoken and written", "A live call and a short written task: an email to a client and a message to a courier. If you need Arabic or Russian, we test that language too."],
+     ["A working-day test", "Three things happen at once at the desk. We look at what the candidate does first and how they speak to the guest while doing it."],
+     ["Stability", "How long they stayed in previous jobs and why they left. References from UAE employers, by phone."]
+    ],
+    "levels": [
+     {"h": "Receptionist", "prev": "Front desk &middot; calls &middot; guests &middot; meeting rooms", "rd": "The face of the office.", "fee": 4000, "days": 3, "li": ["Meeting guests and clients", "Calls and the main inbox", "Meeting rooms and the visitor log", "Couriers and deliveries", "Keeping the reception area in order"]},
+     {"h": "Office Administrator", "prev": "Documents &middot; supplies &middot; bookings &middot; support", "rd": "Keeps the office paperwork and logistics moving.", "fee": 4000, "days": 3, "li": ["Document filing and scanning", "Supplies and small purchases", "Travel and hotel bookings", "Support for the office manager", "Data entry and simple reports", "Coordination with building management"]},
+     {"h": "Team Assistant", "prev": "Calendars &middot; travel &middot; expenses for a team", "rd": "Supports a department instead of one manager.", "fee": 4000, "days": 3, "li": ["Calendars for several managers", "Travel and expense claims", "Meeting preparation and minutes", "Onboarding logistics for new joiners", "Internal events"]}
+    ],
+    "snap": {"ttl": "Office Administrator &middot; Business Bay &middot; Dubai", "salary": "AED 5,000-8,000/month", "cand": "~600 relevant profiles, 150 open to a move", "time": "1-2 weeks to an accepted offer", "donors": "Business centres, clinics, real estate offices, hospitality", "fix": "A salary under AED 4,500 with no transport brings people who leave for an extra AED 500 within three months"},
+    "sal_ttl": "What office administrators and receptionists earn in Dubai",
+    "sal": [["Receptionist", "AED 4,000-6,000"], ["Office administrator", "AED 5,000-8,000"], ["Senior administrator, office coordinator", "AED 7,000-10,000"], ["Team assistant", "AED 6,000-10,000"]],
+    "req": [
+     ["Receptionist for a clinic", "Two languages, shifts and a calm manner with patients.", "We search among receptionists from clinics and hotels, test both languages on a call and explain the shift pattern before the interview."],
+     ["Administrator for a new office", "The first support hire in a company of six, with no office manager above.", "We look for an administrator who has worked alone in a small office and is ready to grow into an office manager."],
+     ["Team assistant for a sales department", "Ten salespeople, constant travel, expense claims two months late.", "We bring team assistants from sales and consulting firms and test them on a travel and expenses task."]
+    ],
+    "faq": [
+     ["How much does it cost to hire an office administrator or receptionist in Dubai?", "A fixed fee from AED 4,000 per hire for receptionists, administrators and team assistants. If you hire several people at once, we price them together."],
+     ["What salary does an office administrator expect in Dubai?", "In our 2026 searches: AED 4,000-6,000 a month for a receptionist, AED 5,000-8,000 for an office administrator, AED 7,000-10,000 for a senior administrator or coordinator."],
+     ["Why use an agency for an administrator?", "Because the real cost is your time. An open ad brings hundreds of CVs, most of them unsuitable. We screen, test and show you five people you can meet this week."],
+     ["Are the candidates already in the UAE?", "For support roles almost always, yes: on an employment visa with a notice period, or on a family visa and able to start at once."],
+     ["How fast can you close the role?", "First candidates in 3 working days after the contract. Support roles usually close in 1-2 weeks."]
+    ]
+   },
+   "ru": {
+    "name": "Администратор офиса и ресепшн",
+    "title": "Подбор администратора офиса и ресепшн в Дубае | hrme",
+    "desc": "Подбор администратора офиса или ресепшн в Дубае за фиксированную цену от AED 4,000. Кандидаты уже в ОАЭ, проверены на живом задании. Первые кандидаты через 3 рабочих дня.",
+    "h1": "Подбор администратора офиса и ресепшн",
+    "sub": "Находим администраторов офиса, сотрудников ресепшн и тим-ассистентов в Дубае и Абу-Даби: людей, которые уже в ОАЭ, говорят на понятном английском и держат в порядке ресепшн, документы и мелочи. Фиксированная цена от AED 4,000, первые кандидаты через 3 рабочих дня.",
+    "alt": "hrme: подбор администратора офиса и ресепшн в ОАЭ",
+    "for": [
+     ["Ресепшн первым видит клиент", "Гости ждут, звонки остаются без ответа, переговорная забронирована дважды. Нужен человек, который отвечает за ресепшн и достойно представляет компанию."],
+     ["Объявление принесло сотни резюме", "Большинство не в ОАЭ, на гостевой визе или из другой профессии. Читать их нужно неделю, которой у вас нет. Мы приводим пятерых подходящих."],
+     ["Трое последних ушли за несколько месяцев", "Зарплата была нормальной, а роль не объяснили: смены, работа по субботам, задачи за пределами ресепшн. Проговариваем ожидания до оффера, поэтому люди остаются."]
+    ],
+    "check_intro": "С администратором легко ошибиться, потому что откликаются все. Жёстко фильтруем по четырём вещам.",
+    "check": [
+     ["Статус в ОАЭ", "Тип визы, срок отработки, где живёт и как добирается до вашего офиса. Дорога по два часа заканчивается увольнением."],
+     ["Английский, устный и письменный", "Живой звонок и короткое письменное задание: письмо клиенту и сообщение курьеру. Если нужен арабский или русский, проверяем и его."],
+     ["Тест рабочего дня", "На ресепшн происходят три вещи одновременно. Смотрим, что кандидат делает первым и как при этом говорит с гостем."],
+     ["Стабильность", "Сколько работал на прошлых местах и почему уходил. Рекомендации от работодателей в ОАЭ, по телефону."]
+    ],
+    "levels": [
+     {"h": "Ресепшн", "prev": "Стойка &middot; звонки &middot; гости &middot; переговорные", "rd": "Лицо офиса.", "fee": 4000, "days": 3, "li": ["Встреча гостей и клиентов", "Звонки и общая почта", "Переговорные и журнал посетителей", "Курьеры и доставки", "Порядок в зоне ресепшн"]},
+     {"h": "Администратор офиса", "prev": "Документы &middot; закупки &middot; бронирования &middot; поддержка", "rd": "Ведёт документы и логистику офиса.", "fee": 4000, "days": 3, "li": ["Архив и сканирование документов", "Расходники и мелкие закупки", "Бронирование поездок и отелей", "Помощь офис-менеджеру", "Ввод данных и простые отчёты", "Связь с управляющей компанией здания"]},
+     {"h": "Тим-ассистент", "prev": "Календари &middot; поездки &middot; расходы команды", "rd": "Поддерживает отдел, а не одного руководителя.", "fee": 4000, "days": 3, "li": ["Календари нескольких руководителей", "Поездки и авансовые отчёты", "Подготовка встреч и протоколы", "Логистика выхода новых сотрудников", "Внутренние мероприятия"]}
+    ],
+    "snap": {"ttl": "Администратор офиса &middot; Business Bay &middot; Дубай", "salary": "AED 5,000-8,000 в месяц", "cand": "~600 подходящих профилей, 150 готовы к переходу", "time": "1-2 недели до принятого оффера", "donors": "Бизнес-центры, клиники, агентства недвижимости, гостиничный сектор", "fix": "Зарплата ниже AED 4,500 без транспорта приводит людей, которые через три месяца уходят за лишние AED 500"},
+    "sal_ttl": "Сколько зарабатывают администраторы офиса и ресепшн в Дубае",
+    "sal": [["Ресепшн", "AED 4,000-6,000"], ["Администратор офиса", "AED 5,000-8,000"], ["Старший администратор, офис-координатор", "AED 7,000-10,000"], ["Тим-ассистент", "AED 6,000-10,000"]],
+    "req": [
+     ["Ресепшн для клиники", "Два языка, смены и спокойная манера общения с пациентами.", "Ищем среди сотрудников ресепшн клиник и отелей, проверяем оба языка на звонке и объясняем график смен до интервью."],
+     ["Администратор для нового офиса", "Первый сотрудник поддержки в компании из шести человек, офис-менеджера над ним нет.", "Ищем администратора, который работал один в небольшом офисе и готов вырасти в офис-менеджера."],
+     ["Тим-ассистент для отдела продаж", "Десять продавцов, постоянные поездки, авансовые отчёты опаздывают на два месяца.", "Приводим тим-ассистентов из отделов продаж и консалтинга и проверяем на задании по поездкам и расходам."]
+    ],
+    "faq": [
+     ["Сколько стоит подбор администратора офиса или ресепшн в Дубае?", "Фиксированная цена от AED 4,000 за найм сотрудника ресепшн, администратора или тим-ассистента. Если нанимаете несколько человек сразу, считаем их вместе."],
+     ["На какую зарплату рассчитывает администратор офиса в Дубае?", "В наших поисках 2026 года: AED 4,000-6,000 в месяц на ресепшн, AED 5,000-8,000 для администратора офиса, AED 7,000-10,000 для старшего администратора или координатора."],
+     ["Зачем агентство для подбора администратора?", "Потому что настоящая цена здесь ваше время. Открытое объявление приносит сотни резюме, большинство не подходит. Мы отбираем, проверяем и показываем пятерых, с кем можно встретиться на этой неделе."],
+     ["Кандидаты уже находятся в ОАЭ?", "Для ролей поддержки почти всегда да: на рабочей визе со сроком отработки или на семейной визе с возможностью выйти сразу."],
+     ["Как быстро вы закроете роль?", "Первые кандидаты через 3 рабочих дня после договора. Роли поддержки обычно закрываются за 1-2 недели."]
+    ]
+   }
+  }
+ ]
+}
