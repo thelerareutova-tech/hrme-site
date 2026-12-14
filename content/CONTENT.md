@@ -27,6 +27,7 @@ Author voice: Valeria Reutova, founder of hrme, a recruitment agency working in 
 5. "Two typical stories" section with composite cases, when the topic allows.
 6. "What to do now", invitation paragraph, Saudi italic paragraph.
 7. Internal links: link to 1-2 existing articles where it is natural (see content/blog.json for slugs; EN path /blog/<slug>/, RU path /ru/blog/<slug>/).
+8. Service links: every article links once or twice to the matching service page, in the text where it helps the reader, not in a list at the end. Use the role page when there is one (slugs are in content/roles/*.json, for example /office-manager-recruitment-dubai/, RU: /ru/office-manager-recruitment-dubai/), otherwise the hub page of the cluster (/assistants-recruitment-uae/, /sales-recruitment-uae/, /finance-recruitment-uae/). The plan entry notes name the pages and the search queries the article is written for: answer those queries directly in the first paragraphs and use their wording in the title or one H2, without stuffing.
 
 ## Publishing
 1. Pick the first entry with `"status": "todo"` in content/plan.json.
