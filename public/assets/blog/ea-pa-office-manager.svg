@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- three people, three tools -->
+ <circle cx="170" cy="190" r="46" fill="#d6fa54"/>
+ <path d="M90 400 v-70 a80 80 0 0 1 160 0 v70 z" fill="#d6fa54"/>
+ <circle cx="400" cy="190" r="46" fill="#fff"/>
+ <path d="M320 400 v-70 a80 80 0 0 1 160 0 v70 z" fill="#fff"/>
+ <circle cx="630" cy="190" r="46" fill="#2a2ee0"/>
+ <path d="M550 400 v-70 a80 80 0 0 1 160 0 v70 z" fill="#2a2ee0"/>
+ <!-- clock -->
+ <circle cx="170" cy="340" r="30" fill="#fff"/>
+ <path d="M170 340 v-18 M170 340 l14 8" fill="none"/>
+ <!-- house with heart -->
+ <path d="M370 350 l30 -26 30 26 v34 h-60 z" fill="#d6fa54"/>
+ <path d="M400 372 l-10 -9 a6 6 0 0 1 10 -7 a6 6 0 0 1 10 7 z" fill="#2a2ee0"/>
+ <!-- key -->
+ <circle cx="610" cy="345" r="14" fill="#fff"/>
+ <path d="M624 345 h44 M652 345 v14 M662 345 v10" fill="none" stroke="#fff"/>
+ <path d="M60 440 h680" stroke="#d6fa54" fill="none"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-weight="700" fill="#d6fa54" font-size="24">
+ <text x="60" y="80">EA / PA / OFFICE MANAGER</text>
+ <text x="60" y="510">WHO DO YOU NEED</text>
+</g>
+</svg>

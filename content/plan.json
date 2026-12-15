@@ -106,11 +106,13 @@
   "slug": "marketing-salaries-dubai-2026"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Executive assistant, personal assistant or office manager: who you actually need in a Dubai office",
   "cluster": "assistants",
   "owner_question": "I need help in the office. Is that an executive assistant, a PA or an office manager?",
-  "notes": "Target queries: executive assistant recruiters, recruit executive assistant, recruit office manager, executive assistant vs personal assistant. What each role does day to day in the UAE, which one a company of 5, 20 and 50 people needs, salary ranges, when one person can combine two roles. Link to /assistants-recruitment-uae/, /personal-assistant-recruitment-dubai/ and /office-manager-recruitment-dubai/."
+  "notes": "Target queries: executive assistant recruiters, recruit executive assistant, recruit office manager, executive assistant vs personal assistant. What each role does day to day in the UAE, which one a company of 5, 20 and 50 people needs, salary ranges, when one person can combine two roles. Link to /assistants-recruitment-uae/, /personal-assistant-recruitment-dubai/ and /office-manager-recruitment-dubai/.",
+  "date": "2026-12-16",
+  "slug": "executive-assistant-pa-office-manager-dubai"
  },
  {
   "status": "todo",
