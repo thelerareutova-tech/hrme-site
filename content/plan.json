@@ -115,11 +115,13 @@
   "slug": "executive-assistant-pa-office-manager-dubai"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Office manager salary in Dubai 2026: what to pay by office size",
   "cluster": "assistants",
   "owner_question": "How much do I pay an office manager in Dubai?",
-  "notes": "Target queries: office manager salary dubai, recruit office manager. Ranges by office size and scope (admin only, with HR admin, several sites), allowances, what moves the salary, why underpaying costs more. Keep the ranges consistent with /office-manager-recruitment-dubai/ and link to it."
+  "notes": "Target queries: office manager salary dubai, recruit office manager. Ranges by office size and scope (admin only, with HR admin, several sites), allowances, what moves the salary, why underpaying costs more. Keep the ranges consistent with /office-manager-recruitment-dubai/ and link to it.",
+  "date": "2026-12-18",
+  "slug": "office-manager-salary-dubai-2026"
  },
  {
   "status": "todo",
