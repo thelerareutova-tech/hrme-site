@@ -270,5 +270,21 @@
    "title": "Зарплата офис-менеджера в Дубае в 2026: сколько платить в зависимости от офиса и задач",
    "desc": "Сколько стоит офис-менеджер в Дубае в 2026: от AED 5,000 до 20,000 в месяц в зависимости от размера офиса, HR-задач и числа площадок, и почему недоплата дороже."
   }
+ },
+ {
+  "slug": "closer-vs-talker-hiring-sales-uae",
+  "date": "2026-12-21",
+  "min": 6,
+  "image": "/assets/blog/sales-closer.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "How to tell a closer from a talker when hiring sales in the UAE: interview and 48-hour test",
+   "desc": "A salesperson who talks well is not always one who closes. Interview questions with numbers, a 48-hour test task, UAE reference checks and the two-week rule for owners in Dubai."
+  },
+  "ru": {
+   "tag": "Продажи",
+   "title": "Как отличить того, кто закрывает сделки, от рассказчика при найме продажника в ОАЭ",
+   "desc": "Хорошо говорящий продажник не всегда закрывает сделки. Вопросы с цифрами, тестовое задание на 48 часов, проверка рекомендаций в ОАЭ и правило двух недель для владельцев в Дубае."
+  }
  }
 ]

@@ -124,11 +124,13 @@
   "slug": "office-manager-salary-dubai-2026"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "How to tell a closer from a passenger when hiring sales: interview and test task",
   "cluster": "sales",
   "owner_question": "How do I know the salesperson is good and not just a talker?",
-  "notes": "Interview questions, a test task that takes 48 hours, reference checks that work in the UAE, red flags, the two-week rule. Link to /sales-manager-recruitment-dubai/."
+  "notes": "Interview questions, a test task that takes 48 hours, reference checks that work in the UAE, red flags, the two-week rule. Link to /sales-manager-recruitment-dubai/.",
+  "date": "2026-12-21",
+  "slug": "closer-vs-talker-hiring-sales-uae"
  },
  {
   "status": "todo",
