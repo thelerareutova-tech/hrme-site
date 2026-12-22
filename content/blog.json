@@ -286,5 +286,21 @@
    "title": "Как отличить того, кто закрывает сделки, от рассказчика при найме продажника в ОАЭ",
    "desc": "Хорошо говорящий продажник не всегда закрывает сделки. Вопросы с цифрами, тестовое задание на 48 часов, проверка рекомендаций в ОАЭ и правило двух недель для владельцев в Дубае."
   }
+ },
+ {
+  "slug": "sales-manager-or-bdm-first-hire-dubai",
+  "date": "2026-12-23",
+  "min": 6,
+  "image": "/assets/blog/sales-manager-bdm.svg",
+  "en": {
+   "tag": "Sales",
+   "title": "Sales manager or business development manager: who to hire first in Dubai",
+   "desc": "The real difference between a sales manager and a business development manager in Dubai, which one a new office needs first, AED salary ranges and why a lone junior fails."
+  },
+  "ru": {
+   "tag": "Продажи",
+   "title": "Менеджер по продажам или BDM: кого нанять первым в Дубае",
+   "desc": "Чем менеджер по продажам отличается от BDM в Дубае, кто нужен новому офису первым, вилки зарплат в дирхамах ОАЭ и почему джуниор в одиночку не работает."
+  }
  }
 ]
