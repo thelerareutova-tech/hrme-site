@@ -302,5 +302,21 @@
    "title": "Менеджер по продажам или BDM: кого нанять первым в Дубае",
    "desc": "Чем менеджер по продажам отличается от BDM в Дубае, кто нужен новому офису первым, вилки зарплат в дирхамах ОАЭ и почему джуниор в одиночку не работает."
   }
+ },
+ {
+  "slug": "who-pays-recruitment-agency-uae",
+  "date": "2026-12-25",
+  "min": 6,
+  "image": "/assets/blog/who-pays-agency-uae.svg",
+  "en": {
+   "tag": "Fees",
+   "title": "Who pays the recruitment agency in the UAE: you do, and here is how the fee works",
+   "desc": "The employer pays the agency in the UAE, never the candidate. Fee models explained: percentage, retainer or fixed fee, real dirham examples and what to ask before you sign."
+  },
+  "ru": {
+   "tag": "Стоимость",
+   "title": "Кто платит рекрутинговому агентству в ОАЭ: вы, и как устроен гонорар",
+   "desc": "В ОАЭ агентству платит работодатель, а не кандидат. Модели гонорара: процент, ретейнер или фикс, примеры в дирхамах и что спросить до подписания договора."
+  }
  }
 ]

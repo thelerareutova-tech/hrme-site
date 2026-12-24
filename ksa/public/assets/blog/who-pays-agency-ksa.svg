@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- tower (Riyadh style) -->
+ <path d="M120 440 V230 L190 150 L260 230 V440 z" fill="#2a2ee0" stroke="#fff"/>
+ <path d="M190 150 V90" fill="none" stroke="#fff"/>
+ <circle cx="190" cy="85" r="10" fill="#d6fa54"/>
+ <rect x="160" y="280" width="60" height="45" fill="#fff"/>
+ <rect x="165" y="370" width="50" height="70" fill="#d6fa54"/>
+ <!-- riyal bag going to agency -->
+ <path d="M300 300 H500" fill="none" stroke="#d6fa54" stroke-width="10"/>
+ <path d="M470 270 l40 30 -40 30" fill="none" stroke="#d6fa54" stroke-width="10"/>
+ <circle cx="400" cy="240" r="42" fill="#d6fa54"/>
+ <circle cx="400" cy="240" r="24" fill="none" stroke="#0b0b0c"/>
+ <!-- agency desk with handshake-ish two boxes -->
+ <rect x="540" y="330" width="180" height="110" fill="#fff" stroke="#fff"/>
+ <rect x="560" y="260" width="70" height="70" fill="#d6fa54"/>
+ <circle cx="680" cy="270" r="34" fill="#fff" stroke="#fff"/>
+ <!-- candidate wallet crossed -->
+ <rect x="320" y="395" width="130" height="80" rx="10" fill="#2a2ee0" stroke="#fff"/>
+ <path d="M305 490 L465 380" fill="none" stroke="#d6fa54" stroke-width="10"/>
+</g>
+<text x="400" y="525" text-anchor="middle" font-family="monospace" font-weight="700" font-size="22" letter-spacing="4" fill="#d6fa54">EMPLOYER PAYS SAR</text>
+</svg>

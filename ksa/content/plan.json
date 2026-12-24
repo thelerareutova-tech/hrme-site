@@ -104,11 +104,13 @@
   "notes": "Offer, Qiwa contract, probation rules, iqama and work permit sequence, who does what, realistic timeline. Check current MHRSD and Qiwa rules. Pair with the UAE first-employee article."
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Who pays the recruitment agency in Saudi Arabia: the employer or the candidate",
   "cluster": "all",
   "owner_question": "Who pays the recruitment agency in Saudi Arabia?",
-  "notes": "Employer pays, what the law says about charging candidates, typical percentage fees vs fixed fee. Link to recruitment-fees-saudi-arabia."
+  "notes": "Employer pays, what the law says about charging candidates, typical percentage fees vs fixed fee. Link to recruitment-fees-saudi-arabia.",
+  "date": "2026-12-25",
+  "slug": "who-pays-recruitment-agency-saudi-arabia"
  },
  {
   "status": "todo",

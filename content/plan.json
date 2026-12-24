@@ -142,11 +142,13 @@
   "slug": "sales-manager-or-bdm-first-hire-dubai"
  },
  {
-  "status": "todo",
+  "status": "published",
   "topic": "Who pays the recruitment agency in the UAE: the employer or the candidate",
   "cluster": "fees",
   "owner_question": "Do recruitment agencies charge the candidate or the company in the UAE?",
-  "notes": "Target queries: do recruitment agencies charge candidates, do recruitment agencies charge fees in uae, recruitment agency commission, how much placement fee, recruitment agency fees uae. Verify the current UAE rules on charging candidates with official sources before stating them. Explain the fee models for employers (percentage, fixed fee, retainer). Link to /recruitment-fees-uae/ and recruitment-agency-fees-dubai."
+  "notes": "Target queries: do recruitment agencies charge candidates, do recruitment agencies charge fees in uae, recruitment agency commission, how much placement fee, recruitment agency fees uae. Verify the current UAE rules on charging candidates with official sources before stating them. Explain the fee models for employers (percentage, fixed fee, retainer). Link to /recruitment-fees-uae/ and recruitment-agency-fees-dubai.",
+  "date": "2026-12-25",
+  "slug": "who-pays-recruitment-agency-uae"
  },
  {
   "status": "todo",

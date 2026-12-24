@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+<rect width="800" height="550" fill="#0b0b0c"/>
+<g stroke="#0b0b0c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- employer: building -->
+ <rect x="80" y="190" width="190" height="230" fill="#2a2ee0" stroke="#fff"/>
+ <rect x="110" y="225" width="40" height="40" fill="#fff"/>
+ <rect x="200" y="225" width="40" height="40" fill="#fff"/>
+ <rect x="110" y="295" width="40" height="40" fill="#fff"/>
+ <rect x="200" y="295" width="40" height="40" fill="#fff"/>
+ <rect x="150" y="365" width="50" height="55" fill="#d6fa54"/>
+ <!-- agency: agent figure -->
+ <circle cx="600" cy="230" r="42" fill="#fff" stroke="#fff"/>
+ <path d="M520 420 q0 -110 80 -110 q80 0 80 110 z" fill="#d6fa54" stroke="#fff"/>
+ <!-- arrow of money from employer to agency -->
+ <path d="M290 300 H500" fill="none" stroke="#d6fa54" stroke-width="10"/>
+ <path d="M470 270 l40 30 -40 30" fill="none" stroke="#d6fa54" stroke-width="10"/>
+ <ellipse cx="395" cy="250" rx="48" ry="18" fill="#d6fa54" stroke="#0b0b0c"/>
+ <ellipse cx="395" cy="232" rx="48" ry="18" fill="#fff" stroke="#0b0b0c"/>
+ <!-- crossed out candidate wallet -->
+ <rect x="330" y="390" width="130" height="80" rx="10" fill="#2a2ee0" stroke="#fff"/>
+ <path d="M315 485 L475 375" fill="none" stroke="#d6fa54" stroke-width="10"/>
+</g>
+<text x="400" y="525" text-anchor="middle" font-family="monospace" font-weight="700" font-size="22" letter-spacing="4" fill="#d6fa54">EMPLOYER PAYS</text>
+</svg>
